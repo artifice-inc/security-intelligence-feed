@@ -1,6 +1,6 @@
 {
-  "full_sync_at": "2026-11-22T02:18:44Z",
-  "updated_since": 1795882218,
+  "full_sync_at": "2026-11-29T03:05:53Z",
+  "updated_since": 1795921253,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -1654,20 +1654,6 @@
         }
       ]
     },
-    "PKSA-6z8s-hntv-3x7z": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3h27-hjv7-fqjx",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/2026-11-04-21.yaml"
-        }
-      ]
-    },
     "PKSA-6zfj-mzp3-bb4v": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -2760,20 +2746,6 @@
         }
       ]
     },
-    "PKSA-b2gg-vk1g-6d5q": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Generated URLs Can Point to a Host Chosen by the Client",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5mx8-mwrp-5693",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/2026-11-04-22.yaml"
-        }
-      ]
-    },
     "PKSA-b2p7-6qcf-92nb": {
       "packageName": "mediaessenz/mail",
       "affectedVersions": ">=4.0.0,<4.2.0|<3.12.5",
@@ -3656,20 +3628,6 @@
         }
       ]
     },
-    "PKSA-d219-wydc-sszs": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Generated URLs Can Point to a Host Chosen by the Client",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-5mx8-mwrp-5693",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/2026-11-04-22.yaml"
-        }
-      ]
-    },
     "PKSA-d3w6-c3np-2vn6": {
       "packageName": "evoweb/sf-register",
       "affectedVersions": ">=14.0.0,<14.0.3|<13.2.5",
@@ -4230,20 +4188,6 @@
         }
       ]
     },
-    "PKSA-fz6m-r4pd-17c9": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/2026-11-04-18.yaml"
-        }
-      ]
-    },
     "PKSA-g2bv-42bk-bsyt": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -4283,20 +4227,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/http-client/CVE-2026-133757.yaml"
-        }
-      ]
-    },
-    "PKSA-g499-cm4q-v35y": {
-      "packageName": "symfony/filesystem",
-      "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/filesystem/2026-11-04-18.yaml"
         }
       ]
     },
@@ -6274,20 +6204,6 @@
         }
       ]
     },
-    "PKSA-pr6q-2w5s-kzzf": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-3h27-hjv7-fqjx",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/2026-11-04-21.yaml"
-        }
-      ]
-    },
     "PKSA-pth7-jz73-t51g": {
       "packageName": "aptoma/twig-markdown",
       "affectedVersions": ">=0.0.0,<=3.4.1",
@@ -6299,20 +6215,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "aptoma/twig-markdown/2024-10-31.yaml"
-        }
-      ]
-    },
-    "PKSA-ptx6-hh9r-87bn": {
-      "packageName": "symfony/json-path",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Incomplete Fix for CVE-2026-45756: JsonPath Queries Can Still Hold a Process Through search(), match() and Chained Filters",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-cpww-5vpx-72x7",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/json-path/2026-11-04-20.yaml"
         }
       ]
     },
@@ -6635,20 +6537,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-4485-9q39-m27g.yaml"
-        }
-      ]
-    },
-    "PKSA-qrw8-twh8-c9t6": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": null,
-      "title": "Incomplete Fix for CVE-2026-45756: JsonPath Queries Can Still Hold a Process Through search(), match() and Chained Filters",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-cpww-5vpx-72x7",
-      "reportedAt": "2026-11-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/2026-11-04-20.yaml"
         }
       ]
     },

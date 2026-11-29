@@ -5,7 +5,7 @@
     "cve_id": "CVE-2026-99557"
   },
   "backfill_complete": true,
-  "last_success_date": "2026-11-28",
+  "last_success_date": "2026-11-29",
   "retry": [],
   "known_packages": [
     "amzn1/kernel",

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-26T04:12:28Z",
+  "updated_at": "2026-11-30T20:20:41Z",
   "items": [
+    {
+      "id": "2026-204-aws",
+      "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-204-aws/",
+      "rss_pub_date": "2026-11-30T20:10:27Z",
+      "cves": [
+        "CVE-2026-137930"
+      ],
+      "first_seen_at": "2026-11-30T20:20:41Z",
+      "last_changed_at": null
+    },
     {
       "id": "2026-203-aws",
       "title": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",

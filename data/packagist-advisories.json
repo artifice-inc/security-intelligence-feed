@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-11-29T03:05:53Z",
-  "updated_since": 1796009116,
+  "updated_since": 1796069741,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -41,6 +41,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codingms/fluid-form/CVE-2026-112240.yaml"
+        }
+      ]
+    },
+    "PKSA-14px-7wtv-8c8q": {
+      "packageName": "elgentos/module-prismicio",
+      "affectedVersions": "<4.2.1",
+      "cve": null,
+      "title": "Webhook secret check accepts any non-empty secret",
+      "link": "https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-x3gv-v6g8-chc4",
+      "reportedAt": "2026-11-25 12:29:44",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/module-prismicio/GHSA-x3gv-v6g8-chc4.yaml"
         }
       ]
     },
@@ -153,6 +167,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8139.yaml"
+        }
+      ]
+    },
+    "PKSA-1pqh-tc6v-njnt": {
+      "packageName": "filament/actions",
+      "affectedVersions": ">=3.0.0,<3.3.58|>=4.0.0,<4.17.0|>=5.0.0,<5.12.0",
+      "cve": null,
+      "title": "CreateAction relationship data can be applied to an existing record",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-hg8c-74fp-56wv",
+      "reportedAt": "2026-11-21 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/actions/2026-11-21-1.yaml"
         }
       ]
     },
@@ -386,7 +414,7 @@
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -414,7 +442,7 @@
       "cve": null,
       "title": "Metadata status report check reads a single report and ignores REVOKED",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -531,6 +559,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "silverstripe/framework/CVE-2026-91114.yaml"
+        }
+      ]
+    },
+    "PKSA-2w2n-n82j-hmx2": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=4.5.0,<4.17.0|>=5.0.0,<5.12.0",
+      "cve": null,
+      "title": "RichEditor mention attributes can be used for stored XSS",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-3mm4-j4v5-px8p",
+      "reportedAt": "2026-11-21 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-21-1.yaml"
         }
       ]
     },
@@ -660,6 +702,20 @@
         }
       ]
     },
+    "PKSA-3465-jx7t-h74m": {
+      "packageName": "filament/infolists",
+      "affectedVersions": ">=3.0.0,<3.3.59",
+      "cve": null,
+      "title": "Mounted action authorization can be bypassed",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/infolists/2026-11-28-1.yaml"
+        }
+      ]
+    },
     "PKSA-348q-5ryz-52qp": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.3",
@@ -694,7 +750,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -858,7 +914,7 @@
     },
     "PKSA-3rgy-w8p4-d8hm": {
       "packageName": "smile/module-gift-sales-rule",
-      "affectedVersions": ">=1.0.0,<2.0.2",
+      "affectedVersions": ">=1.0.0,<1.2.0|>=2.0.0,<2.0.2",
       "cve": null,
       "title": "Gift item price bypass and unauthorized gift rule usage",
       "link": "https://github.com/Smile-SA/magento2-module-gift-sales-rule/security/advisories/GHSA-rp4h-h93p-fm5q",
@@ -1038,6 +1094,20 @@
         }
       ]
     },
+    "PKSA-4k7r-snr5-8hd7": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Hidden pivot attributes may be exposed in relationship UI state",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-28-3.yaml"
+        }
+      ]
+    },
     "PKSA-4m1f-m6bx-wtv1": {
       "packageName": "typo3/cms-core",
       "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
@@ -1049,6 +1119,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "typo3/cms-core/CVE-2026-125161.yaml"
+        }
+      ]
+    },
+    "PKSA-4r49-md5t-884r": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=4.0.0,<4.15.0|>=5.0.0,<5.10.0",
+      "cve": null,
+      "title": "Multi-factor authentication (email) can be bypassed in multi-panel apps with colliding user IDs",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-jpwg-8rw9-v3jj",
+      "reportedAt": "2026-10-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-10-08-2.yaml"
         }
       ]
     },
@@ -1105,6 +1189,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-framework/GHSA-8gvp-8vj9-p3q7.yaml"
+        }
+      ]
+    },
+    "PKSA-52hv-4mpk-ng57": {
+      "packageName": "netcarver/textile",
+      "affectedVersions": "<4.1.3",
+      "cve": null,
+      "title": "Persistent XSS vulnerability in image link handling",
+      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-95m2-chm4-mq7m",
+      "reportedAt": "2025-01-07 14:03:16",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "netcarver/textile/GHSA-95m2-chm4-mq7m.yaml"
         }
       ]
     },
@@ -1259,6 +1357,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8133.yaml"
+        }
+      ]
+    },
+    "PKSA-61pm-hfvc-pyrr": {
+      "packageName": "netcarver/textile",
+      "affectedVersions": "<4.1.8",
+      "cve": null,
+      "title": "Stored XSS in restricted mode via notextile tags inside image and link title attributes",
+      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-vm23-93g8-64vv",
+      "reportedAt": "2026-11-09 19:49:29",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "netcarver/textile/GHSA-vm23-93g8-64vv.yaml"
         }
       ]
     },
@@ -1738,6 +1850,20 @@
         }
       ]
     },
+    "PKSA-75ty-vbr6-frrn": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Malformed login input can disclose registered email addresses",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-55rq-957v-cqc2",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-11-28-1.yaml"
+        }
+      ]
+    },
     "PKSA-761z-bpk5-k27d": {
       "packageName": "silverstripe/userforms",
       "affectedVersions": "<6.4.10|>=7.0.0,<7.1.4",
@@ -2004,13 +2130,27 @@
         }
       ]
     },
+    "PKSA-7wxf-hrmk-xkm8": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "RichEditor input handling may allow JavaScript execution",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-j9c5-cjrv-grm4",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-28-2.yaml"
+        }
+      ]
+    },
     "PKSA-7x41-jjrb-4gs2": {
       "packageName": "web-auth/metadata-service",
       "affectedVersions": ">=4.1.0,<4.9.0",
       "cve": null,
       "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -2043,6 +2183,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "typo3/cms-core/CVE-2026-125164.yaml"
+        }
+      ]
+    },
+    "PKSA-7z8z-2jkp-18gd": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.6",
+      "cve": null,
+      "title": "Path traversal in file cache pattern deletion allows deletion of files outside the cache directory (see GHSA-9hf2-g3w9-pfmp)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9hf2-g3w9-pfmp",
+      "reportedAt": "2026-11-01 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-11-01-1.yaml"
         }
       ]
     },
@@ -2214,6 +2368,20 @@
         }
       ]
     },
+    "PKSA-8gdx-rksd-rnc6": {
+      "packageName": "filament/notifications",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Notification payload processing can cause resource exhaustion",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qx7h-xx2w-hx75",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/notifications/2026-11-28-1.yaml"
+        }
+      ]
+    },
     "PKSA-8jg7-444f-4zbz": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -2281,6 +2449,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8147.yaml"
+        }
+      ]
+    },
+    "PKSA-8n9x-cm55-h9gf": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "Multi-file upload validation bypass via an empty file entry (see GHSA-cwxp-v62r-xwx2)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-cwxp-v62r-xwx2",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-4.yaml"
         }
       ]
     },
@@ -2379,6 +2561,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/CVE-2026-107848.yaml"
+        }
+      ]
+    },
+    "PKSA-916y-546d-gdfz": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=3.0.0,<3.3.56|>=4.0.0,<4.15.0|>=5.0.0,<5.10.0",
+      "cve": null,
+      "title": "FileUpload filenames with client-controlled extensions can be used for XSS",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-q2ph-j76w-c7qx",
+      "reportedAt": "2026-10-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-10-08-1.yaml"
         }
       ]
     },
@@ -2533,6 +2729,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/symfony/CVE-2026-133749.yaml"
+        }
+      ]
+    },
+    "PKSA-9gcf-phhw-4fxc": {
+      "packageName": "netcarver/textile",
+      "affectedVersions": "<4.1.5",
+      "cve": null,
+      "title": "Stored XSS vulnerability in inline-span cite attribute handling",
+      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-8c32-52rh-j928",
+      "reportedAt": "2026-08-21 18:25:39",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "netcarver/textile/GHSA-8c32-52rh-j928.yaml"
         }
       ]
     },
@@ -2892,7 +3102,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3032,7 +3242,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3152,6 +3362,20 @@
         }
       ]
     },
+    "PKSA-byh8-nym5-5z2t": {
+      "packageName": "elgentos/regenerate-catalog-urls",
+      "affectedVersions": "<0.4.10",
+      "cve": null,
+      "title": "Missing ACL check on the product URL regeneration mass action",
+      "link": "https://github.com/elgentos/magento2-regenerate-catalog-urls/security/advisories/GHSA-3638-7rg3-q5xf",
+      "reportedAt": "2026-11-25 12:29:58",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/regenerate-catalog-urls/GHSA-3638-7rg3-q5xf.yaml"
+        }
+      ]
+    },
     "PKSA-byv1-3hqh-jqvw": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -3163,6 +3387,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7934.yaml"
+        }
+      ]
+    },
+    "PKSA-c22q-2jy3-vw17": {
+      "packageName": "filament/tables",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Hidden pivot attributes may be exposed in relationship UI state",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/tables/2026-11-28-1.yaml"
         }
       ]
     },
@@ -3284,7 +3522,7 @@
       "cve": null,
       "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3410,7 +3648,7 @@
       "cve": null,
       "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3460,6 +3698,20 @@
         }
       ]
     },
+    "PKSA-cpw3-q519-4vhp": {
+      "packageName": "filament/support",
+      "affectedVersions": ">=4.12.0,<4.17.1|>=5.7.0,<5.12.1",
+      "cve": null,
+      "title": "Registered color palette shades can inject CSS into rendered components",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-fr8x-76r5-v8vj",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/support/2026-11-28-1.yaml"
+        }
+      ]
+    },
     "PKSA-cq99-bswg-h27z": {
       "packageName": "typo3/cms-backend",
       "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
@@ -3499,6 +3751,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/ux-icons/CVE-2026-133779.yaml"
+        }
+      ]
+    },
+    "PKSA-cryr-qyjy-x8mg": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "CURLRequest may disclose credentials to a subsequent destination after an exception (see GHSA-9g9v-xgwj-697h)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9g9v-xgwj-697h",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-6.yaml"
         }
       ]
     },
@@ -3550,7 +3816,7 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3606,7 +3872,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3824,6 +4090,20 @@
         }
       ]
     },
+    "PKSA-dmzk-mkr5-rmz5": {
+      "packageName": "shardj/zf1-future",
+      "affectedVersions": "<1.27.2",
+      "cve": null,
+      "title": "SQL injection in Zend_Db_Select::order() and group()",
+      "link": "https://github.com/Shardj/zf1-future/releases/tag/release-1.27.2",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "shardj/zf1-future/2026-11-28.yaml"
+        }
+      ]
+    },
     "PKSA-dn9y-6p35-rgys": {
       "packageName": "symfony/symfony",
       "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
@@ -3922,6 +4202,20 @@
         }
       ]
     },
+    "PKSA-dyhd-x162-c7tp": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "View data keys can override evaluated template source in Parser and View::renderString() (see GHSA-c29x-ffjj-8r7x)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-c29x-ffjj-8r7x",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-3.yaml"
+        }
+      ]
+    },
     "PKSA-dz2c-c6vg-sqwp": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -3961,6 +4255,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "t3g/analytics/CVE-2026-112068.yaml"
+        }
+      ]
+    },
+    "PKSA-f4c1-zmsk-7bvz": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=3.0.0,<3.3.59",
+      "cve": null,
+      "title": "Mounted action authorization can be bypassed",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-28-4.yaml"
         }
       ]
     },
@@ -4012,7 +4320,7 @@
       "cve": null,
       "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4054,7 +4362,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4152,7 +4460,7 @@
       "cve": null,
       "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4236,7 +4544,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4916,13 +5224,27 @@
         }
       ]
     },
+    "PKSA-jqyf-y4dp-yn1w": {
+      "packageName": "filament/actions",
+      "affectedVersions": ">=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Hidden pivot attributes may be exposed in relationship UI state",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qv43-q4qj-j3gv",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/actions/2026-11-28-2.yaml"
+        }
+      ]
+    },
     "PKSA-jtyg-xcfb-tz6y": {
       "packageName": "web-token/jwt-signature",
       "affectedVersions": "<2.0.4",
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4964,7 +5286,7 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5216,7 +5538,7 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5286,7 +5608,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5431,6 +5753,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/http-client/CVE-2026-133750.yaml"
+        }
+      ]
+    },
+    "PKSA-mbjx-ngff-qg4s": {
+      "packageName": "filament/actions",
+      "affectedVersions": ">=4.12.0,<4.17.1|>=5.7.0,<5.12.1",
+      "cve": null,
+      "title": "Formula injection protection can be bypassed in generated exports",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-fmr3-x9wj-2j25",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/actions/2026-11-28-1.yaml"
         }
       ]
     },
@@ -5790,7 +6126,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5851,6 +6187,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "apache-solr-for-typo3/solr/CVE-2026-56095.yaml"
+        }
+      ]
+    },
+    "PKSA-np4m-hwxw-9pty": {
+      "packageName": "filament/schemas",
+      "affectedVersions": ">=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Mounted action authorization can be bypassed",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/schemas/2026-11-28-1.yaml"
         }
       ]
     },
@@ -6162,6 +6512,20 @@
         }
       ]
     },
+    "PKSA-pjn6-4v5s-1pdd": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=4.0.0,<4.15.0|>=5.0.0,<5.10.0",
+      "cve": null,
+      "title": "Existing resource pages may retain access to records after scope changes",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-6p72-cx74-63f5",
+      "reportedAt": "2026-10-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-10-08-1.yaml"
+        }
+      ]
+    },
     "PKSA-pkf7-4y19-7jgw": {
       "packageName": "silverstripe/framework",
       "affectedVersions": ">=4.0.0,<4.7.4",
@@ -6196,7 +6560,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6308,7 +6672,7 @@
       "cve": null,
       "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6327,6 +6691,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-framework/GHSA-jgv7-g4jg-6hqv.yaml"
+        }
+      ]
+    },
+    "PKSA-q7p6-368s-19tg": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=3.0.77,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Queued email verification may allow users to verify addresses they do not control",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-f8rw-5vfc-g5x5",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-11-28-2.yaml"
         }
       ]
     },
@@ -6462,7 +6840,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6582,6 +6960,20 @@
         }
       ]
     },
+    "PKSA-qtsg-x8mf-t4dd": {
+      "packageName": "elgentos/serversideanalytics2",
+      "affectedVersions": "<2.0.8",
+      "cve": null,
+      "title": "Missing cart ownership check in the AddGaUserId GraphQL mutation",
+      "link": "https://github.com/elgentos/magento2-serversideanalytics/security/advisories/GHSA-ph9j-6fvm-fr48",
+      "reportedAt": "2026-11-25 12:29:19",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/serversideanalytics2/GHSA-ph9j-6fvm-fr48.yaml"
+        }
+      ]
+    },
     "PKSA-qvjn-bkx3-2858": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -6694,6 +7086,20 @@
         }
       ]
     },
+    "PKSA-r75t-g5cb-68p7": {
+      "packageName": "filament/actions",
+      "affectedVersions": ">=3.0.0,<3.3.58|>=4.0.0,<4.17.0|>=5.0.0,<5.12.0",
+      "cve": null,
+      "title": "Disabled action schemas can still persist submitted state",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-48v4-qfrc-cp5m",
+      "reportedAt": "2026-11-21 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/actions/2026-11-21-2.yaml"
+        }
+      ]
+    },
     "PKSA-r7z9-bny3-vhf9": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -6705,6 +7111,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7934.yaml"
+        }
+      ]
+    },
+    "PKSA-r87w-xpm6-tsqd": {
+      "packageName": "netcarver/textile",
+      "affectedVersions": "<4.1.7",
+      "cve": null,
+      "title": "Quadratic backtracking in paragraph and heading line-break conversion",
+      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-xv54-7vfx-96j8",
+      "reportedAt": "2026-11-02 17:44:09",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "netcarver/textile/GHSA-xv54-7vfx-96j8.yaml"
         }
       ]
     },
@@ -6756,11 +7176,25 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-3vqw-452c-g726.yaml"
+        }
+      ]
+    },
+    "PKSA-rhnm-5c6f-xs36": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "View Parser auto-escaping bypass via sequential substitution leads to cross-site scripting (see GHSA-vgrf-mv2j-gp8w)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-vgrf-mv2j-gp8w",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-1.yaml"
         }
       ]
     },
@@ -6890,6 +7324,20 @@
         }
       ]
     },
+    "PKSA-rv6k-1vxd-4pnd": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "PHP code execution through Parser conditionals in user-editable templates (see GHSA-4q58-jw8x-8cm7)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-4q58-jw8x-8cm7",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-5.yaml"
+        }
+      ]
+    },
     "PKSA-rvt5-b8fy-rvhm": {
       "packageName": "easycorp/easyadmin-bundle",
       "affectedVersions": ">=4.0.0,<4.29.17|>=5.0.0,<5.10.2",
@@ -6952,7 +7400,7 @@
       "cve": null,
       "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7212,6 +7660,20 @@
         }
       ]
     },
+    "PKSA-src6-3rjb-q9pd": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.6",
+      "cve": null,
+      "title": "SQL injection via named bind placeholders inside already escaped values in Query Builder and $db->query() (see GHSA-25rf-99hr-7pmr)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-25rf-99hr-7pmr",
+      "reportedAt": "2026-11-01 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-11-01-4.yaml"
+        }
+      ]
+    },
     "PKSA-srvj-dsfz-1mqf": {
       "packageName": "run-as-root/magento2-prometheus-exporter",
       "affectedVersions": "<4.4.0",
@@ -7408,6 +7870,20 @@
         }
       ]
     },
+    "PKSA-td9n-qp6m-qm98": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=3.0.0,<3.3.58|>=4.0.0,<4.17.0|>=5.0.0,<5.12.0",
+      "cve": null,
+      "title": "Crafted repeated item keys can affect validation and disabled fields",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-p7xm-2qqv-j6pp",
+      "reportedAt": "2026-11-21 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-21-2.yaml"
+        }
+      ]
+    },
     "PKSA-tdvp-vvd4-7mgk": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -7506,6 +7982,20 @@
         }
       ]
     },
+    "PKSA-tpx2-95gx-cb2w": {
+      "packageName": "filament/actions",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Mounted action authorization can be bypassed",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/actions/2026-11-28-3.yaml"
+        }
+      ]
+    },
     "PKSA-tqjg-2d31-rxds": {
       "packageName": "drupal/core",
       "affectedVersions": ">=7.0.0,<7.62.0|>=8.0.0,<8.1.0|>=8.1.0,<8.2.0|>=8.2.0,<8.3.0|>=8.3.0,<8.4.0|>=8.4.0,<8.5.0|>=8.5.0,<8.5.9|>=8.6.0,<8.6.6",
@@ -7576,6 +8066,20 @@
         }
       ]
     },
+    "PKSA-v2vb-8vs2-zt46": {
+      "packageName": "elgentos/module-prismicio",
+      "affectedVersions": "<4.2.1",
+      "cve": null,
+      "title": "Server-side request forgery through the preview token",
+      "link": "https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-565q-h7w8-7hvh",
+      "reportedAt": "2026-11-25 12:29:44",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/module-prismicio/GHSA-565q-h7w8-7hvh.yaml"
+        }
+      ]
+    },
     "PKSA-v4f2-2xwp-p681": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -7615,6 +8119,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "twig/twig/CVE-2026-133770.yaml"
+        }
+      ]
+    },
+    "PKSA-v7k9-7zmf-6m6x": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.6",
+      "cve": null,
+      "title": "Mass assignment protection bypass in Model::replace() (see GHSA-jv74-fx4h-m63x)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-jv74-fx4h-m63x",
+      "reportedAt": "2026-11-01 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-11-01-2.yaml"
         }
       ]
     },
@@ -7702,6 +8220,20 @@
         }
       ]
     },
+    "PKSA-vgz6-rnnt-vjgc": {
+      "packageName": "elgentos/magento2-consentmode-v2",
+      "affectedVersions": "<1.1.1",
+      "cve": null,
+      "title": "Cross-site scripting in the Hyvä cookie banner, cached by the full-page cache",
+      "link": "https://github.com/elgentos/magento2-consentmode-v2/security/advisories/GHSA-jp82-8m8m-xf5w",
+      "reportedAt": "2026-11-25 12:29:51",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/magento2-consentmode-v2/GHSA-jp82-8m8m-xf5w.yaml"
+        }
+      ]
+    },
     "PKSA-vjy4-j52d-dcpp": {
       "packageName": "symfony/symfony",
       "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
@@ -7713,6 +8245,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/symfony/CVE-2026-133747.yaml"
+        }
+      ]
+    },
+    "PKSA-vk35-6dgn-cnb1": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.6",
+      "cve": null,
+      "title": "Path traversal in sanitize_filename() via backslash sequences (see GHSA-9j59-qcxw-q7qm)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9j59-qcxw-q7qm",
+      "reportedAt": "2026-11-01 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-11-01-3.yaml"
         }
       ]
     },
@@ -7932,7 +8478,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7954,13 +8500,27 @@
         }
       ]
     },
+    "PKSA-w93y-d9bz-q551": {
+      "packageName": "netcarver/textile",
+      "affectedVersions": "<4.1.10",
+      "cve": null,
+      "title": "Quadratic backtracing in span tag handling",
+      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-g2xq-387j-r2vx",
+      "reportedAt": "2026-11-26 13:13:09",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "netcarver/textile/GHSA-g2xq-387j-r2vx.yaml"
+        }
+      ]
+    },
     "PKSA-wb8d-mpq3-3b7k": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<2.0.4",
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8080,6 +8640,34 @@
         }
       ]
     },
+    "PKSA-wq7z-bcn9-1q6s": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.5",
+      "cve": null,
+      "title": "Upload validation bypass via trailing dots and embedded PHP extensions (see GHSA-4hwf-v4mp-hf6c)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-4hwf-v4mp-hf6c",
+      "reportedAt": "2026-10-09 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-10-09-2.yaml"
+        }
+      ]
+    },
+    "PKSA-wry4-pzwr-3r84": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=4.0.0,<4.17.0|>=5.0.0,<5.12.0",
+      "cve": null,
+      "title": "Bundled Livewire requests can mix panel tenancy context",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-gp6w-mvvj-9vxp",
+      "reportedAt": "2026-11-21 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-11-21-1.yaml"
+        }
+      ]
+    },
     "PKSA-ws7m-s1y9-vkw6": {
       "packageName": "contao/contao",
       "affectedVersions": ">=5.0.0,<5.3.50|>=5.4.0,<5.7.12",
@@ -8142,7 +8730,7 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8220,6 +8808,20 @@
         }
       ]
     },
+    "PKSA-x99b-t2jn-wjv2": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "RichEditor attachment authorization bypasses may expose private files",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-h942-2fcp-6xcf",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-11-28-1.yaml"
+        }
+      ]
+    },
     "PKSA-xc65-qxpn-2x5q": {
       "packageName": "sgalinski/sg-cookie-optin",
       "affectedVersions": ">=8.0.0,<8.1.12|<7.4.6",
@@ -8259,6 +8861,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "syssy/syssy-typo3-extension/CVE-2026-77130.yaml"
+        }
+      ]
+    },
+    "PKSA-xfy2-36jt-8btn": {
+      "packageName": "filament/filament",
+      "affectedVersions": ">=3.0.0,<3.3.57|>=4.0.0,<4.15.2|>=5.0.0,<5.10.2",
+      "cve": null,
+      "title": "Tenant name tooltips can be used for XSS",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-9f9v-vm6w-3wx6",
+      "reportedAt": "2026-10-14 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/filament/2026-10-14-1.yaml"
         }
       ]
     },
@@ -8310,11 +8926,25 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption-algorithm-experimental/GHSA-j265-mg9q-wpv9.yaml"
+        }
+      ]
+    },
+    "PKSA-xr2x-4r3c-vyzp": {
+      "packageName": "filament/tables",
+      "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
+      "cve": null,
+      "title": "Mounted action authorization can be bypassed",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-qvqf-qc49-v7f8",
+      "reportedAt": "2026-11-28 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/tables/2026-11-28-2.yaml"
         }
       ]
     },
@@ -8357,6 +8987,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "apache-solr-for-typo3/solr/CVE-2026-56094.yaml"
+        }
+      ]
+    },
+    "PKSA-y172-yvmm-1frv": {
+      "packageName": "elgentos/magento2-inventory-log",
+      "affectedVersions": "<1.2.2",
+      "cve": null,
+      "title": "Missing ACL check on inventory log admin controllers",
+      "link": "https://github.com/elgentos/magento2-inventory-log/security/advisories/GHSA-cvx9-cq2w-3h3p",
+      "reportedAt": "2026-11-25 12:25:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "elgentos/magento2-inventory-log/GHSA-cvx9-cq2w-3h3p.yaml"
         }
       ]
     },
@@ -8604,7 +9248,7 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-11-27 00:00:00",
+      "reportedAt": "2026-11-30 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8693,6 +9337,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "jweiland/clubdirectory/CVE-2026-77141.yaml"
+        }
+      ]
+    },
+    "PKSA-zmd3-dn2z-1ts9": {
+      "packageName": "filament/forms",
+      "affectedVersions": ">=4.0.0,<4.15.0|>=5.0.0,<5.10.0",
+      "cve": null,
+      "title": "Imported RichEditor custom block previews can be used for XSS",
+      "link": "https://github.com/filamentphp/filament/security/advisories/GHSA-9g92-9qj5-cqjc",
+      "reportedAt": "2026-10-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "filament/forms/2026-10-08-2.yaml"
         }
       ]
     },

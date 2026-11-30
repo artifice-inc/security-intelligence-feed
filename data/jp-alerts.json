@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-11-27T04:18:34Z",
+  "updated_at": "2026-11-30T03:30:16Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU98354779",
+      "title": "Siemens製品に対するアップデート（2026年11月）",
+      "link": "https://jvn.jp/vu/JVNVU98354779/",
+      "date": "2026-11-30T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-11-05T02:29:21Z"
+    },
     {
       "source": "jvn",
       "id": "JVN36592422",
@@ -72,16 +82,6 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-11-25T04:55:59Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVNVU98354779",
-      "title": "Siemens製品に対するアップデート（2026年11月）",
-      "link": "https://jvn.jp/vu/JVNVU98354779/",
-      "date": "2026-11-25T09:15:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-11-05T02:29:21Z"
     },
     {
       "source": "jvn",

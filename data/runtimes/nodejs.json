@@ -1,6 +1,6 @@
 {
   "runtime": "nodejs",
-  "updated_at": "2026-11-26T17:46:20Z",
+  "updated_at": "2026-12-02T17:33:28Z",
   "branches": [
     {
       "branch": "1",
@@ -168,7 +168,7 @@
       "state": "lts",
       "security_support_end": "2028-04-30",
       "is_eol": false,
-      "latest_version": "24.22.3"
+      "latest_version": "24.23.0"
     },
     {
       "branch": "25",
@@ -182,7 +182,7 @@
       "state": "lts",
       "security_support_end": "2029-04-30",
       "is_eol": false,
-      "latest_version": "26.13.1"
+      "latest_version": "26.14.0"
     }
   ],
   "advisories": [

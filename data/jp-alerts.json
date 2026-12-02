@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-01T10:57:55Z",
+  "updated_at": "2026-12-02T17:33:28Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN78644665",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "link": "https://jvn.jp/jp/JVN78644665/",
+      "date": "2026-12-02T12:00:30+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN02532046",
+      "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
+      "link": "https://jvn.jp/jp/JVN02532046/",
+      "date": "2026-12-02T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN88590921",
+      "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
+      "link": "https://jvn.jp/jp/JVN88590921/",
+      "date": "2026-12-02T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU93781704",
+      "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
+      "link": "https://jvn.jp/vu/JVNVU93781704/",
+      "date": "2026-12-02T09:30:30+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU96910018",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）",
+      "link": "https://jvn.jp/vu/JVNVU96910018/",
+      "date": "2026-12-02T09:30:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94213869",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "link": "https://jvn.jp/vu/JVNVU94213869/",
+      "date": "2026-12-02T09:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "wr261202",
+      "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
+      "link": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
+      "date": "2026-12-02T09:07+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
     {
       "source": "jvn",
       "id": "JVN73624238",

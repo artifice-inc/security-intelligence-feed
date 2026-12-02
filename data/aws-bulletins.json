@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-11-30T20:20:41Z",
+  "updated_at": "2026-12-02T17:33:28Z",
   "items": [
+    {
+      "id": "2026-206-aws",
+      "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-206-aws/",
+      "rss_pub_date": "2026-12-01T21:12:05Z",
+      "cves": [
+        "CVE-2026-137931",
+        "CVE-2026-137932",
+        "CVE-2026-137933",
+        "CVE-2026-137934",
+        "CVE-2026-137935"
+      ],
+      "first_seen_at": "2026-12-02T17:33:28Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-205-aws",
+      "title": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-205-aws/",
+      "rss_pub_date": "2026-12-01T19:45:30Z",
+      "cves": [
+        "CVE-2026-139820"
+      ],
+      "first_seen_at": "2026-12-02T17:33:28Z",
+      "last_changed_at": null
+    },
     {
       "id": "2026-204-aws",
       "title": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",

@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-02T17:33:28Z",
+  "updated_at": "2026-12-03T21:36:09Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN12986769",
+      "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+      "link": "https://jvn.jp/jp/JVN12986769/",
+      "date": "2026-12-03T14:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-03T21:36:09Z"
+    },
     {
       "source": "jvn",
       "id": "JVN78644665",

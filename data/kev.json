@@ -1,8 +1,15 @@
 {
-  "fetched_at": "2026-12-02T17:33:28Z",
+  "fetched_at": "2026-12-03T21:36:09Z",
   "ok": true,
-  "catalog_version": "2026.11.30",
+  "catalog_version": "2026.12.03",
   "records": [
+    {
+      "cveID": "CVE-2026-87887",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "dateAdded": "2026-12-03",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-125160",
       "vendorProject": "TYPO3",

@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-11-29T03:05:53Z",
-  "updated_since": 1796333469,
+  "updated_since": 1796382050,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -6078,20 +6078,6 @@
         }
       ]
     },
-    "PKSA-mxm6-h6dq-vmtc": {
-      "packageName": "silverstripe/framework",
-      "affectedVersions": "<6.2.13",
-      "cve": "CVE-2026-91110",
-      "title": "CVE-2026-91110 - XSS using control bytes",
-      "link": "https://www.silverstripe.org/download/security-releases/cve-2026-91110",
-      "reportedAt": "2026-10-28 01:56:26",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "silverstripe/framework/CVE-2026-91110.yaml"
-        }
-      ]
-    },
     "PKSA-mxzj-97qp-vz74": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -8612,20 +8598,6 @@
         }
       ]
     },
-    "PKSA-vyds-y4jb-5ff4": {
-      "packageName": "silverstripe/userforms",
-      "affectedVersions": "<7.1.4",
-      "cve": "CVE-2026-91111",
-      "title": "CVE-2026-91111 - Uploaded XML XSS",
-      "link": "https://www.silverstripe.org/download/security-releases/cve-2026-91111",
-      "reportedAt": "2026-10-28 02:02:02",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "silverstripe/userforms/CVE-2026-91111.yaml"
-        }
-      ]
-    },
     "PKSA-vz5f-wd4z-2kf4": {
       "packageName": "contao-components/colorbox",
       "affectedVersions": ">=1.0.0,<1.6.4.3",
@@ -8637,20 +8609,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao-components/colorbox/2026-08-25.yaml"
-        }
-      ]
-    },
-    "PKSA-w1yx-v3g8-nw8g": {
-      "packageName": "silverstripe/userforms",
-      "affectedVersions": "<7.1.4",
-      "cve": "CVE-2026-88992",
-      "title": "CVE-2026-88992 - Userforms CSV export restricted file access",
-      "link": "https://www.silverstripe.org/download/security-releases/cve-2026-88992",
-      "reportedAt": "2026-10-28 02:02:02",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "silverstripe/userforms/CVE-2026-88992.yaml"
         }
       ]
     },

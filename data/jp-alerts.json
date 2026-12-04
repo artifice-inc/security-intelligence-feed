@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-03T21:36:09Z",
+  "updated_at": "2026-12-04T11:05:50Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU93684101",
+      "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU93684101/",
+      "date": "2026-12-04T11:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-04T11:05:50Z"
+    },
     {
       "source": "jvn",
       "id": "JVN12986769",

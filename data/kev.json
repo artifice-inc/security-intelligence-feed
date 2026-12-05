@@ -1,8 +1,29 @@
 {
-  "fetched_at": "2026-12-04T11:05:50Z",
+  "fetched_at": "2026-12-05T03:40:26Z",
   "ok": true,
-  "catalog_version": "2026.12.03",
+  "catalog_version": "2026.12.04",
   "records": [
+    {
+      "cveID": "CVE-2026-139934",
+      "vendorProject": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "dateAdded": "2026-12-04",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-80325",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "dateAdded": "2026-12-04",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-80326",
+      "vendorProject": "Ping Identity",
+      "product": "PingIDM",
+      "dateAdded": "2026-12-04",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-87887",
       "vendorProject": "Acronis",

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T11:05:50Z",
+  "updated_at": "2026-12-05T03:40:26Z",
   "cursor": {
-    "modified_date": "2026-12-04",
-    "cve_id": "CVE-2026-99975"
+    "modified_date": "2026-12-05",
+    "cve_id": "CVE-2026-143400"
   },
   "backfill_complete": true,
-  "last_success_date": "2026-12-04",
+  "last_success_date": "2026-12-05",
   "retry": [],
   "known_packages": [
     "amzn1/kernel",
@@ -706,6 +706,157 @@
       "modified_date": "2026-12-01",
       "kev": false,
       "url": "https://explore.alas.aws.amazon.com/CVE-2026-139521.html",
+      "packages": [
+        {
+          "key": "amzn2/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.10",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.15",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.12",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.18",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143165",
+      "severity": "Important",
+      "cvss_vectors": [
+        "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      ],
+      "public_date": "2026-12-03",
+      "modified_date": "2026-12-05",
+      "kev": false,
+      "url": "https://explore.alas.aws.amazon.com/CVE-2026-143165.html",
+      "packages": [
+        {
+          "key": "amzn2/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.10",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.15",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.12",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.18",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143284",
+      "severity": "Important",
+      "cvss_vectors": [
+        "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      ],
+      "public_date": "2026-12-03",
+      "modified_date": "2026-12-05",
+      "kev": false,
+      "url": "https://explore.alas.aws.amazon.com/CVE-2026-143284.html",
+      "packages": [
+        {
+          "key": "amzn2/kernel@kernel-5.10",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143382",
+      "severity": "Important",
+      "cvss_vectors": [
+        "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H"
+      ],
+      "public_date": "2026-12-03",
+      "modified_date": "2026-12-05",
+      "kev": false,
+      "url": "https://explore.alas.aws.amazon.com/CVE-2026-143382.html",
       "packages": [
         {
           "key": "amzn2/kernel",
@@ -2109,6 +2260,54 @@
       ]
     },
     {
+      "cve": "CVE-2026-90037",
+      "severity": "Important",
+      "cvss_vectors": [
+        "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      ],
+      "public_date": "2026-09-16",
+      "modified_date": "2026-12-04",
+      "kev": false,
+      "url": "https://explore.alas.aws.amazon.com/CVE-2026-90037.html",
+      "packages": [
+        {
+          "key": "amzn2/kernel",
+          "status": "Fixed",
+          "advisory": "ALAS2-2026-4180",
+          "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2-2026-4180.html",
+          "released": "2026-12-04"
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.10",
+          "status": "Fixed",
+          "advisory": "ALAS2KERNEL-5.10-2026-141",
+          "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-141.html",
+          "released": "2026-12-04"
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.15",
+          "status": "Fixed",
+          "advisory": "ALAS2KERNEL-5.15-2026-124",
+          "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-124.html",
+          "released": "2026-12-04"
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        }
+      ]
+    },
+    {
       "cve": "CVE-2026-90103",
       "severity": "Important",
       "cvss_vectors": [
@@ -3173,10 +3372,10 @@
         },
         {
           "key": "amzn2023/kernel6.18",
-          "status": "PendingFix",
-          "advisory": null,
-          "advisory_url": null,
-          "released": null
+          "status": "Fixed",
+          "advisory": "ALAS2023-2026-3538",
+          "advisory_url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3538.html",
+          "released": "2026-11-27"
         }
       ]
     },

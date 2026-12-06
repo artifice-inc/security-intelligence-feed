@@ -1,6 +1,6 @@
 {
-  "full_sync_at": "2026-11-29T03:05:53Z",
-  "updated_since": 1796487699,
+  "full_sync_at": "2026-12-06T03:18:51Z",
+  "updated_since": 1796526831,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",

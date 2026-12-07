@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T11:05:50Z",
+  "updated_at": "2026-12-07T20:51:20Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN63837644",
+      "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+      "link": "https://jvn.jp/jp/JVN63837644/",
+      "date": "2026-12-07T14:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-07T20:51:20Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU97751833",
+      "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU97751833/",
+      "date": "2026-12-07T13:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-07T20:51:20Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU93684101",

@@ -1,8 +1,15 @@
 {
-  "fetched_at": "2026-12-07T03:34:27Z",
+  "fetched_at": "2026-12-07T20:51:20Z",
   "ok": true,
-  "catalog_version": "2026.12.04",
+  "catalog_version": "2026.12.07",
   "records": [
+    {
+      "cveID": "CVE-2026-145693",
+      "vendorProject": "Microsoft",
+      "product": "Exchange Server",
+      "dateAdded": "2026-12-07",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-139934",
       "vendorProject": "Microsoft",

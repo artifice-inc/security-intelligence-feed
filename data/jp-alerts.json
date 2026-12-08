@@ -1,15 +1,45 @@
 {
-  "updated_at": "2026-12-07T20:51:20Z",
+  "updated_at": "2026-12-08T07:45:01Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN33436631",
+      "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "link": "https://jvn.jp/jp/JVN33436631/",
+      "date": "2026-12-08T15:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-10-24T17:52:00Z"
+    },
     {
       "source": "jvn",
       "id": "JVN63837644",
       "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
       "link": "https://jvn.jp/jp/JVN63837644/",
-      "date": "2026-12-07T14:00:00+09:00",
+      "date": "2026-12-08T14:00:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-07T20:51:20Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN41107759",
+      "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN41107759/",
+      "date": "2026-12-08T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-08T07:45:01Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN95360045",
+      "title": "Tera Termにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN95360045/",
+      "date": "2026-12-08T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-08T07:45:01Z"
     },
     {
       "source": "jvn",
@@ -1121,16 +1151,6 @@
       "title": "アツミ電氣製DVRに利用可能な非公開機能を悪用される問題",
       "link": "https://jvn.jp/jp/JVN88864366/",
       "date": "2026-10-20T14:00:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-10-24T17:52:00Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVN33436631",
-      "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
-      "link": "https://jvn.jp/jp/JVN33436631/",
-      "date": "2026-10-20T12:00:15+09:00",
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-10-24T17:52:00Z"

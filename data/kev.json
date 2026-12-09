@@ -1,8 +1,50 @@
 {
-  "fetched_at": "2026-12-09T06:48:38Z",
+  "fetched_at": "2026-12-09T22:32:29Z",
   "ok": true,
-  "catalog_version": "2026.12.08",
+  "catalog_version": "2026.12.09",
   "records": [
+    {
+      "cveID": "CVE-2026-23871",
+      "vendorProject": "Meta Platforms",
+      "product": "WhatsApp",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-52910",
+      "vendorProject": "Linux",
+      "product": "Kernel",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-142748",
+      "vendorProject": "Microsoft",
+      "product": ".NET Framework",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-145717",
+      "vendorProject": "F5",
+      "product": "BIG-IP APM",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-144435",
+      "vendorProject": "F5",
+      "product": "AI Guardrails and Red Team",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-131530",
+      "vendorProject": "Cisco",
+      "product": "Secure Email Gateway",
+      "dateAdded": "2026-12-09",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-145693",
       "vendorProject": "Microsoft",

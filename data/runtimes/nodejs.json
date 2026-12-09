@@ -1,6 +1,6 @@
 {
   "runtime": "nodejs",
-  "updated_at": "2026-12-02T17:33:28Z",
+  "updated_at": "2026-12-09T22:32:29Z",
   "branches": [
     {
       "branch": "1",
@@ -154,7 +154,7 @@
       "state": "lts",
       "security_support_end": "2027-04-30",
       "is_eol": false,
-      "latest_version": "22.23.5"
+      "latest_version": "22.24.0"
     },
     {
       "branch": "23",
@@ -168,7 +168,7 @@
       "state": "lts",
       "security_support_end": "2028-04-30",
       "is_eol": false,
-      "latest_version": "24.23.0"
+      "latest_version": "24.24.0"
     },
     {
       "branch": "25",
@@ -182,7 +182,7 @@
       "state": "lts",
       "security_support_end": "2029-04-30",
       "is_eol": false,
-      "latest_version": "26.14.0"
+      "latest_version": "26.15.0"
     }
   ],
   "advisories": [
@@ -4790,6 +4790,34 @@
       "published_at": null
     },
     {
+      "key": "CVE-2026-123873",
+      "aliases": [
+        "CVE-2026-123873",
+        "NODE-CORE-233"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
       "key": "CVE-2026-123874",
       "aliases": [
         "CVE-2026-123874",
@@ -4894,6 +4922,446 @@
       ],
       "source_urls": [
         "https://nodejs.org/en/blog/vulnerability/november-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143884",
+      "aliases": [
+        "CVE-2026-143884",
+        "NODE-CORE-220"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143936",
+      "aliases": [
+        "CVE-2026-143936",
+        "NODE-CORE-221"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "24.x || 26.x",
+          "patched": "^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143937",
+      "aliases": [
+        "CVE-2026-143937",
+        "NODE-CORE-223"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143938",
+      "aliases": [
+        "CVE-2026-143938",
+        "NODE-CORE-224"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143940",
+      "aliases": [
+        "CVE-2026-143940",
+        "NODE-CORE-225"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143941",
+      "aliases": [
+        "CVE-2026-143941",
+        "NODE-CORE-226"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143942",
+      "aliases": [
+        "CVE-2026-143942",
+        "NODE-CORE-227"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143943",
+      "aliases": [
+        "CVE-2026-143943",
+        "NODE-CORE-228"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143946",
+      "aliases": [
+        "CVE-2026-143946",
+        "NODE-CORE-229"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "26.x",
+          "patched": "^26.15.0",
+          "fixed_versions": [
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143947",
+      "aliases": [
+        "CVE-2026-143947",
+        "NODE-CORE-232"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143948",
+      "aliases": [
+        "CVE-2026-143948",
+        "NODE-CORE-234"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-143949",
+      "aliases": [
+        "CVE-2026-143949",
+        "NODE-CORE-235"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "24.x || 26.x",
+          "patched": "^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-144275",
+      "aliases": [
+        "CVE-2026-144275",
+        "NODE-CORE-222"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-144276",
+      "aliases": [
+        "CVE-2026-144276",
+        "NODE-CORE-230"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-144277",
+      "aliases": [
+        "CVE-2026-144277",
+        "NODE-CORE-231"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+      ],
+      "published_at": null
+    },
+    {
+      "key": "CVE-2026-144283",
+      "aliases": [
+        "CVE-2026-144283",
+        "NODE-CORE-236"
+      ],
+      "ranges": [
+        {
+          "type": "NODE_SEMVER",
+          "vulnerable": "22.x || 24.x || 26.x",
+          "patched": "^22.24.0 || ^24.24.0 || ^26.15.0",
+          "fixed_versions": [
+            "22.24.0",
+            "24.24.0",
+            "26.15.0"
+          ]
+        }
+      ],
+      "fixed_versions": [
+        "22.24.0",
+        "24.24.0",
+        "26.15.0"
+      ],
+      "source_urls": [
+        "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
       ],
       "published_at": null
     },

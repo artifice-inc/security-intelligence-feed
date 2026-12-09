@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-08T07:45:01Z",
+  "updated_at": "2026-12-09T06:48:38Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN47533099",
+      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+      "link": "https://jvn.jp/jp/JVN47533099/",
+      "date": "2026-12-09T14:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "at260037",
+      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260037.html",
+      "date": "2026-12-09T12:11+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "at260038",
+      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260038.html",
+      "date": "2026-12-09T12:11+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN72414978",
+      "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
+      "link": "https://jvn.jp/jp/JVN72414978/",
+      "date": "2026-12-09T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "wr261209",
+      "title": "Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性",
+      "link": "https://www.jpcert.or.jp/wr/2026/wr261209.html#11",
+      "date": "2026-12-09T09:30+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94213869",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "link": "https://jvn.jp/vu/JVNVU94213869/",
+      "date": "2026-12-09T09:15:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94173034",
+      "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU94173034/",
+      "date": "2026-12-09T09:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94133454",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）",
+      "link": "https://jvn.jp/vu/JVNVU94133454/",
+      "date": "2026-12-09T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "ipa",
+      "id": "1209-adobereader.html",
+      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+      "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+      "date": "2026-12-09T00:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
+    {
+      "source": "ipa",
+      "id": "1209-ms.html",
+      "title": "Microsoft 製品の脆弱性対策について(2026年12月)",
+      "link": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "date": "2026-12-09T00:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-09T06:48:38Z"
+    },
     {
       "source": "jvn",
       "id": "JVN33436631",
@@ -117,16 +217,6 @@
       "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）",
       "link": "https://jvn.jp/vu/JVNVU96910018/",
       "date": "2026-12-02T09:30:15+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-02T17:33:28Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVNVU94213869",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "link": "https://jvn.jp/vu/JVNVU94213869/",
-      "date": "2026-12-02T09:30:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-02T17:33:28Z"

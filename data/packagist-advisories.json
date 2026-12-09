@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-06T03:18:51Z",
-  "updated_since": 1796715601,
+  "updated_since": 1796798618,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -484,7 +484,7 @@
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -512,7 +512,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -526,7 +526,7 @@
       "cve": null,
       "title": "Metadata status report check reads a single report and ignores REVOKED",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -876,7 +876,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -951,6 +951,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/symfony/CVE-2026-134792.yaml"
+        }
+      ]
+    },
+    "PKSA-3hv7-sqvk-2by3": {
+      "packageName": "rissc/module-printformer",
+      "affectedVersions": "<101.7.8",
+      "cve": null,
+      "title": "Multiple vulnerabilities including SQL injection, unauthenticated callbacks and IDOR",
+      "link": "https://github.com/risscsolutions/printformer-magento-2/security/advisories/GHSA-q2xr-656r-8846",
+      "reportedAt": "2026-12-04 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "rissc/module-printformer/2026-12-04-1.yaml"
         }
       ]
     },
@@ -1071,7 +1085,7 @@
       "affectedVersions": ">=2.0,<2.1|>=2.1,<2.2|>=2.2,<2.2.6",
       "cve": "CVE-2016-6485",
       "title": "Unauthenticated crypto and weak IV in Magento\\Framework\\Encryption",
-      "link": "http://www.openwall.com/lists/oss-security/2016/07/19/3",
+      "link": "https://www.openwall.com/lists/oss-security/2016/07/19/3",
       "reportedAt": "2018-06-27 14:12:00",
       "sources": [
         {
@@ -2444,7 +2458,7 @@
       "cve": null,
       "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -2738,7 +2752,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3522,7 +3536,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3676,7 +3690,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3970,7 +3984,7 @@
       "cve": null,
       "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4096,7 +4110,7 @@
       "cve": null,
       "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4250,7 +4264,7 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4306,7 +4320,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4782,7 +4796,7 @@
       "cve": null,
       "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4824,7 +4838,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4936,7 +4950,7 @@
       "cve": null,
       "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5034,7 +5048,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5720,7 +5734,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5748,7 +5762,7 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5986,7 +6000,7 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6070,7 +6084,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6336,7 +6350,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6453,6 +6467,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/security-guard/CVE-2026-133749.yaml"
+        }
+      ]
+    },
+    "PKSA-mzqs-mp8p-vkcs": {
+      "packageName": "contao-components/colorbox",
+      "affectedVersions": ">=1.0.0,<1.6.4.6",
+      "cve": null,
+      "title": "Cross-site scripting via non-image href values",
+      "link": "https://github.com/contao-components/colorbox/security/advisories/GHSA-9v7q-hcmj-763m",
+      "reportedAt": "2026-12-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "contao-components/colorbox/2026-12-08.yaml"
         }
       ]
     },
@@ -6602,7 +6630,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6932,6 +6960,20 @@
         }
       ]
     },
+    "PKSA-p93z-m9jw-kvt3": {
+      "packageName": "rhyru9/waffle",
+      "affectedVersions": "<0.2.1",
+      "cve": null,
+      "title": "Shared normalisation deletes /*...*/ content, allowing a systematic parameter-level WAF bypass",
+      "link": "https://github.com/Rhyru9/Waffle/security/advisories/GHSA-9jq6-c4jj-qxj2",
+      "reportedAt": "2026-12-08 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "rhyru9/waffle/2026-12-08-1.yaml"
+        }
+      ]
+    },
     "PKSA-p95h-d713-w1tb": {
       "packageName": "typo3/cms-form",
       "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
@@ -7064,7 +7106,7 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7162,7 +7204,7 @@
       "cve": null,
       "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7344,7 +7386,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7708,7 +7750,7 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7974,7 +8016,7 @@
       "cve": null,
       "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8450,7 +8492,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9136,7 +9178,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9178,7 +9220,7 @@
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9416,7 +9458,7 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9500,7 +9542,7 @@
       "cve": null,
       "title": "Denial of service through the shared headers of a general JSON JWE processed again for each recipient",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9640,7 +9682,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9654,7 +9696,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9813,20 +9855,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "hms5232/laravel-swagger/2026-10-23-1.yaml"
-        }
-      ]
-    },
-    "PKSA-yd6k-t2gh-1m43": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.27.0",
-      "cve": "CVE-2026-46636",
-      "title": "Sandbox filter, tag and function allow-list bypass when sandbox state changes between renders",
-      "link": "https://symfony.com/blog/cve-2026-46636-sandbox-filter-tag-and-function-allow-list-bypass-when-sandbox-state-changes-between-renders",
-      "reportedAt": "2026-05-27 15:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-46636.yaml"
         }
       ]
     },
@@ -9990,7 +10018,7 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-07 00:00:00",
+      "reportedAt": "2026-12-08 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",

@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T07:45:01Z",
+  "updated_at": "2026-12-09T06:48:38Z",
   "cursor": {
-    "modified_date": "2026-12-08",
-    "cve_id": "CVE-2026-145921"
+    "modified_date": "2026-12-09",
+    "cve_id": "CVE-2026-143366"
   },
   "backfill_complete": true,
-  "last_success_date": "2026-12-08",
+  "last_success_date": "2026-12-09",
   "retry": [],
   "known_packages": [
     "amzn1/kernel",
@@ -1588,6 +1588,68 @@
         },
         {
           "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-143522",
+      "severity": "Important",
+      "cvss_vectors": [
+        "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      ],
+      "public_date": "2026-12-07",
+      "modified_date": "2026-12-08",
+      "kev": false,
+      "url": "https://explore.alas.aws.amazon.com/CVE-2026-143522.html",
+      "packages": [
+        {
+          "key": "amzn2/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.10",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.15",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2/kernel@kernel-5.4",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.12",
+          "status": "PendingFix",
+          "advisory": null,
+          "advisory_url": null,
+          "released": null
+        },
+        {
+          "key": "amzn2023/kernel6.18",
           "status": "PendingFix",
           "advisory": null,
           "advisory_url": null,

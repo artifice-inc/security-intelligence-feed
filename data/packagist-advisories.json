@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-06T03:18:51Z",
-  "updated_since": 1796855249,
+  "updated_since": 1796948007,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -111,20 +111,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "sicor/sic-address/CVE-2026-138250.yaml"
-        }
-      ]
-    },
-    "PKSA-1b51-1qqv-synq": {
-      "packageName": "symfony/serializer",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133761",
-      "title": "CVE-2026-133761: CsvEncoder Nests Rows Once per Key Separator of a Header, Letting a Small CSV Payload Crash PHP",
-      "link": "https://symfony.com/cve-2026-133761",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/serializer/CVE-2026-133761.yaml"
         }
       ]
     },
@@ -240,20 +226,6 @@
         }
       ]
     },
-    "PKSA-1pxk-pvfd-vt8h": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=5.3.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Insert tag injection in the breadcrumb module on 404 pages (see GHSA-6m74-9w88-r3fh)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-6m74-9w88-r3fh",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-10.yaml"
-        }
-      ]
-    },
     "PKSA-1syt-87gb-gmwr": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": "<1.6.2",
@@ -352,20 +324,6 @@
         }
       ]
     },
-    "PKSA-23jc-4gdx-fh2z": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.1.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "routeName URLs skip access_control rules that match on route attributes",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-c5xv-2j99-45jj",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-c5xv-2j99-45jj.yaml"
-        }
-      ]
-    },
     "PKSA-23rp-9kc5-4vvq": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -391,34 +349,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8124.yaml"
-        }
-      ]
-    },
-    "PKSA-24ph-xkrh-y79j": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-118514",
-      "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
-      "link": "https://symfony.com/cve-2026-118514",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/CVE-2026-118514.yaml"
-        }
-      ]
-    },
-    "PKSA-25y7-pf69-6pwd": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Session-scoped objects survive session destruction and leak into a new session",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-w6rr-3vvx-9vvh",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-1.yaml"
         }
       ]
     },
@@ -484,7 +414,7 @@
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -512,7 +442,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -526,7 +456,7 @@
       "cve": null,
       "title": "Metadata status report check reads a single report and ignores REVOKED",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -646,34 +576,6 @@
         }
       ]
     },
-    "PKSA-2vy6-qchn-f13r": {
-      "packageName": "symfony/routing",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133754",
-      "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
-      "link": "https://symfony.com/cve-2026-133754",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/routing/CVE-2026-133754.yaml"
-        }
-      ]
-    },
-    "PKSA-2w11-jnmw-7vn5": {
-      "packageName": "silverstripe/framework",
-      "affectedVersions": "<6.2.13",
-      "cve": "CVE-2026-91114",
-      "title": "CVE-2026-91114 - Stored XSS via unescaped permission in PermissionCheckboxSetField",
-      "link": "https://www.silverstripe.org/download/security-releases/cve-2026-91114",
-      "reportedAt": "2026-10-28 01:56:26",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "silverstripe/framework/CVE-2026-91114.yaml"
-        }
-      ]
-    },
     "PKSA-2w2n-n82j-hmx2": {
       "packageName": "filament/forms",
       "affectedVersions": ">=4.5.0,<4.17.0|>=5.0.0,<5.12.0",
@@ -688,20 +590,6 @@
         }
       ]
     },
-    "PKSA-2xyw-sdzb-ywxg": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=3.23.0,<3.31.1",
-      "cve": "CVE-2026-133765",
-      "title": "CVE-2026-133765: Sandbox `__toString()` policy bypass via assignment and destructuring expressions",
-      "link": "https://symfony.com/cve-2026-133765",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133765.yaml"
-        }
-      ]
-    },
     "PKSA-2zm6-dttg-zzbh": {
       "packageName": "wallabag/tcpdf",
       "affectedVersions": "<6.2.22",
@@ -713,20 +601,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "wallabag/tcpdf/CVE-2018-17057.yaml"
-        }
-      ]
-    },
-    "PKSA-2zvc-7x4m-kphn": {
-      "packageName": "react/http",
-      "affectedVersions": ">=1.0.0,<1.11.1",
-      "cve": null,
-      "title": "Unbounded HTTP Client Response Header Buffering Leads to Memory Exhaustion DoS in react/http",
-      "link": "https://github.com/reactphp/http/security/advisories/GHSA-g4f2-2pf3-2pwj",
-      "reportedAt": "2026-09-09 09:11:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "react/http/GHSA-g4f2-2pf3-2pwj.yaml"
         }
       ]
     },
@@ -755,20 +629,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-framework/GHSA-p8cj-mmjr-5c2m.yaml"
-        }
-      ]
-    },
-    "PKSA-32dn-k7sj-x6b5": {
-      "packageName": "amphp/http-server",
-      "affectedVersions": ">=3.0.0-beta1,<3.4.4|>=2.0.0-rc1,<2.1.10",
-      "cve": "CVE-2025-8671",
-      "title": "Denial of Service via \"MadeYouReset\" vulnerability",
-      "link": "https://github.com/amphp/http-server/security/advisories/GHSA-8grv-jq2g-cfhw",
-      "reportedAt": "2026-02-08 22:45:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "amphp/http-server/CVE-2025-8671.yaml"
         }
       ]
     },
@@ -876,7 +736,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -937,20 +797,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/ux-icons/CVE-2026-133775.yaml"
-        }
-      ]
-    },
-    "PKSA-3hh6-9b9w-nmcs": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=4.3.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134792",
-      "title": "CVE-2026-134792: HttpClient Lets the Proxy Header of a Request Choose the Proxy of Outgoing Requests in HTTP Workers That Run Under the CLI SAPI",
-      "link": "https://symfony.com/cve-2026-134792",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-134792.yaml"
         }
       ]
     },
@@ -1122,20 +968,6 @@
         }
       ]
     },
-    "PKSA-455j-x2ky-s2n8": {
-      "packageName": "symfony/filesystem",
-      "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135803",
-      "title": "CVE-2026-135803: Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-      "link": "https://symfony.com/cve-2026-135803",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/filesystem/CVE-2026-135803.yaml"
-        }
-      ]
-    },
     "PKSA-486n-vypc-8bw8": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -1262,20 +1094,6 @@
         }
       ]
     },
-    "PKSA-4m1f-m6bx-wtv1": {
-      "packageName": "typo3/cms-core",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125161",
-      "title": "TYPO3-CORE-SA-2026-030: Open Redirection in URL Sanitization",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-030",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-core/CVE-2026-125161.yaml"
-        }
-      ]
-    },
     "PKSA-4nqr-jbhc-6rpj": {
       "packageName": "neos/neos",
       "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
@@ -1329,20 +1147,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "sylius/sylius/2018-07-09.yaml"
-        }
-      ]
-    },
-    "PKSA-4wfn-d5pp-77bg": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "HTML sanitizer is vulnerable to DOM clobbering (see GHSA-58r4-2p86-jp4x)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-58r4-2p86-jp4x",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-1.yaml"
         }
       ]
     },
@@ -1458,20 +1262,6 @@
         }
       ]
     },
-    "PKSA-59pp-zpks-w3hf": {
-      "packageName": "symfony/security-core",
-      "affectedVersions": ">=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133753",
-      "title": "CVE-2026-133753: The Unanimous Strategy Grants access_control Rules When Only One of Their Roles Matches: Regression of CVE-2020-5275",
-      "link": "https://symfony.com/cve-2026-133753",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/security-core/CVE-2026-133753.yaml"
-        }
-      ]
-    },
     "PKSA-5gky-mh38-q88s": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -1500,20 +1290,6 @@
         }
       ]
     },
-    "PKSA-5h54-h95w-n92h": {
-      "packageName": "typo3/cms-install",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-119623",
-      "title": "TYPO3-CORE-SA-2026-027: Missing Authentication in Installer",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-027",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-install/CVE-2026-119623.yaml"
-        }
-      ]
-    },
     "PKSA-5h8w-kfrz-mhcc": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -1525,20 +1301,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7887.yaml"
-        }
-      ]
-    },
-    "PKSA-5mjj-8gt2-1qpx": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "DQL injection in Doctrine Query::in() when a non-array operand is passed",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-6gwx-g2pr-r9wv",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-4.yaml"
         }
       ]
     },
@@ -1556,20 +1318,6 @@
         }
       ]
     },
-    "PKSA-5t6q-3g96-r69t": {
-      "packageName": "symfony/json-path",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133744",
-      "title": "CVE-2026-133744: JsonPath Queries Can Still Hold a Process Through Duplicated Nodes and Repeated Work: Incomplete Fix for CVE-2026-135804",
-      "link": "https://symfony.com/cve-2026-133744",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/json-path/CVE-2026-133744.yaml"
-        }
-      ]
-    },
     "PKSA-5yx1-sk53-2xgy": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -1581,20 +1329,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8133.yaml"
-        }
-      ]
-    },
-    "PKSA-61pm-hfvc-pyrr": {
-      "packageName": "netcarver/textile",
-      "affectedVersions": "<4.1.8",
-      "cve": null,
-      "title": "Stored XSS in restricted mode via notextile tags inside image and link title attributes",
-      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-vm23-93g8-64vv",
-      "reportedAt": "2026-11-09 19:49:29",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "netcarver/textile/GHSA-vm23-93g8-64vv.yaml"
         }
       ]
     },
@@ -1623,20 +1357,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8109.yaml"
-        }
-      ]
-    },
-    "PKSA-63yb-bvyp-jd4n": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "Autocomplete uses fields and pages the user can't access",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rrpv-c5fp-ppxr",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-rrpv-c5fp-ppxr.yaml"
         }
       ]
     },
@@ -1679,20 +1399,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8129.yaml"
-        }
-      ]
-    },
-    "PKSA-66x3-xnnf-qb6w": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133754",
-      "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
-      "link": "https://symfony.com/cve-2026-133754",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133754.yaml"
         }
       ]
     },
@@ -1763,20 +1469,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "neos/media-browser/2026-12-01-2.yaml"
-        }
-      ]
-    },
-    "PKSA-69c5-tcwb-tc69": {
-      "packageName": "symfony/json-path",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135804",
-      "title": "CVE-2026-135804: Incomplete Fix for CVE-2026-45756: JsonPath Queries Can Still Hold a Process Through search(), match() and Chained Filters",
-      "link": "https://symfony.com/cve-2026-135804",
-      "reportedAt": "2026-11-04 11:26:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/json-path/CVE-2026-135804.yaml"
         }
       ]
     },
@@ -1864,20 +1556,6 @@
         }
       ]
     },
-    "PKSA-6hr5-x8r3-djyd": {
-      "packageName": "symfony/framework-bundle",
-      "affectedVersions": ">=5.4.44,<5.4.57|>=6.4.12,<6.4.51|>=7.1.5,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133745",
-      "title": "CVE-2026-133745: Trailing-Slash and Scheme Redirects Send Paths Starting With // to Another Host",
-      "link": "https://symfony.com/cve-2026-133745",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/framework-bundle/CVE-2026-133745.yaml"
-        }
-      ]
-    },
     "PKSA-6jhh-shc1-sp41": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -1962,20 +1640,6 @@
         }
       ]
     },
-    "PKSA-6qxm-qgqx-6shn": {
-      "packageName": "prinsfrank/pdfparser",
-      "affectedVersions": ">=0.0.0,<1.0.0|>=1.0.0,<2.0.0|>=2.0.0,<2.9.0|>=3.0.0,<3.9.0|>=4.0.0,<4.3.0",
-      "cve": null,
-      "title": "Memory exhaustion when decoding malicious zlib/deflate streams",
-      "link": "https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-gv74-739g-57r7",
-      "reportedAt": "2026-11-05 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "prinsfrank/pdfparser/2026-11-05-1.yaml"
-        }
-      ]
-    },
     "PKSA-6r81-1ccd-pj1n": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -1987,20 +1651,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7915.yaml"
-        }
-      ]
-    },
-    "PKSA-6vdd-g8nj-fbkk": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Unauthenticated publishing of arbitrary files by overriding the server-side resource collection",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-jh56-fp73-2465",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-5.yaml"
         }
       ]
     },
@@ -2228,20 +1878,6 @@
         }
       ]
     },
-    "PKSA-7b9s-mkdg-qfhs": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-133748",
-      "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
-      "link": "https://symfony.com/cve-2026-133748",
-      "reportedAt": "2026-11-04 11:23:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/CVE-2026-133748.yaml"
-        }
-      ]
-    },
     "PKSA-7gcc-q74v-pz3j": {
       "packageName": "maikschneider/tca-api",
       "affectedVersions": "<2.3.1",
@@ -2368,20 +2004,6 @@
         }
       ]
     },
-    "PKSA-7pdq-dz64-7s51": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-118514",
-      "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
-      "link": "https://symfony.com/cve-2026-118514",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-118514.yaml"
-        }
-      ]
-    },
     "PKSA-7qvf-nf2z-q2tv": {
       "packageName": "web-token/jwt-library",
       "affectedVersions": ">=4.2.1,<4.2.6",
@@ -2458,7 +2080,7 @@
       "cve": null,
       "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -2477,20 +2099,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8145.yaml"
-        }
-      ]
-    },
-    "PKSA-7z6t-ctq9-9wk4": {
-      "packageName": "typo3/cms-core",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125164",
-      "title": "TYPO3-CORE-SA-2026-033: Information Disclosure in File Dump Controller",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-033",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-core/CVE-2026-125164.yaml"
         }
       ]
     },
@@ -2690,20 +2298,6 @@
         }
       ]
     },
-    "PKSA-8dv1-1nwm-344v": {
-      "packageName": "symfony/html-sanitizer",
-      "affectedVersions": ">=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133756",
-      "title": "CVE-2026-133756: HtmlSanitizer Doesn't Check Meta Refresh URLs Whose Time Follows a Vertical Tab or a Unicode Space: Incomplete Fix for CVE-2026-121373",
-      "link": "https://symfony.com/cve-2026-133756",
-      "reportedAt": "2026-11-25 09:18:49",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/html-sanitizer/CVE-2026-133756.yaml"
-        }
-      ]
-    },
     "PKSA-8gdx-rksd-rnc6": {
       "packageName": "filament/notifications",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -2752,7 +2346,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -2771,20 +2365,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-5.yaml"
-        }
-      ]
-    },
-    "PKSA-8kyx-1yw4-pbyj": {
-      "packageName": "symfony/serializer",
-      "affectedVersions": ">=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133752",
-      "title": "CVE-2026-133752: The Serializer Doesn't Enforce #[Ignore] on the Class Picked by a Discriminator Map or object_to_populate",
-      "link": "https://symfony.com/cve-2026-133752",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/serializer/CVE-2026-133752.yaml"
         }
       ]
     },
@@ -2956,20 +2536,6 @@
         }
       ]
     },
-    "PKSA-92n4-ftnd-xj82": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.46,<5.4.52|>=6.4.14,<6.4.40|>=7.1.7,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-      "cve": "CVE-2026-46626",
-      "title": "CVE-2026-46626: SymfonyRuntime CVE-2024-50340 Patch Bypass: Web Requests Can Still Set APP_ENV/APP_DEBUG via parse_str/SAPI Argv Mismatch",
-      "link": "https://symfony.com/cve-2026-46626",
-      "reportedAt": "2026-05-20 08:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-46626.yaml"
-        }
-      ]
-    },
     "PKSA-92wt-dhw5-4mhy": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -2995,48 +2561,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "spomky-labs/cbor-php/GHSA-388j-mw2g-rx5f.yaml"
-        }
-      ]
-    },
-    "PKSA-93s9-6d49-prxz": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.48,<5.4.57|>=6.4.16,<6.4.51|>=7.1.9,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133758",
-      "title": "CVE-2026-133758: NoPrivateNetworkHttpClient Makes the Client It Decorates Ignore Its Own Default Options, Like Certificate Pinning",
-      "link": "https://symfony.com/cve-2026-133758",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133758.yaml"
-        }
-      ]
-    },
-    "PKSA-94d5-4scj-92ct": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=5.6.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Insufficient scope validation for passkey authentication (see GHSA-5mw8-wv8h-h6hx)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-5mw8-wv8h-h6hx",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-6.yaml"
-        }
-      ]
-    },
-    "PKSA-963w-12sz-69jg": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "setPermissions() drops earlier permissions, exposing restricted actions",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-p5jc-cccc-2r4f",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-p5jc-cccc-2r4f.yaml"
         }
       ]
     },
@@ -3096,34 +2620,6 @@
         }
       ]
     },
-    "PKSA-9f7s-2bk7-vyd6": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57",
-      "cve": "CVE-2026-133749",
-      "title": "CVE-2026-133749: Programmatic Logins With Guard Skip the checkPostAuth() Method of User Checkers",
-      "link": "https://symfony.com/cve-2026-133749",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133749.yaml"
-        }
-      ]
-    },
-    "PKSA-9gcf-phhw-4fxc": {
-      "packageName": "netcarver/textile",
-      "affectedVersions": "<4.1.5",
-      "cve": null,
-      "title": "Stored XSS vulnerability in inline-span cite attribute handling",
-      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-8c32-52rh-j928",
-      "reportedAt": "2026-08-21 18:25:39",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "netcarver/textile/GHSA-8c32-52rh-j928.yaml"
-        }
-      ]
-    },
     "PKSA-9h11-x9bn-q1wf": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.3",
@@ -3135,20 +2631,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-8114.yaml"
-        }
-      ]
-    },
-    "PKSA-9h4b-jzrz-4bpp": {
-      "packageName": "symfony/security-bundle",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57",
-      "cve": "CVE-2026-133749",
-      "title": "CVE-2026-133749: Programmatic Logins With Guard Skip the checkPostAuth() Method of User Checkers",
-      "link": "https://symfony.com/cve-2026-133749",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/security-bundle/CVE-2026-133749.yaml"
         }
       ]
     },
@@ -3208,20 +2690,6 @@
         }
       ]
     },
-    "PKSA-9ppb-sqnc-vbdg": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133743",
-      "title": "CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339",
-      "link": "https://symfony.com/cve-2026-133743",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133743.yaml"
-        }
-      ]
-    },
     "PKSA-9qc7-2hxb-cck5": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3264,20 +2732,6 @@
         }
       ]
     },
-    "PKSA-9r8k-3vgs-8f3v": {
-      "packageName": "symfony/mailer",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133755",
-      "title": "CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
-      "link": "https://symfony.com/cve-2026-133755",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/mailer/CVE-2026-133755.yaml"
-        }
-      ]
-    },
     "PKSA-9sgw-jdpv-rzn8": {
       "packageName": "flowd/phirewall",
       "affectedVersions": ">=0.1.0,<0.11.1",
@@ -3303,20 +2757,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/2018-11-28.yaml"
-        }
-      ]
-    },
-    "PKSA-9t6c-d2hr-ss6w": {
-      "packageName": "symfony/expression-language",
-      "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134791",
-      "title": "CVE-2026-134791: Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
-      "link": "https://symfony.com/cve-2026-134791",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/expression-language/CVE-2026-134791.yaml"
         }
       ]
     },
@@ -3401,20 +2841,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "phpmailer/phpmailer/2026-12-04-3.yaml"
-        }
-      ]
-    },
-    "PKSA-b43k-w3wv-2dx6": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.6.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Session invalidation upon enabling or disabling 2FA (see GHSA-5mg3-mv6j-57wc)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-5mg3-mv6j-57wc",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-9.yaml"
         }
       ]
     },
@@ -3516,45 +2942,17 @@
         }
       ]
     },
-    "PKSA-b7yd-vc3m-dv17": {
-      "packageName": "twig/html-extra",
-      "affectedVersions": ">=3.12.0,<3.31.1",
-      "cve": "CVE-2026-133769",
-      "title": "CVE-2026-133769: Sandbox property allow-list bypass via `html_cva()` variant values",
-      "link": "https://symfony.com/cve-2026-133769",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/html-extra/CVE-2026-133769.yaml"
-        }
-      ]
-    },
     "PKSA-b9ry-rdbq-rgzj": {
       "packageName": "web-token/jwt-encryption-algorithm-aesgcmkw",
       "affectedVersions": "<=3.2.10",
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption-algorithm-aesgcmkw/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
-    "PKSA-bb65-v6wq-5kyw": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135803",
-      "title": "CVE-2026-135803: Filesystem Path Treats Any Prefix Before \"://\" as a Root, Letting Paths Escape Their Base Directory",
-      "link": "https://symfony.com/cve-2026-135803",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-135803.yaml"
         }
       ]
     },
@@ -3583,20 +2981,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-10.yaml"
-        }
-      ]
-    },
-    "PKSA-bg4m-wqcy-jqw5": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=5.0.13,<5.10.4",
-      "cve": null,
-      "title": "Forced download of uploaded files can be bypassed",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-rjcw-39g5-9hqr",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-rjcw-39g5-9hqr.yaml"
         }
       ]
     },
@@ -3690,7 +3074,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -3740,34 +3124,6 @@
         }
       ]
     },
-    "PKSA-brry-c24t-85kd": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.1.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "routeName bypasses multi-attribute access_control rules (unanimous strategy)",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4374-hggj-v34v",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-4374-hggj-v34v.yaml"
-        }
-      ]
-    },
-    "PKSA-bs5s-5x8g-skvh": {
-      "packageName": "typo3/cms-core",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125159",
-      "title": "TYPO3-CORE-SA-2026-028: Information Disclosure in Image Processing",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-028",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-core/CVE-2026-125159.yaml"
-        }
-      ]
-    },
     "PKSA-bsdb-5gyd-5jjd": {
       "packageName": "mini4work/webserver",
       "affectedVersions": ">=0.0.1,<1.2.0",
@@ -3810,20 +3166,6 @@
         }
       ]
     },
-    "PKSA-byh8-nym5-5z2t": {
-      "packageName": "elgentos/regenerate-catalog-urls",
-      "affectedVersions": "<0.4.10",
-      "cve": null,
-      "title": "Missing ACL check on the product URL regeneration mass action",
-      "link": "https://github.com/elgentos/magento2-regenerate-catalog-urls/security/advisories/GHSA-3638-7rg3-q5xf",
-      "reportedAt": "2026-11-25 12:29:58",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/regenerate-catalog-urls/GHSA-3638-7rg3-q5xf.yaml"
-        }
-      ]
-    },
     "PKSA-byv1-3hqh-jqvw": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -3863,20 +3205,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/tables/2026-11-28-1.yaml"
-        }
-      ]
-    },
-    "PKSA-c24p-hrc8-k4z2": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-133748",
-      "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
-      "link": "https://symfony.com/cve-2026-133748",
-      "reportedAt": "2026-11-04 11:23:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133748.yaml"
         }
       ]
     },
@@ -3984,25 +3312,11 @@
       "cve": null,
       "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-jc6j-46g2-xwqc.yaml"
-        }
-      ]
-    },
-    "PKSA-c8kp-f3wr-5vmd": {
-      "packageName": "typo3/cms-impexp",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-119621",
-      "title": "TYPO3-CORE-SA-2026-025: Path Traversal in Import/Export Module",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-025",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-impexp/CVE-2026-119621.yaml"
         }
       ]
     },
@@ -4110,25 +3424,11 @@
       "cve": null,
       "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-5cc5-v8qv-6cw7.yaml"
-        }
-      ]
-    },
-    "PKSA-ckfx-7pdw-87zd": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133751",
-      "title": "CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle",
-      "link": "https://symfony.com/cve-2026-133751",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133751.yaml"
         }
       ]
     },
@@ -4171,20 +3471,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/support/2026-11-28-1.yaml"
-        }
-      ]
-    },
-    "PKSA-cq99-bswg-h27z": {
-      "packageName": "typo3/cms-backend",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-119622",
-      "title": "TYPO3-CORE-SA-2026-026: Missing Authorization in Online Media Handling",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-026",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-backend/CVE-2026-119622.yaml"
         }
       ]
     },
@@ -4264,25 +3550,11 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-signature/GHSA-2xq2-pp89-x7fr.yaml"
-        }
-      ]
-    },
-    "PKSA-cw9y-qzfq-3wb4": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Path traversal via decode-after-check in the image insert tag (see GHSA-r7cf-mfp4-r23h)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-r7cf-mfp4-r23h",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-3.yaml"
         }
       ]
     },
@@ -4320,25 +3592,11 @@
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption-algorithm-aeskw/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
-    "PKSA-cz1y-xds5-n5pj": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133762",
-      "title": "CVE-2026-133762: Without APP_RUNTIME_MODE, HTTP Workers Running Under the CLI SAPI Return Full Exception Dumps in Production",
-      "link": "https://symfony.com/cve-2026-133762",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133762.yaml"
         }
       ]
     },
@@ -4367,34 +3625,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8117.yaml"
-        }
-      ]
-    },
-    "PKSA-d68y-t8q6-jb8r": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=5.0.5,<5.10.2",
-      "cve": null,
-      "title": "Uploaded files can be stored outside the upload directory",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-j8fv-hmqq-xprg",
-      "reportedAt": "2026-11-17 07:22:19",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-j8fv-hmqq-xprg.yaml"
-        }
-      ]
-    },
-    "PKSA-d6n7-kcg3-2nsp": {
-      "packageName": "typo3/cms-frontend",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125162",
-      "title": "TYPO3-CORE-SA-2026-031: Cache Flooding in Page Cache Handling",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-031",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-frontend/CVE-2026-125162.yaml"
         }
       ]
     },
@@ -4496,20 +3726,6 @@
         }
       ]
     },
-    "PKSA-df26-3374-7rf4": {
-      "packageName": "symfony/security-http",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134790",
-      "title": "CVE-2026-134790: Login Redirects Can Still Reach Another Host When the Session Cookie Domain Is Set: Incomplete Fix for CVE-2017-16652",
-      "link": "https://symfony.com/cve-2026-134790",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/security-http/CVE-2026-134790.yaml"
-        }
-      ]
-    },
     "PKSA-dfqh-kw56-yg73": {
       "packageName": "maikschneider/tca-api",
       "affectedVersions": "<2.3.1",
@@ -4580,20 +3796,6 @@
         }
       ]
     },
-    "PKSA-dn9y-6p35-rgys": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133759",
-      "title": "CVE-2026-133759: Doctrine Remember-Me Token Provider Accepts Outdated Tokens Under the Series of Their Copy, Also After Logout",
-      "link": "https://symfony.com/cve-2026-133759",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133759.yaml"
-        }
-      ]
-    },
     "PKSA-dns6-y2zs-tvqb": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": ">=1.0.0,<1.6.4",
@@ -4619,20 +3821,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "yiisoft/yii2-dev/CVE-2015-3397.yaml"
-        }
-      ]
-    },
-    "PKSA-dq27-x2jc-ksbp": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=3.21.0,<3.31.1",
-      "cve": "CVE-2026-133763",
-      "title": "CVE-2026-133763: Sandbox `__toString()` policy bypass via the `is true` test",
-      "link": "https://symfony.com/cve-2026-133763",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133763.yaml"
         }
       ]
     },
@@ -4720,20 +3908,6 @@
         }
       ]
     },
-    "PKSA-dz8h-cvmk-v9bb": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.25.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "CRUD controllers exposed in every dashboard despite allowedDashboards",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h56q-w6ch-5948",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-h56q-w6ch-5948.yaml"
-        }
-      ]
-    },
     "PKSA-f25v-jzn7-jv3q": {
       "packageName": "t3g/analytics",
       "affectedVersions": "<1.1.1",
@@ -4796,7 +3970,7 @@
       "cve": null,
       "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4818,27 +3992,13 @@
         }
       ]
     },
-    "PKSA-f71z-v9q1-dw86": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.24.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "CRUD routes ignore dashboard routeOptions and can bypass access_control",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-79rr-99xc-qph7",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-79rr-99xc-qph7.yaml"
-        }
-      ]
-    },
     "PKSA-fbrt-y53f-d6st": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<1.2.0",
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4888,34 +4048,6 @@
         }
       ]
     },
-    "PKSA-fky9-hgbc-t1h3": {
-      "packageName": "prinsfrank/pdfparser",
-      "affectedVersions": ">=0.0.0,<1.0.0|>=1.0.0,<2.0.0|>=2.0.0,<2.9.0|>=3.0.0,<3.9.0|>=4.0.0,<4.6.0",
-      "cve": null,
-      "title": "Unbounded recursion in compressed object content resolution",
-      "link": "https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-qg29-r685-5jhq",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "prinsfrank/pdfparser/2026-12-01.yaml"
-        }
-      ]
-    },
-    "PKSA-fp8x-pcfz-4226": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.2.4,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "Nested CRUD forms ignore setEntityPermission() of their controller",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-7435-rgcw-xrhf",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-7435-rgcw-xrhf.yaml"
-        }
-      ]
-    },
     "PKSA-fq5s-jjn9-17wq": {
       "packageName": "jayanta/laravel-threat-detection",
       "affectedVersions": "<1.9.0",
@@ -4950,7 +4082,7 @@
       "cve": null,
       "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -4969,34 +4101,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-framework/GHSA-xj53-6vp8-fg9v.yaml"
-        }
-      ]
-    },
-    "PKSA-fxyp-4kw8-kt6z": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133750",
-      "title": "CVE-2026-133750: CachingHttpClient Shares Responses Between Users When Credentials Are Set With withOptions()",
-      "link": "https://symfony.com/cve-2026-133750",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133750.yaml"
-        }
-      ]
-    },
-    "PKSA-fykt-pmbg-txnv": {
-      "packageName": "typo3/cms-form",
-      "affectedVersions": ">=14.0.0,<14.3.9",
-      "cve": "CVE-2026-109162",
-      "title": "TYPO3-CORE-SA-2026-024: Security Misconfiguration in Form Framework",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-024",
-      "reportedAt": "2026-10-13 09:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-form/CVE-2026-109162.yaml"
         }
       ]
     },
@@ -5028,27 +4132,13 @@
         }
       ]
     },
-    "PKSA-g3m4-qj64-dvzh": {
-      "packageName": "symfony/http-client",
-      "affectedVersions": ">=5.4.48,<5.4.57|>=6.4.16,<6.4.51|>=7.1.9,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133757",
-      "title": "CVE-2026-133757: NoPrivateNetworkHttpClient Sends the Default Credentials of the Client It Decorates to Other Origins on Redirects",
-      "link": "https://symfony.com/cve-2026-133757",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-client/CVE-2026-133757.yaml"
-        }
-      ]
-    },
     "PKSA-gcd3-fs43-g6p9": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<1.2.0",
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5168,34 +4258,6 @@
         }
       ]
     },
-    "PKSA-gxj1-j6kw-x2gs": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Insufficient CSRF protection for backend login (see GHSA-rgq4-cg48-xjxj)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-rgq4-cg48-xjxj",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-7.yaml"
-        }
-      ]
-    },
-    "PKSA-gznj-cxd4-kbhr": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.22|>=8.4.0,<8.4.7|>=9.0.0,<9.0.10|>=9.1.0,<9.1.5|>=9.2.0,<9.2.3",
-      "cve": null,
-      "title": "Unauthenticated arbitrary file upload / potential RCE",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-7wrr-qcrp-4hhf",
-      "reportedAt": "2026-11-13 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-11-13.yaml"
-        }
-      ]
-    },
     "PKSA-h2g6-4ct4-mw1j": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -5252,20 +4314,6 @@
         }
       ]
     },
-    "PKSA-h7cz-q7zq-mdkt": {
-      "packageName": "phpseclib/phpseclib",
-      "affectedVersions": ">=4.0.0,<4.0.3|>=3.0.0,<3.0.58|>=2.0.0,<2.0.56|>=1.0.0,<1.0.31",
-      "cve": null,
-      "title": "phpseclib unbounded PBKDF iteration count in encrypted key/PFX/CMS parsing enables CPU-exhaustion DoS",
-      "link": "https://github.com/phpseclib/phpseclib/security/advisories/GHSA-w3p9-g4p2-h3rr",
-      "reportedAt": "2026-11-02 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpseclib/phpseclib/2026-11-02-1.yaml"
-        }
-      ]
-    },
     "PKSA-h9nt-bq88-c5qm": {
       "packageName": "web-token/jwt-library",
       "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
@@ -5294,20 +4342,6 @@
         }
       ]
     },
-    "PKSA-hf8m-htzg-q9ys": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "setPermission() on form tabs, columns and fieldsets only hides their heading",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-v773-mfpm-hqgq",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-v773-mfpm-hqgq.yaml"
-        }
-      ]
-    },
     "PKSA-hh72-nt3p-hqck": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": "<1.6.2",
@@ -5319,20 +4353,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "spomky-labs/pki-framework/GHSA-34rx-vp5j-q2wr.yaml"
-        }
-      ]
-    },
-    "PKSA-hjpc-r7p2-zyfx": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.31.1",
-      "cve": "CVE-2026-133767",
-      "title": "CVE-2026-133767: Sandbox allow-list and `__toString()` bypass via a dynamic `embed` parent expression",
-      "link": "https://symfony.com/cve-2026-133767",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133767.yaml"
         }
       ]
     },
@@ -5389,20 +4409,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "zendframework/zend-ldap/CVE-2014-8088.yaml"
-        }
-      ]
-    },
-    "PKSA-hs2m-ms65-2zgg": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.31.0",
-      "cve": "CVE-2026-133771",
-      "title": "CVE-2026-133771: Missing autoescaping for a variable named like a macro import alias of another scope",
-      "link": "https://symfony.com/cve-2026-133771",
-      "reportedAt": "2026-11-23 16:31:37",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133771.yaml"
         }
       ]
     },
@@ -5518,20 +4524,6 @@
         }
       ]
     },
-    "PKSA-j72q-nyfj-v2hw": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133761",
-      "title": "CVE-2026-133761: CsvEncoder Nests Rows Once per Key Separator of a Header, Letting a Small CSV Payload Crash PHP",
-      "link": "https://symfony.com/cve-2026-133761",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133761.yaml"
-        }
-      ]
-    },
     "PKSA-j78x-bbgt-7dfv": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": "<1.6.2",
@@ -5616,20 +4608,6 @@
         }
       ]
     },
-    "PKSA-jc5b-qgg3-1d1k": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.44,<5.4.57|>=6.4.12,<6.4.51|>=7.1.5,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133745",
-      "title": "CVE-2026-133745: Trailing-Slash and Scheme Redirects Send Paths Starting With // to Another Host",
-      "link": "https://symfony.com/cve-2026-133745",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133745.yaml"
-        }
-      ]
-    },
     "PKSA-jdk3-2scw-7rg5": {
       "packageName": "flowd/phirewall",
       "affectedVersions": ">=0.1.0,<0.6.0",
@@ -5669,20 +4647,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7863.yaml"
-        }
-      ]
-    },
-    "PKSA-jhd5-yhxv-hhfg": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135804",
-      "title": "CVE-2026-135804: Incomplete Fix for CVE-2026-45756: JsonPath Queries Can Still Hold a Process Through search(), match() and Chained Filters",
-      "link": "https://symfony.com/cve-2026-135804",
-      "reportedAt": "2026-11-04 11:26:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-135804.yaml"
         }
       ]
     },
@@ -5734,25 +4698,11 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-signature/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-jvt1-tggb-8w72": {
-      "packageName": "symfony/framework-bundle",
-      "affectedVersions": ">=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-121619",
-      "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
-      "reportedAt": "2026-11-04 11:26:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/framework-bundle/CVE-2026-121619.yaml"
         }
       ]
     },
@@ -5762,7 +4712,7 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -5826,48 +4776,6 @@
         }
       ]
     },
-    "PKSA-k1tg-4k6j-w4xf": {
-      "packageName": "symfony/http-kernel",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133743",
-      "title": "CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339",
-      "link": "https://symfony.com/cve-2026-133743",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-kernel/CVE-2026-133743.yaml"
-        }
-      ]
-    },
-    "PKSA-k2g9-z9qx-r1jw": {
-      "packageName": "symfony/http-client",
-      "affectedVersions": ">=5.4.48,<5.4.57|>=6.4.16,<6.4.51|>=7.1.9,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133758",
-      "title": "CVE-2026-133758: NoPrivateNetworkHttpClient Makes the Client It Decorates Ignore Its Own Default Options, Like Certificate Pinning",
-      "link": "https://symfony.com/cve-2026-133758",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-client/CVE-2026-133758.yaml"
-        }
-      ]
-    },
-    "PKSA-k2sp-qdqc-wwc1": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=5.4.0,<5.10.2",
-      "cve": null,
-      "title": "Stored XSS from SVG uploads survives in ImageField's index and detail views",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-vr2c-frp8-4fj3",
-      "reportedAt": "2026-11-17 07:22:19",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-vr2c-frp8-4fj3.yaml"
-        }
-      ]
-    },
     "PKSA-k38w-253z-y23x": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": "<1.6.2",
@@ -5896,20 +4804,6 @@
         }
       ]
     },
-    "PKSA-k9x8-rxqp-rkb4": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=3.15.0,<3.31.0",
-      "cve": "CVE-2026-133772",
-      "title": "CVE-2026-133772: Sandbox Tag Allow-List Bypass via the Branch of a `guard` Tag That Isn't Selected",
-      "link": "https://symfony.com/cve-2026-133772",
-      "reportedAt": "2026-11-23 16:31:37",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133772.yaml"
-        }
-      ]
-    },
     "PKSA-kcqy-z3zz-v1ch": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -5921,20 +4815,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8131.yaml"
-        }
-      ]
-    },
-    "PKSA-kdh2-rgw1-c1q9": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.54,<5.4.57|>=6.4.48,<6.4.51|>=7.4.21,<7.4.24|>=8.1.9,<8.1.12",
-      "cve": "CVE-2026-133760",
-      "title": "CVE-2026-133760: Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
-      "link": "https://symfony.com/cve-2026-133760",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133760.yaml"
         }
       ]
     },
@@ -6000,25 +4880,11 @@
       "cve": null,
       "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-2xq2-pp89-x7fr.yaml"
-        }
-      ]
-    },
-    "PKSA-kq4v-yjt5-byvd": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=5.0.5,<5.10.4",
-      "cve": null,
-      "title": "Flysystem file fields look up stored files outside the upload directory",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-4jgw-cjw7-8j52",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-4jgw-cjw7-8j52.yaml"
         }
       ]
     },
@@ -6050,20 +4916,6 @@
         }
       ]
     },
-    "PKSA-krdm-vck6-d4hr": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133755",
-      "title": "CVE-2026-133755: Mailer Trusts Replies That a Man in the Middle Injects Right After STARTTLS",
-      "link": "https://symfony.com/cve-2026-133755",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133755.yaml"
-        }
-      ]
-    },
     "PKSA-ktqk-pv7f-ynkv": {
       "packageName": "web-auth/webauthn-lib",
       "affectedVersions": ">=4.0.0,<5.3.13",
@@ -6084,25 +4936,11 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-core/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-kvv6-36cr-fkzb": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.26.0",
-      "cve": "CVE-2026-46627",
-      "title": "Sandbox does not protect against resource exhaustion",
-      "link": "https://symfony.com/cve-2026-46627",
-      "reportedAt": "2026-05-20 08:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-46627.yaml"
         }
       ]
     },
@@ -6120,20 +4958,6 @@
         }
       ]
     },
-    "PKSA-kz26-9nyr-s8fr": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Uri Request pattern match path against undecoded path",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-3g2m-hrwv-4c6c",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-2.yaml"
-        }
-      ]
-    },
     "PKSA-kzdm-x8r7-622m": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.15|>=2.2,<2.2.6",
@@ -6145,20 +4969,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/2018-09-10.yaml"
-        }
-      ]
-    },
-    "PKSA-kzyj-5m8s-k43j": {
-      "packageName": "twig/markdown-extra",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<3.31.1",
-      "cve": "CVE-2026-133773",
-      "title": "CVE-2026-133773: Unbounded Converter Memoisation in twig/markdown-extra Keyed on Template-Controlled Options",
-      "link": "https://symfony.com/cve-2026-133773",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/markdown-extra/CVE-2026-133773.yaml"
         }
       ]
     },
@@ -6232,20 +5042,6 @@
         }
       ]
     },
-    "PKSA-mb68-27bd-wyzv": {
-      "packageName": "symfony/http-client",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133750",
-      "title": "CVE-2026-133750: CachingHttpClient Shares Responses Between Users When Credentials Are Set With withOptions()",
-      "link": "https://symfony.com/cve-2026-133750",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-client/CVE-2026-133750.yaml"
-        }
-      ]
-    },
     "PKSA-mbjx-ngff-qg4s": {
       "packageName": "filament/actions",
       "affectedVersions": ">=4.12.0,<4.17.1|>=5.7.0,<5.12.1",
@@ -6260,20 +5056,6 @@
         }
       ]
     },
-    "PKSA-mdq4-51ck-6kdq": {
-      "packageName": "laravel/framework",
-      "affectedVersions": ">=9.0.0,<10.0.0|>=10.0.0,<11.0.0|>=11.0.0,<12.0.0|>=12.0.0,<12.60.0|>=13.0.0,<13.10.0",
-      "cve": "CVE-2026-48019",
-      "title": "Laravel CRLF injection in default email rule",
-      "link": "https://github.com/laravel/framework/security/advisories/GHSA-5vg9-5847-vvmq",
-      "reportedAt": "2026-05-19 18:13:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "laravel/framework/CVE-2026-48019.yaml"
-        }
-      ]
-    },
     "PKSA-mfg2-xqp5-q3dx": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -6285,20 +5067,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8149.yaml"
-        }
-      ]
-    },
-    "PKSA-mfk7-7n9q-vfyt": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135801",
-      "title": "CVE-2026-135801: Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-      "link": "https://symfony.com/cve-2026-135801",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/CVE-2026-135801.yaml"
         }
       ]
     },
@@ -6350,7 +5118,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6453,20 +5221,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "phpmailer/phpmailer/2026-12-04-7.yaml"
-        }
-      ]
-    },
-    "PKSA-mzk6-csbx-x87h": {
-      "packageName": "symfony/security-guard",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57",
-      "cve": "CVE-2026-133749",
-      "title": "CVE-2026-133749: Programmatic Logins With Guard Skip the checkPostAuth() Method of User Checkers",
-      "link": "https://symfony.com/cve-2026-133749",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/security-guard/CVE-2026-133749.yaml"
         }
       ]
     },
@@ -6630,7 +5384,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -6666,20 +5420,6 @@
         }
       ]
     },
-    "PKSA-nktx-f1n1-b4yd": {
-      "packageName": "symfony/yaml",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-123792",
-      "title": "Exponential and Quadratic Parse Times in the YAML Parser Let a Single Document Hold a Process",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-hwfg-qwvh-2wfx",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/yaml/CVE-2026-123792.yaml"
-        }
-      ]
-    },
     "PKSA-nmhg-n7vm-6z1n": {
       "packageName": "apache-solr-for-typo3/solr",
       "affectedVersions": ">=13.0.0,<13.1.4|>=12.0.0,<12.1.4|>=11.5.0,<11.6.6",
@@ -6708,20 +5448,6 @@
         }
       ]
     },
-    "PKSA-npfz-gx1q-56m6": {
-      "packageName": "symfony/framework-bundle",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133762",
-      "title": "CVE-2026-133762: Without APP_RUNTIME_MODE, HTTP Workers Running Under the CLI SAPI Return Full Exception Dumps in Production",
-      "link": "https://symfony.com/cve-2026-133762",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/framework-bundle/CVE-2026-133762.yaml"
-        }
-      ]
-    },
     "PKSA-nq9j-9tdc-rmf5": {
       "packageName": "sylius/sylius",
       "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.1.16|>=2.2.0,<2.2.9",
@@ -6747,20 +5473,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/CVE-2026-104883.yaml"
-        }
-      ]
-    },
-    "PKSA-nsnc-d4gy-hd2q": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134791",
-      "title": "CVE-2026-134791: Unclosed Comments Make the Lexer of ExpressionLanguage Quadratic, Letting Untrusted Expressions Hold a Process",
-      "link": "https://symfony.com/cve-2026-134791",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-134791.yaml"
         }
       ]
     },
@@ -6817,34 +5529,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7852.yaml"
-        }
-      ]
-    },
-    "PKSA-nxjs-s6hn-vb6m": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-121619",
-      "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
-      "reportedAt": "2026-11-04 11:26:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/CVE-2026-121619.yaml"
-        }
-      ]
-    },
-    "PKSA-nyd8-k74r-fsf2": {
-      "packageName": "symfony/serializer",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-121623",
-      "title": "DataUriNormalizer Opens Data URIs With a Non-Lowercase Scheme as Local Files, Letting a Client Read Any Server File",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-pxj9-jh84-vhm5",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/serializer/CVE-2026-121623.yaml"
         }
       ]
     },
@@ -6974,20 +5658,6 @@
         }
       ]
     },
-    "PKSA-p95h-d713-w1tb": {
-      "packageName": "typo3/cms-form",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125163",
-      "title": "TYPO3-CORE-SA-2026-032: Unrestricted File Upload in Form Framework",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-032",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-form/CVE-2026-125163.yaml"
-        }
-      ]
-    },
     "PKSA-p9f6-mxdz-cqjt": {
       "packageName": "web-token/jwt-library",
       "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
@@ -7013,20 +5683,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/cose-lib/GHSA-h7p4-6f74-7w4g.yaml"
-        }
-      ]
-    },
-    "PKSA-pbtx-4qgh-mmkh": {
-      "packageName": "symfony/routing",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133746",
-      "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
-      "link": "https://symfony.com/cve-2026-133746",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/routing/CVE-2026-133746.yaml"
         }
       ]
     },
@@ -7086,27 +5742,13 @@
         }
       ]
     },
-    "PKSA-pkw5-3qxt-b654": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=3.28.0,<3.31.1",
-      "cve": "CVE-2026-133766",
-      "title": "CVE-2026-133766: Sandbox `__toString()` policy bypass via spread arguments",
-      "link": "https://symfony.com/cve-2026-133766",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133766.yaml"
-        }
-      ]
-    },
     "PKSA-ppp2-xpxb-kkjv": {
       "packageName": "web-token/jwt-encryption-algorithm-experimental",
       "affectedVersions": "<=3.2.10",
       "cve": null,
       "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7170,41 +5812,13 @@
         }
       ]
     },
-    "PKSA-py8y-z9q7-q197": {
-      "packageName": "symfony/runtime",
-      "affectedVersions": ">=5.4.46,<5.4.52|>=6.4.14,<6.4.40|>=7.1.7,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
-      "cve": "CVE-2026-46626",
-      "title": "CVE-2026-46626: SymfonyRuntime CVE-2024-50340 Patch Bypass: Web Requests Can Still Set APP_ENV/APP_DEBUG via parse_str/SAPI Argv Mismatch",
-      "link": "https://symfony.com/cve-2026-46626",
-      "reportedAt": "2026-05-20 08:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/runtime/CVE-2026-46626.yaml"
-        }
-      ]
-    },
-    "PKSA-q45b-45bz-1zpb": {
-      "packageName": "prinsfrank/pdfparser",
-      "affectedVersions": ">=0.0.0,<1.0.0|>=1.0.0,<2.0.0|>=2.0.0,<2.9.0|>=3.0.0,<3.9.0|>=4.0.0,<4.3.0",
-      "cve": null,
-      "title": "Unbounded recursion in compressed object resolution",
-      "link": "https://github.com/PrinsFrank/pdfparser/security/advisories/GHSA-j946-cc6f-666c",
-      "reportedAt": "2026-11-05 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "prinsfrank/pdfparser/2026-11-05-2.yaml"
-        }
-      ]
-    },
     "PKSA-q4rr-c5vh-f3tc": {
       "packageName": "web-auth/metadata-service",
       "affectedVersions": ">=4.0.0,<4.9.0",
       "cve": null,
       "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
       "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7237,20 +5851,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/filament/2026-11-28-2.yaml"
-        }
-      ]
-    },
-    "PKSA-q9xv-m6s5-t82x": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Server-side request forgery via unvalidated feed URL in the legacy RSS reader module (see GHSA-4mx5-xq7q-77cm)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-4mx5-xq7q-77cm",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-2.yaml"
         }
       ]
     },
@@ -7310,34 +5910,6 @@
         }
       ]
     },
-    "PKSA-qgg1-cfs4-rkb8": {
-      "packageName": "dedoc/scramble",
-      "affectedVersions": ">=0.13.2,<0.13.22",
-      "cve": null,
-      "title": "Remote code execution via evaluation of user-controlled input in validation rules",
-      "link": "https://github.com/dedoc/scramble/security/advisories/GHSA-4rm2-28vj-fj39",
-      "reportedAt": "2026-04-28 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "dedoc/scramble/2026-04-28.yaml"
-        }
-      ]
-    },
-    "PKSA-qgp8-6q73-5w6n": {
-      "packageName": "symfony/http-foundation",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135802",
-      "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
-      "link": "https://symfony.com/cve-2026-135802",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-foundation/CVE-2026-135802.yaml"
-        }
-      ]
-    },
     "PKSA-qhwt-xm13-c263": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -7386,7 +5958,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7436,20 +6008,6 @@
         }
       ]
     },
-    "PKSA-qqgg-qvx9-xk83": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133756",
-      "title": "CVE-2026-133756: HtmlSanitizer Doesn't Check Meta Refresh URLs Whose Time Follows a Vertical Tab or a Unicode Space: Incomplete Fix for CVE-2026-121373",
-      "link": "https://symfony.com/cve-2026-133756",
-      "reportedAt": "2026-11-25 09:18:49",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133756.yaml"
-        }
-      ]
-    },
     "PKSA-qqv5-p1pp-1m81": {
       "packageName": "web-auth/webauthn-symfony-bundle",
       "affectedVersions": ">=5.2.1,<5.3.13",
@@ -7475,20 +6033,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-stimulus/GHSA-79w9-wmw2-9hh3.yaml"
-        }
-      ]
-    },
-    "PKSA-qsv5-t2f9-c4xk": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-121623",
-      "title": "DataUriNormalizer Opens Data URIs With a Non-Lowercase Scheme as Local Files, Letting a Client Read Any Server File",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-pxj9-jh84-vhm5",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-121623.yaml"
         }
       ]
     },
@@ -7618,20 +6162,6 @@
         }
       ]
     },
-    "PKSA-r3ss-8118-57wx": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "Entity permission bypass in the new action via entityId query param",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3fpv-3w2x-hr5x",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-3fpv-3w2x-hr5x.yaml"
-        }
-      ]
-    },
     "PKSA-r4ts-gx9n-5p8k": {
       "packageName": "cpsit/t3import_export",
       "affectedVersions": ">=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
@@ -7688,20 +6218,6 @@
         }
       ]
     },
-    "PKSA-r87w-xpm6-tsqd": {
-      "packageName": "netcarver/textile",
-      "affectedVersions": "<4.1.7",
-      "cve": null,
-      "title": "Quadratic backtracking in paragraph and heading line-break conversion",
-      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-xv54-7vfx-96j8",
-      "reportedAt": "2026-11-02 17:44:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "netcarver/textile/GHSA-xv54-7vfx-96j8.yaml"
-        }
-      ]
-    },
     "PKSA-rc8n-37yg-d17w": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": "<1.6.2",
@@ -7750,7 +6266,7 @@
       "cve": null,
       "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -7783,34 +6299,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7923.yaml"
-        }
-      ]
-    },
-    "PKSA-rjwz-cs6f-vcyb": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.1.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "routeParams of routeName URLs are passed as controller arguments",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-f7rw-7wx5-3c54",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-f7rw-7wx5-3c54.yaml"
-        }
-      ]
-    },
-    "PKSA-rknz-wn2g-gktb": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.11.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Cross-site scripting in the figure insert tag (see GHSA-pc2r-hvrc-f4v6)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-pc2r-hvrc-f4v6",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-8.yaml"
         }
       ]
     },
@@ -7853,20 +6341,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-library/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
-    "PKSA-rnyk-qk9h-pjq2": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-121619",
-      "title": "The \"private_ranges\" Trusted Proxies Shortcut Trusts Clients Presenting an IPv4-Mapped, 6to4, Teredo or NAT64 Address as Reverse Proxies",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-xg2q-4rrq-657q",
-      "reportedAt": "2026-11-04 11:26:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-121619.yaml"
         }
       ]
     },
@@ -7940,20 +6414,6 @@
         }
       ]
     },
-    "PKSA-rvt5-b8fy-rvhm": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "Stored XSS: SlugField and unmapped fields printed raw by text template",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-fx5j-rm79-ggpq",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-fx5j-rm79-ggpq.yaml"
-        }
-      ]
-    },
     "PKSA-rw88-g4yh-mc3d": {
       "packageName": "spomky-labs/pki-framework",
       "affectedVersions": ">=1.0.0,<1.6.4",
@@ -8016,7 +6476,7 @@
       "cve": null,
       "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8080,20 +6540,6 @@
         }
       ]
     },
-    "PKSA-s4wx-hcds-dk2j": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Unanchored SHA1 check in ResourceTypeConverter allowed to import arbitrary paths",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-w95m-jch5-4w86",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-3.yaml"
-        }
-      ]
-    },
     "PKSA-s52d-n7sx-trsg": {
       "packageName": "mcp/sdk",
       "affectedVersions": ">=0.8.0,<0.9.0",
@@ -8105,34 +6551,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "mcp/sdk/GHSA-f4rf-6ghj-mhr6.yaml"
-        }
-      ]
-    },
-    "PKSA-s6q7-rmbr-xh1z": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135802",
-      "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
-      "link": "https://symfony.com/cve-2026-135802",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-135802.yaml"
-        }
-      ]
-    },
-    "PKSA-s879-m5xy-vrb7": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "TrustedProxiesMiddleware resolves the client IP to the proxy's own address when the first X-Forwarded-For entry is private, reserved or invalid",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-5pgw-rhhm-84jj",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-9.yaml"
         }
       ]
     },
@@ -8203,20 +6621,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "spomky-labs/pki-framework/GHSA-wc4q-rp39-hwpf.yaml"
-        }
-      ]
-    },
-    "PKSA-shs7-m1wr-5rm5": {
-      "packageName": "typo3/cms-dashboard",
-      "affectedVersions": ">=14.0.0,<14.3.12",
-      "cve": "CVE-2026-125165",
-      "title": "TYPO3-CORE-SA-2026-034: Server-Side Request Forgery in Dashboard RSS Widget",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-034",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-dashboard/CVE-2026-125165.yaml"
         }
       ]
     },
@@ -8346,20 +6750,6 @@
         }
       ]
     },
-    "PKSA-ss2n-y264-4w6v": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.8.3,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "Stored XSS in expanded AssociationField choice labels",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-3f6w-mwmx-7m2h",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-3f6w-mwmx-7m2h.yaml"
-        }
-      ]
-    },
     "PKSA-ssst-436n-fwd4": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -8385,34 +6775,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-3.yaml"
-        }
-      ]
-    },
-    "PKSA-svmt-qzsq-1rzq": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133753",
-      "title": "CVE-2026-133753: The Unanimous Strategy Grants access_control Rules When Only One of Their Roles Matches: Regression of CVE-2020-5275",
-      "link": "https://symfony.com/cve-2026-133753",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133753.yaml"
-        }
-      ]
-    },
-    "PKSA-szz8-81wy-3x8z": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.31.1",
-      "cve": "CVE-2026-133768",
-      "title": "CVE-2026-133768: Sandbox property allow-list bypass via the `join` filter on non-iterable objects",
-      "link": "https://symfony.com/cve-2026-133768",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133768.yaml"
         }
       ]
     },
@@ -8492,7 +6854,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -8525,20 +6887,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "spomky-labs/pki-framework/GHSA-cj2p-wqcw-66qf.yaml"
-        }
-      ]
-    },
-    "PKSA-t9nk-8dt1-dyvn": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133752",
-      "title": "CVE-2026-133752: The Serializer Doesn't Enforce #[Ignore] on the Class Picked by a Discriminator Map or object_to_populate",
-      "link": "https://symfony.com/cve-2026-133752",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133752.yaml"
         }
       ]
     },
@@ -8584,34 +6932,6 @@
         }
       ]
     },
-    "PKSA-tdxt-fmkt-nv3x": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Doctrine type \"flow_json_array\" persists reserved keys \"__flow_object_type\" and \"__value_object_value\"",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-cj68-463g-jm6c",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-6.yaml"
-        }
-      ]
-    },
-    "PKSA-tfq6-ydd8-dhbf": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.31.1",
-      "cve": "CVE-2026-133764",
-      "title": "CVE-2026-133764: Sandbox `__toString()` policy bypass via the input of custom tests",
-      "link": "https://symfony.com/cve-2026-133764",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133764.yaml"
-        }
-      ]
-    },
     "PKSA-tfyf-4wdb-t8xv": {
       "packageName": "silverstripe/framework",
       "affectedVersions": "<4.13.45|>=5.0.0,<5.0.24|>=5.1.0,<5.1.24|>=5.2.0,<5.2.23|>=5.3.0,<5.3.24|>=5.4.0,<5.4.31|>=6.0.0,<6.0.17|>=6.1.0,<6.1.17|>=6.2.0,<6.2.15|>=6.3.0,<6.3.10",
@@ -8626,34 +6946,6 @@
         }
       ]
     },
-    "PKSA-tgnj-rmzz-qh1t": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Filemount access-control bypass in DC_Folder::editAll (see GHSA-9jfh-v443-w3fj)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-9jfh-v443-w3fj",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-4.yaml"
-        }
-      ]
-    },
-    "PKSA-thfs-rt4t-5wkv": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133746",
-      "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
-      "link": "https://symfony.com/cve-2026-133746",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133746.yaml"
-        }
-      ]
-    },
     "PKSA-tkhm-sbj2-85rf": {
       "packageName": "web-auth/webauthn-symfony-bundle",
       "affectedVersions": ">=3.0.0,<5.3.15",
@@ -8665,20 +6957,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-2989-5cjp-qc2p.yaml"
-        }
-      ]
-    },
-    "PKSA-tnjf-9ttc-jmz5": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=5.3.48,<5.3.54|>=5.7.9,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "NoPrivateNetworkExceptRootPagesHttpClient does not pin the checked IP of cached hosts (see GHSA-wvj5-rchg-986m)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-wvj5-rchg-986m",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-11.yaml"
         }
       ]
     },
@@ -8738,20 +7016,6 @@
         }
       ]
     },
-    "PKSA-tzw6-ybht-9v74": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Stored cross-site scripting in the file manager via crafted filenames (see GHSA-xh3r-77ch-frm3)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-xh3r-77ch-frm3",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-12.yaml"
-        }
-      ]
-    },
     "PKSA-v1vm-1rnc-tcm5": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -8808,20 +7072,6 @@
         }
       ]
     },
-    "PKSA-v6ry-d7gg-9dnc": {
-      "packageName": "twig/twig",
-      "affectedVersions": ">=1.0.0,<2.0.0|>=2.0.0,<3.0.0|>=3.0.0,<3.31.1",
-      "cve": "CVE-2026-133770",
-      "title": "CVE-2026-133770: Sandboxed templates can rewrite application-owned `Markup` objects through their constructor",
-      "link": "https://symfony.com/cve-2026-133770",
-      "reportedAt": "2026-11-24 12:48:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "twig/twig/CVE-2026-133770.yaml"
-        }
-      ]
-    },
     "PKSA-v7k9-7zmf-6m6x": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": "<4.7.6",
@@ -8833,20 +7083,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codeigniter4/framework/2026-11-01-2.yaml"
-        }
-      ]
-    },
-    "PKSA-v7wr-dpfc-6njy": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.9.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
-      "cve": null,
-      "title": "Contao crawler leaks confidental headers (see GHSA-26h3-f97j-vj85)",
-      "link": "https://github.com/contao/contao/security/advisories/GHSA-26h3-f97j-vj85",
-      "reportedAt": "2026-11-11 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/2026-11-11-5.yaml"
         }
       ]
     },
@@ -8948,20 +7184,6 @@
         }
       ]
     },
-    "PKSA-vjy4-j52d-dcpp": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133747",
-      "title": "CVE-2026-133747: Scoped HTTP Clients With Caching Enabled Send Their Credentials to Any Origin",
-      "link": "https://symfony.com/cve-2026-133747",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133747.yaml"
-        }
-      ]
-    },
     "PKSA-vk35-6dgn-cnb1": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": "<4.7.6",
@@ -9001,34 +7223,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "spomky-labs/pki-framework/GHSA-vw7q-hxmh-m835.yaml"
-        }
-      ]
-    },
-    "PKSA-vq1j-sc3k-jzzk": {
-      "packageName": "symfony/expression-language",
-      "affectedVersions": ">=2.4.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.48|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.21|>=8.0.0,<8.1.0|>=8.1.0,<8.1.9",
-      "cve": "CVE-2026-109449",
-      "title": "CVE-2026-109449: Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
-      "link": "https://symfony.com/cve-2026-109449",
-      "reportedAt": "2026-10-14 08:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/expression-language/CVE-2026-109449.yaml"
-        }
-      ]
-    },
-    "PKSA-vqxj-j8fm-1q3k": {
-      "packageName": "symfony/mailer",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133751",
-      "title": "CVE-2026-133751: Mailer's require_tls Can Be Bypassed by a Man in the Middle",
-      "link": "https://symfony.com/cve-2026-133751",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/mailer/CVE-2026-133751.yaml"
         }
       ]
     },
@@ -9130,34 +7324,6 @@
         }
       ]
     },
-    "PKSA-w2jf-s35x-859c": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "CIDR patterns wrongly match and IPv4-IN-V6 and other leading-zero IPv6 addresses in a V4 pattern",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-4hfq-73v4-27vj",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-7.yaml"
-        }
-      ]
-    },
-    "PKSA-w548-crpn-171m": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.48,<5.4.57|>=6.4.16,<6.4.51|>=7.1.9,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133757",
-      "title": "CVE-2026-133757: NoPrivateNetworkHttpClient Sends the Default Credentials of the Client It Decorates to Other Origins on Redirects",
-      "link": "https://symfony.com/cve-2026-133757",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133757.yaml"
-        }
-      ]
-    },
     "PKSA-w631-k63j-f1g7": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -9178,7 +7344,7 @@
       "cve": null,
       "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9200,27 +7366,13 @@
         }
       ]
     },
-    "PKSA-w93y-d9bz-q551": {
-      "packageName": "netcarver/textile",
-      "affectedVersions": "<4.1.10",
-      "cve": null,
-      "title": "Quadratic backtracing in span tag handling",
-      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-g2xq-387j-r2vx",
-      "reportedAt": "2026-11-26 13:13:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "netcarver/textile/GHSA-g2xq-387j-r2vx.yaml"
-        }
-      ]
-    },
     "PKSA-wb8d-mpq3-3b7k": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<2.0.4",
       "cve": null,
       "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9298,20 +7450,6 @@
         }
       ]
     },
-    "PKSA-wjdj-twpp-mc62": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-123792",
-      "title": "Exponential and Quadratic Parse Times in the YAML Parser Let a Single Document Hold a Process",
-      "link": "https://github.com/symfony/symfony/security/advisories/GHSA-hwfg-qwvh-2wfx",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-123792.yaml"
-        }
-      ]
-    },
     "PKSA-wjyg-wxg2-7dhv": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -9351,20 +7489,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "cart2quote/module-quotation/2017-02-01.yaml"
-        }
-      ]
-    },
-    "PKSA-wpyg-hwp6-692q": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134790",
-      "title": "CVE-2026-134790: Login Redirects Can Still Reach Another Host When the Session Cookie Domain Is Set: Incomplete Fix for CVE-2017-16652",
-      "link": "https://symfony.com/cve-2026-134790",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-134790.yaml"
         }
       ]
     },
@@ -9424,20 +7548,6 @@
         }
       ]
     },
-    "PKSA-wth6-rm9c-yh3w": {
-      "packageName": "contao/core-bundle",
-      "affectedVersions": ">=4.9.0,<4.9.40|>=4.13.0,<4.13.21|>=5.1.0,<5.1.4",
-      "cve": "CVE-2023-29200",
-      "title": "Directory traversal vulnerability in the file manager",
-      "link": "https://contao.org/en/security-advisories/directory-traversal-in-the-file-manager.html",
-      "reportedAt": "2023-04-25 09:11:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao/core-bundle/CVE-2023-29200.yaml"
-        }
-      ]
-    },
     "PKSA-wvqs-nbvm-rfmr": {
       "packageName": "neos/workspace-ui",
       "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
@@ -9458,39 +7568,11 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-5pj7-wx9m-cjh6.yaml"
-        }
-      ]
-    },
-    "PKSA-wz15-4nsq-vrnz": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=5.4.50,<5.4.56|>=6.4.29,<6.4.50|>=7.3.7,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
-      "cve": "CVE-2026-135801",
-      "title": "CVE-2026-135801: Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name",
-      "link": "https://symfony.com/cve-2026-135801",
-      "reportedAt": "2026-11-04 10:45:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-135801.yaml"
-        }
-      ]
-    },
-    "PKSA-x247-v1h6-5bht": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.14.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "Crafted links can change what delete buttons and boolean switches act on",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-jqfc-9phg-ghr7",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-jqfc-9phg-ghr7.yaml"
         }
       ]
     },
@@ -9522,27 +7604,13 @@
         }
       ]
     },
-    "PKSA-x869-m8bp-bwv9": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133744",
-      "title": "CVE-2026-133744: JsonPath Queries Can Still Hold a Process Through Duplicated Nodes and Repeated Work: Incomplete Fix for CVE-2026-135804",
-      "link": "https://symfony.com/cve-2026-133744",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-133744.yaml"
-        }
-      ]
-    },
     "PKSA-x87s-hk5h-38gn": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<=3.2.10",
       "cve": null,
       "title": "Denial of service through the shared headers of a general JSON JWE processed again for each recipient",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9682,7 +7750,7 @@
       "cve": null,
       "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9696,7 +7764,7 @@
       "cve": null,
       "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -9715,34 +7783,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/tables/2026-11-28-2.yaml"
-        }
-      ]
-    },
-    "PKSA-xrxf-qfkf-ygxs": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "FileField and ImageField skip upload restrictions in some cases",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-63v8-jq78-cmg3",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-63v8-jq78-cmg3.yaml"
-        }
-      ]
-    },
-    "PKSA-xxfm-2xcw-zytr": {
-      "packageName": "typo3/cms-form",
-      "affectedVersions": ">=14.0.0,<14.3.12|>=13.0.0,<13.4.40|>=12.0.0,<12.4.52|>=11.0.0,<11.5.57|>=10.0.0,<10.4.63",
-      "cve": "CVE-2026-125160",
-      "title": "TYPO3-CORE-SA-2026-029: Information Disclosure in Form Framework",
-      "link": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
-      "reportedAt": "2026-11-17 10:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "typo3/cms-form/CVE-2026-125160.yaml"
         }
       ]
     },
@@ -9771,20 +7811,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "elgentos/magento2-inventory-log/GHSA-cvx9-cq2w-3h3p.yaml"
-        }
-      ]
-    },
-    "PKSA-y31j-3k1p-67dc": {
-      "packageName": "symfony/http-client",
-      "affectedVersions": ">=4.3.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-134792",
-      "title": "CVE-2026-134792: HttpClient Lets the Proxy Header of a Request Choose the Proxy of Outgoing Requests in HTTP Workers That Run Under the CLI SAPI",
-      "link": "https://symfony.com/cve-2026-134792",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/http-client/CVE-2026-134792.yaml"
         }
       ]
     },
@@ -9830,20 +7856,6 @@
         }
       ]
     },
-    "PKSA-y4cd-vht6-nc2m": {
-      "packageName": "symfony/framework-bundle",
-      "affectedVersions": ">=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133747",
-      "title": "CVE-2026-133747: Scoped HTTP Clients With Caching Enabled Send Their Credentials to Any Origin",
-      "link": "https://symfony.com/cve-2026-133747",
-      "reportedAt": "2026-11-25 09:22:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/framework-bundle/CVE-2026-133747.yaml"
-        }
-      ]
-    },
     "PKSA-y5wp-w8qz-bwpt": {
       "packageName": "hms5232/laravel-swagger",
       "affectedVersions": "<0.2.1",
@@ -9883,20 +7895,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7857.yaml"
-        }
-      ]
-    },
-    "PKSA-ym7s-dss2-8wv8": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.17|>=5.0.0,<5.10.2",
-      "cve": null,
-      "title": "Stored XSS in page titles via %entity_as_string% in escaped entity data",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-mfxg-4563-r7p4",
-      "reportedAt": "2026-11-17 07:20:13",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-mfxg-4563-r7p4.yaml"
         }
       ]
     },
@@ -9984,20 +7982,6 @@
         }
       ]
     },
-    "PKSA-z3f4-zmxp-231h": {
-      "packageName": "neos/flow",
-      "affectedVersions": "<8.3.24|>=8.4.0,<8.4.9|>=9.0.0,<9.0.12|>=9.1.0,<9.1.7|>=9.2.0,<9.2.5",
-      "cve": null,
-      "title": "Unauthenticated publishing of arbitrary files by overriding the server-side resource collection",
-      "link": "https://github.com/neos/flow-development-collection/security/advisories/GHSA-qxxj-fvrv-j2jw",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/flow/2026-12-01-8.yaml"
-        }
-      ]
-    },
     "PKSA-z5j5-4mq6-g5pm": {
       "packageName": "cpsit/t3import_export",
       "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
@@ -10018,7 +8002,7 @@
       "cve": null,
       "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
       "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-08 00:00:00",
+      "reportedAt": "2026-12-10 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
@@ -10037,20 +8021,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/ux-icons/CVE-2026-133777.yaml"
-        }
-      ]
-    },
-    "PKSA-zdrk-v27h-x28t": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.18|>=5.0.0,<5.10.4",
-      "cve": null,
-      "title": "Search and sort use fields hidden with setPermission()",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-x7m7-8grf-r6m2",
-      "reportedAt": "2026-11-25 08:06:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-x7m7-8grf-r6m2.yaml"
         }
       ]
     },
@@ -10194,20 +8164,6 @@
         }
       ]
     },
-    "PKSA-zt52-53gf-j6kr": {
-      "packageName": "symfony/expression-language",
-      "affectedVersions": ">=5.4.54,<5.4.57|>=6.4.48,<6.4.51|>=7.4.21,<7.4.24|>=8.1.9,<8.1.12",
-      "cve": "CVE-2026-133760",
-      "title": "CVE-2026-133760: Nested Short Ternaries Make the Nesting Check of the Expression Parser Exponential, Letting Untrusted Expressions Hang It",
-      "link": "https://symfony.com/cve-2026-133760",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/expression-language/CVE-2026-133760.yaml"
-        }
-      ]
-    },
     "PKSA-zwc5-qtrz-zm1n": {
       "packageName": "illuminate/mail",
       "affectedVersions": ">=9.0.0,<10.0.0|>=10.0.0,<11.0.0|>=11.0.0,<12.0.0|>=12.0.0,<12.60.0|>=13.0.0,<13.10.0",
@@ -10233,48 +8189,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7869.yaml"
-        }
-      ]
-    },
-    "PKSA-zxg3-vspd-sr38": {
-      "packageName": "symfony/symfony",
-      "affectedVersions": ">=2.4.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.54|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.48|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.21|>=8.0.0,<8.1.0|>=8.1.0,<8.1.9",
-      "cve": "CVE-2026-109449",
-      "title": "CVE-2026-109449: Unbounded Nesting in the Expression Parser Lets Untrusted Expressions Crash the Process",
-      "link": "https://symfony.com/cve-2026-109449",
-      "reportedAt": "2026-10-14 08:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/symfony/CVE-2026-109449.yaml"
-        }
-      ]
-    },
-    "PKSA-zxny-981f-pvjr": {
-      "packageName": "easycorp/easyadmin-bundle",
-      "affectedVersions": ">=4.0.0,<4.29.18|>=5.0.0,<5.10.1",
-      "cve": null,
-      "title": "String options that match a PHP function name are called as functions",
-      "link": "https://github.com/EasyCorp/EasyAdminBundle/security/advisories/GHSA-h72x-jh3r-wmqj",
-      "reportedAt": "2026-11-14 10:06:17",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "easycorp/easyadmin-bundle/GHSA-h72x-jh3r-wmqj.yaml"
-        }
-      ]
-    },
-    "PKSA-zyt8-ksth-zvwf": {
-      "packageName": "symfony/doctrine-bridge",
-      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
-      "cve": "CVE-2026-133759",
-      "title": "CVE-2026-133759: Doctrine Remember-Me Token Provider Accepts Outdated Tokens Under the Series of Their Copy, Also After Logout",
-      "link": "https://symfony.com/cve-2026-133759",
-      "reportedAt": "2026-11-25 09:12:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "symfony/doctrine-bridge/CVE-2026-133759.yaml"
         }
       ]
     }

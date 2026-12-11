@@ -1,8 +1,36 @@
 {
-  "fetched_at": "2026-12-09T22:32:29Z",
+  "fetched_at": "2026-12-11T00:18:27Z",
   "ok": true,
-  "catalog_version": "2026.12.09",
+  "catalog_version": "2026.12.10",
   "records": [
+    {
+      "cveID": "CVE-2026-136858",
+      "vendorProject": "JetBrains",
+      "product": "TeamCity",
+      "dateAdded": "2026-12-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-147577",
+      "vendorProject": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "dateAdded": "2026-12-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-0342",
+      "vendorProject": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "dateAdded": "2026-12-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-105519",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "dateAdded": "2026-12-10",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-23871",
       "vendorProject": "Meta Platforms",
@@ -22,7 +50,7 @@
       "vendorProject": "Microsoft",
       "product": ".NET Framework",
       "dateAdded": "2026-12-09",
-      "knownRansomwareCampaignUse": "Unknown"
+      "knownRansomwareCampaignUse": "Known"
     },
     {
       "cveID": "CVE-2026-145717",

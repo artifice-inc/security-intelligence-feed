@@ -1,6 +1,110 @@
 {
-  "updated_at": "2026-12-09T06:48:38Z",
+  "updated_at": "2026-12-11T00:18:27Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU94213869",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "link": "https://jvn.jp/vu/JVNVU94213869/",
+      "date": "2026-12-11T09:15:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU95366678",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+      "link": "https://jvn.jp/vu/JVNVU95366678/",
+      "date": "2026-12-11T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "at260039",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "date": "2026-12-10T15:56+09:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jpcert",
+      "id": "at260036",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "date": "2026-12-10T15:50+09:00",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-01T10:57:55Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU90818181",
+      "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU90818181/",
+      "date": "2026-12-10T13:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU96566295",
+      "title": "キーエンス製VT STUDIOにおける複数の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU96566295/",
+      "date": "2026-12-10T13:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU98062224",
+      "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU98062224/",
+      "date": "2026-12-10T12:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN20337390",
+      "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+      "link": "https://jvn.jp/jp/JVN20337390/",
+      "date": "2026-12-10T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN33436631",
+      "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "link": "https://jvn.jp/jp/JVN33436631/",
+      "date": "2026-12-10T11:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-10-24T17:52:00Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94419353",
+      "title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
+      "link": "https://jvn.jp/vu/JVNVU94419353/",
+      "date": "2026-12-10T10:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
     {
       "source": "jvn",
       "id": "JVN47533099",
@@ -53,16 +157,6 @@
     },
     {
       "source": "jvn",
-      "id": "JVNVU94213869",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "link": "https://jvn.jp/vu/JVNVU94213869/",
-      "date": "2026-12-09T09:15:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-02T17:33:28Z"
-    },
-    {
-      "source": "jvn",
       "id": "JVNVU94173034",
       "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性",
       "link": "https://jvn.jp/vu/JVNVU94173034/",
@@ -100,16 +194,6 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-09T06:48:38Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVN33436631",
-      "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
-      "link": "https://jvn.jp/jp/JVN33436631/",
-      "date": "2026-12-08T15:30:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-10-24T17:52:00Z"
     },
     {
       "source": "jvn",
@@ -249,18 +333,6 @@
       "date": "2026-12-01T14:15:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
-      "first_seen_at": "2026-12-01T10:57:55Z"
-    },
-    {
-      "source": "jpcert",
-      "id": "at260036",
-      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
-      "link": "https://www.jpcert.or.jp/at/2026/at260036.html",
-      "date": "2026-12-01T13:20+09:00",
-      "cves": [
-        "CVE-2026-125615"
-      ],
-      "verification_status": "text_extracted",
       "first_seen_at": "2026-12-01T10:57:55Z"
     },
     {

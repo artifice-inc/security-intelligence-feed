@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-06T03:18:51Z",
-  "updated_since": 1797035477,
+  "updated_since": 1797116795,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -198,20 +198,6 @@
         }
       ]
     },
-    "PKSA-1pxf-pdc4-1ff4": {
-      "packageName": "web-token/jwt-experimental",
-      "affectedVersions": "<3.4.11|>=4.0.0,<4.0.8|>=4.1.0,<4.1.10|>=4.2.0,<4.2.4",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-10-30 20:37:54",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-experimental/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
     "PKSA-1t7r-3wn1-dsjs": {
       "packageName": "sgalinski/sg-cookie-optin",
       "affectedVersions": ">=8.0.0,<8.1.12|<7.4.6",
@@ -296,17 +282,17 @@
         }
       ]
     },
-    "PKSA-274g-2cxk-72nf": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
+    "PKSA-2726-wt38-hwpt": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
       "cve": null,
-      "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-11-08 10:24:28",
+      "title": "Cross-site scripting in auto_link() via unsafe URL schemes and attribute injection (see GHSA-v2qp-3j3v-5gm5)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-v2qp-3j3v-5gm5",
+      "reportedAt": "2026-12-06 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-2xq2-pp89-x7fr.yaml"
+          "remoteId": "codeigniter4/framework/2026-12-06-3.yaml"
         }
       ]
     },
@@ -324,20 +310,6 @@
         }
       ]
     },
-    "PKSA-2b4f-stn9-2hjs": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-08 10:34:16",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
     "PKSA-2bc7-7mnn-h1fk": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -349,34 +321,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7866.yaml"
-        }
-      ]
-    },
-    "PKSA-2fr2-krtt-sm6z": {
-      "packageName": "web-token/jwt-encryption-algorithm-rsa",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-rsa/GHSA-wwcr-82mc-w3pw.yaml"
-        }
-      ]
-    },
-    "PKSA-2hg3-1g7k-dsz8": {
-      "packageName": "web-token/jwt-signature-algorithm-rsa",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature-algorithm-rsa/GHSA-47cp-rxmj-fwr5.yaml"
         }
       ]
     },
@@ -506,20 +450,6 @@
         }
       ]
     },
-    "PKSA-334s-8tms-ycxf": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": ">=0.5.0,<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-11-08 10:28:25",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-3vqw-452c-g726.yaml"
-        }
-      ]
-    },
     "PKSA-33y5-x5p9-p9hk": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -562,31 +492,17 @@
         }
       ]
     },
-    "PKSA-379s-tfg2-bwm7": {
-      "packageName": "web-token/jwt-encryption-algorithm-aesgcm",
-      "affectedVersions": "<=3.2.10",
+    "PKSA-37x9-9zzz-cn12": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
       "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-10 00:00:00",
+      "title": "Double decoding of URI paths bypasses dot-segment normalization (see GHSA-r6ww-xrh2-fhv4)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-r6ww-xrh2-fhv4",
+      "reportedAt": "2026-12-06 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-aesgcm/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
-    "PKSA-37sx-zwbt-2zkn": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.12|>=4.0.0,<4.0.8|>=4.1.0,<4.1.10|>=4.2.0,<4.2.4",
-      "cve": null,
-      "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-10-30 21:59:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-5pj7-wx9m-cjh6.yaml"
+          "remoteId": "codeigniter4/framework/2026-12-06-10.yaml"
         }
       ]
     },
@@ -713,6 +629,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7912.yaml"
+        }
+      ]
+    },
+    "PKSA-3s12-bb2b-c9bc": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": ">=4.4.0,<4.7.7",
+      "cve": null,
+      "title": "Wildcard validation may include unvalidated data in getValidated() (see GHSA-c588-m3r4-fr4j)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-c588-m3r4-fr4j",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-9.yaml"
         }
       ]
     },
@@ -870,6 +800,20 @@
         }
       ]
     },
+    "PKSA-51fd-2qc7-jhc7": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
+      "cve": null,
+      "title": "Oversized Unicode domains can cause denial of service in email validation (see GHSA-9mvf-vfhw-368r)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9mvf-vfhw-368r",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-13.yaml"
+        }
+      ]
+    },
     "PKSA-51px-gtvc-vk5w": {
       "packageName": "phpmailer/phpmailer",
       "affectedVersions": ">=6.10.0,<7.4.0",
@@ -940,20 +884,6 @@
         }
       ]
     },
-    "PKSA-5gwb-v1k5-zpm9": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-11-08 10:28:25",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-3vqw-452c-g726.yaml"
-        }
-      ]
-    },
     "PKSA-5h8w-kfrz-mhcc": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -965,20 +895,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7887.yaml"
-        }
-      ]
-    },
-    "PKSA-5pvf-njh6-dbvd": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-11-08 09:42:11",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-2qpx-pwmq-r27r.yaml"
         }
       ]
     },
@@ -1262,20 +1178,6 @@
         }
       ]
     },
-    "PKSA-6pzp-56x9-ffnd": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-08 10:20:11",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
     "PKSA-6r81-1ccd-pj1n": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -1430,20 +1332,6 @@
         }
       ]
     },
-    "PKSA-76qc-694m-3qzq": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-08 10:34:16",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
     "PKSA-78dg-trm7-sxrm": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -1472,17 +1360,17 @@
         }
       ]
     },
-    "PKSA-7khn-c6ky-f3tv": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
+    "PKSA-7k81-jw31-jy6q": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
       "cve": null,
-      "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-11-08 10:18:12",
+      "title": "SMTP command injection via CR/LF in recipient addresses (see GHSA-pvrx-9g2r-72cc)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pvrx-9g2r-72cc",
+      "reportedAt": "2026-12-06 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-wwcr-82mc-w3pw.yaml"
+          "remoteId": "codeigniter4/framework/2026-12-06-7.yaml"
         }
       ]
     },
@@ -1553,20 +1441,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7896.yaml"
-        }
-      ]
-    },
-    "PKSA-7qvf-nf2z-q2tv": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": ">=4.2.1,<4.2.6",
-      "cve": null,
-      "title": "Rejected JWE tokens write decryption keys into exception stack traces (4.2.1 to 4.2.5)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4",
-      "reportedAt": "2026-11-08 11:32:34",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-7hp7-mg7x-hww4.yaml"
         }
       ]
     },
@@ -1651,20 +1525,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codeigniter4/framework/2026-11-01-1.yaml"
-        }
-      ]
-    },
-    "PKSA-815n-fyy9-rqkd": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.10|>=4.0.0,<4.0.7|>=4.1.0,<4.1.7",
-      "cve": null,
-      "title": "PBES2-HS*+A*KW unwrap accepts an unbounded p2c iteration count, enabling CPU-amplification denial of service",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3prj-6hqw-cm82",
-      "reportedAt": "2026-06-06 16:26:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-3prj-6hqw-cm82.yaml"
         }
       ]
     },
@@ -1805,20 +1665,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7945.yaml"
-        }
-      ]
-    },
-    "PKSA-8kr2-sgry-dmx8": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-47cp-rxmj-fwr5.yaml"
         }
       ]
     },
@@ -2186,17 +2032,17 @@
         }
       ]
     },
-    "PKSA-b2k6-xbsy-xh97": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": ">=4.2.7,<4.2.10|>=4.3.0,<4.3.1",
+    "PKSA-9y3c-hg78-cmjp": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
       "cve": null,
-      "title": "ECDH-SS reads an RSA private key of the key set as an elliptic curve scalar, which lets a third party forge tokens of the sender",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-p254-mv9f-8qjr",
-      "reportedAt": "2026-12-04 08:34:21",
+      "title": "View Parser escaping context leak allows cross-site scripting (XSS) (see GHSA-5pj5-5pv5-6237)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-5pj5-5pv5-6237",
+      "reportedAt": "2026-12-06 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-p254-mv9f-8qjr.yaml"
+          "remoteId": "codeigniter4/framework/2026-12-06-2.yaml"
         }
       ]
     },
@@ -2225,34 +2071,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "silverstripe/framework/SS-2026-009.yaml"
-        }
-      ]
-    },
-    "PKSA-b4zz-m1qm-d4rq": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-11-08 10:17:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-wwq7-mh3q-hwrh.yaml"
-        }
-      ]
-    },
-    "PKSA-b5y2-7yg9-tztk": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.12|>=4.0.0,<4.0.8|>=4.1.0,<4.1.10|>=4.2.0,<4.2.4",
-      "cve": null,
-      "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-10-30 21:59:07",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-5pj7-wx9m-cjh6.yaml"
         }
       ]
     },
@@ -2295,20 +2113,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7947.yaml"
-        }
-      ]
-    },
-    "PKSA-b9ry-rdbq-rgzj": {
-      "packageName": "web-token/jwt-encryption-algorithm-aesgcmkw",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-aesgcmkw/GHSA-4mxj-75j2-j8hc.yaml"
         }
       ]
     },
@@ -2393,20 +2197,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-8.yaml"
-        }
-      ]
-    },
-    "PKSA-bpbq-3qw4-gysg": {
-      "packageName": "web-token/jwt-encryption-algorithm-rsa",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-rsa/GHSA-96f8-m4jr-72xj.yaml"
         }
       ]
     },
@@ -2522,20 +2312,6 @@
         }
       ]
     },
-    "PKSA-c3hv-564s-bd1r": {
-      "packageName": "web-token/jwt-experimental",
-      "affectedVersions": ">=4.2.1,<4.2.6",
-      "cve": null,
-      "title": "Rejected JWE tokens write decryption keys into exception stack traces (4.2.1 to 4.2.5)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4",
-      "reportedAt": "2026-11-08 11:32:34",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-experimental/GHSA-7hp7-mg7x-hww4.yaml"
-        }
-      ]
-    },
     "PKSA-c41s-14xm-vp1c": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -2561,62 +2337,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-11.yaml"
-        }
-      ]
-    },
-    "PKSA-c746-frv8-jmkr": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": ">=4.2.1,<4.2.6",
-      "cve": null,
-      "title": "Rejected JWE tokens write decryption keys into exception stack traces (4.2.1 to 4.2.5)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-7hp7-mg7x-hww4",
-      "reportedAt": "2026-11-08 11:32:34",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-7hp7-mg7x-hww4.yaml"
-        }
-      ]
-    },
-    "PKSA-c76f-qj77-78p2": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-11-08 10:24:28",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-2xq2-pp89-x7fr.yaml"
-        }
-      ]
-    },
-    "PKSA-c7jr-4kfb-716k": {
-      "packageName": "web-token/jwt-experimental",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-11-08 10:34:16",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-experimental/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
-    "PKSA-c85n-85w3-2frw": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-jc6j-46g2-xwqc.yaml"
         }
       ]
     },
@@ -2662,20 +2382,6 @@
         }
       ]
     },
-    "PKSA-cf7q-r73j-15x5": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-11-08 10:18:12",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-wwcr-82mc-w3pw.yaml"
-        }
-      ]
-    },
     "PKSA-cfg5-wpq5-ktbn": {
       "packageName": "pagarme/pagarme-php",
       "affectedVersions": ">=0.0.0,<3.0.0",
@@ -2687,20 +2393,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "pagarme/pagarme-php/2017-11-20.yaml"
-        }
-      ]
-    },
-    "PKSA-cjgd-k5dd-fhwh": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-5cc5-v8qv-6cw7.yaml"
         }
       ]
     },
@@ -2774,20 +2466,6 @@
         }
       ]
     },
-    "PKSA-cv54-xbhk-nng3": {
-      "packageName": "web-token/jwt-signature",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature/GHSA-2xq2-pp89-x7fr.yaml"
-        }
-      ]
-    },
     "PKSA-cxdx-bpt1-tc74": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1.5.0.0,<1.9.4.0",
@@ -2799,20 +2477,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/2018-11-28.yaml"
-        }
-      ]
-    },
-    "PKSA-cy7y-6y48-x5cc": {
-      "packageName": "web-token/jwt-encryption-algorithm-aeskw",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-aeskw/GHSA-4mxj-75j2-j8hc.yaml"
         }
       ]
     },
@@ -2928,6 +2592,20 @@
         }
       ]
     },
+    "PKSA-dd7t-mv72-pbs6": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
+      "cve": null,
+      "title": "Auto Routing (Improved) bypasses route filters and access restrictions (see GHSA-pjqh-8mjx-prv5)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-pjqh-8mjx-prv5",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-1.yaml"
+        }
+      ]
+    },
     "PKSA-dfqh-kw56-yg73": {
       "packageName": "maikschneider/tca-api",
       "affectedVersions": "<2.3.1",
@@ -3040,20 +2718,6 @@
         }
       ]
     },
-    "PKSA-dtyd-1vf2-gvmh": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-11-08 10:14:12",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-5cc5-v8qv-6cw7.yaml"
-        }
-      ]
-    },
     "PKSA-dyhd-x162-c7tp": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": "<4.7.5",
@@ -3124,31 +2788,17 @@
         }
       ]
     },
-    "PKSA-f6gy-fhxc-y5sv": {
-      "packageName": "web-token/jwt-signature",
-      "affectedVersions": "<=3.2.10",
+    "PKSA-f79z-yqn6-fkpq": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
       "cve": null,
-      "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-12-10 00:00:00",
+      "title": "Client IP spoofing via X-Forwarded-For behind trusted proxies (see GHSA-q5rv-ww9h-ff7h)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-q5rv-ww9h-ff7h",
+      "reportedAt": "2026-12-06 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature/GHSA-jgv7-g4jg-6hqv.yaml"
-        }
-      ]
-    },
-    "PKSA-fbrt-y53f-d6st": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<1.2.0",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-j265-mg9q-wpv9.yaml"
+          "remoteId": "codeigniter4/framework/2026-12-06-4.yaml"
         }
       ]
     },
@@ -3194,20 +2844,6 @@
         }
       ]
     },
-    "PKSA-fvpj-qtjy-j3br": {
-      "packageName": "web-token/jwt-core",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-core/GHSA-2qpx-pwmq-r27r.yaml"
-        }
-      ]
-    },
     "PKSA-g2bv-42bk-bsyt": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3233,20 +2869,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7892.yaml"
-        }
-      ]
-    },
-    "PKSA-gcd3-fs43-g6p9": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<1.2.0",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-4mxj-75j2-j8hc.yaml"
         }
       ]
     },
@@ -3404,20 +3026,6 @@
         }
       ]
     },
-    "PKSA-h9nt-bq88-c5qm": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-11-08 10:31:05",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-jgv7-g4jg-6hqv.yaml"
-        }
-      ]
-    },
     "PKSA-hb8b-2qmh-yv87": {
       "packageName": "yiisoft/yii2",
       "affectedVersions": "<2.0.12.1|>=2.0.13,<2.0.13.2|>=2.0.14,<2.0.15",
@@ -3443,20 +3051,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/security-guard/CVE-2018-11385.yaml"
-        }
-      ]
-    },
-    "PKSA-hn33-6cqt-4fmk": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "RSA private key recoverable through a timing side channel in RSA-OAEP and RSA1_5 decryption",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2qpx-pwmq-r27r",
-      "reportedAt": "2026-11-08 09:42:11",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-2qpx-pwmq-r27r.yaml"
         }
       ]
     },
@@ -3586,20 +3180,6 @@
         }
       ]
     },
-    "PKSA-j9d9-j4ns-73qk": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": ">=2.2.0,<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-11-08 10:17:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-wwq7-mh3q-hwrh.yaml"
-        }
-      ]
-    },
     "PKSA-jb1k-bzk5-b66b": {
       "packageName": "smile/module-retailer",
       "affectedVersions": ">=1.2.0,<2.0.4",
@@ -3639,20 +3219,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "flowd/phirewall/2026-11-24-2.yaml"
-        }
-      ]
-    },
-    "PKSA-jdx3-g8fs-b4gf": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<4.2.9",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-11-29 09:53:23",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-47cp-rxmj-fwr5.yaml"
         }
       ]
     },
@@ -3709,34 +3275,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "mfc/oauth2/CVE-2026-125168.yaml"
-        }
-      ]
-    },
-    "PKSA-jtyg-xcfb-tz6y": {
-      "packageName": "web-token/jwt-signature",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-jvyz-5vhm-1zbn": {
-      "packageName": "web-token/jwt-signature",
-      "affectedVersions": ">=0.5.0,<=3.2.10",
-      "cve": null,
-      "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature/GHSA-3vqw-452c-g726.yaml"
         }
       ]
     },
@@ -3838,20 +3376,6 @@
         }
       ]
     },
-    "PKSA-kq2c-rbmw-6m5k": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "JWS and JWE serializers decode attacker-controlled JSON without bounds before verification (CPU and memory denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-2xq2-pp89-x7fr",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-2xq2-pp89-x7fr.yaml"
-        }
-      ]
-    },
     "PKSA-kq76-qzx4-zwwk": {
       "packageName": "jweiland/telephonedirectory",
       "affectedVersions": "<4.1.1|>=5.0.0,<5.0.1|>=6.0.0,<6.2.0",
@@ -3863,34 +3387,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "jweiland/telephonedirectory/CVE-2026-77140.yaml"
-        }
-      ]
-    },
-    "PKSA-kvts-8m6v-1yz7": {
-      "packageName": "web-token/jwt-core",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-core/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-kwst-yd6p-pksp": {
-      "packageName": "league/csv",
-      "affectedVersions": ">=9.22,<9.28|>=9.28.0,<9.28.1|>=9.29.0,<9.29.1",
-      "cve": null,
-      "title": "CharsetConverter - Denial of Service through unbounded buffering of invalid multibyte sequences",
-      "link": "https://github.com/thephpleague/csv/security/advisories/GHSA-m9j4-54gj-jvf8",
-      "reportedAt": "2026-11-22 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "league/csv/2026-11-22.yaml"
         }
       ]
     },
@@ -3992,20 +3488,6 @@
         }
       ]
     },
-    "PKSA-mm1n-j6k9-kxj7": {
-      "packageName": "web-token/jwt-encryption-algorithm-rsa",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-rsa/GHSA-47cp-rxmj-fwr5.yaml"
-        }
-      ]
-    },
     "PKSA-mqb1-ydmn-7dh8": {
       "packageName": "theonedemon/phpwhois",
       "affectedVersions": "<=4.2.5",
@@ -4073,6 +3555,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7925.yaml"
+        }
+      ]
+    },
+    "PKSA-my3r-j2ys-8mrv": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": ">=4.5.0,<4.7.7",
+      "cve": null,
+      "title": "Method-specific security filters bypassed by non-uppercase HTTP methods (see GHSA-rfhq-c8m5-9pcq)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-rfhq-c8m5-9pcq",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-6.yaml"
         }
       ]
     },
@@ -4188,34 +3684,6 @@
         }
       ]
     },
-    "PKSA-ng2g-3kzx-gsmy": {
-      "packageName": "web-token/jwt-signature-algorithm-rsa",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature-algorithm-rsa/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-ngbc-rdcc-6xrn": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-11-08 10:33:52",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-jc6j-46g2-xwqc.yaml"
-        }
-      ]
-    },
     "PKSA-ngnx-y48m-n4vc": {
       "packageName": "nystudio107/craft-seomatic",
       "affectedVersions": "<3.3.0",
@@ -4297,20 +3765,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7897.yaml"
-        }
-      ]
-    },
-    "PKSA-nw7t-jkd4-nbqj": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<4.2.9",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-11-29 09:53:23",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-47cp-rxmj-fwr5.yaml"
         }
       ]
     },
@@ -4426,20 +3880,6 @@
         }
       ]
     },
-    "PKSA-p9f6-mxdz-cqjt": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-11-08 10:20:11",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
     "PKSA-pcvm-mkvz-dp3g": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1.9.0.0,<1.14.4.1",
@@ -4496,20 +3936,6 @@
         }
       ]
     },
-    "PKSA-ppp2-xpxb-kkjv": {
-      "packageName": "web-token/jwt-encryption-algorithm-experimental",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "AES key wrapping accepts oct keys shorter than the algorithm key size and pads them with zero bytes: an empty key wraps every CEK under an all-zero key",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-4mxj-75j2-j8hc",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-experimental/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
     "PKSA-pth7-jz73-t51g": {
       "packageName": "aptoma/twig-markdown",
       "affectedVersions": ">=0.0.0,<=3.4.1",
@@ -4563,20 +3989,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "j0k3r/httplug-ssrf-plugin/2024-11-04.yaml"
-        }
-      ]
-    },
-    "PKSA-q7jt-dsmx-j2vm": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "Denial of service: parsing a JWS in the JSON General serialization takes a time quadratic in its number of signatures",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jgv7-g4jg-6hqv",
-      "reportedAt": "2026-11-08 10:31:05",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-jgv7-g4jg-6hqv.yaml"
         }
       ]
     },
@@ -4678,20 +4090,6 @@
         }
       ]
     },
-    "PKSA-qm23-x2v1-psp2": {
-      "packageName": "web-token/jwt-encryption-algorithm-aesgcmkw",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-aesgcmkw/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
     "PKSA-qmp3-2dsr-4zn1": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -4731,6 +4129,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7903.yaml"
+        }
+      ]
+    },
+    "PKSA-qqzy-qhgx-tcx4": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
+      "cve": null,
+      "title": "Unauthenticated session forgery through a race in the file session handler (see GHSA-364h-j8x6-x34x)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-364h-j8x6-x34x",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-5.yaml"
         }
       ]
     },
@@ -4902,20 +4314,6 @@
         }
       ]
     },
-    "PKSA-rhby-2sxb-g49m": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": ">=0.5.0,<=3.2.10",
-      "cve": null,
-      "title": "JWE and JWS loaders try every recipient or signature of a token, so a small token multiplies the PBES2 iteration cap (denial of service)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-3vqw-452c-g726",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-3vqw-452c-g726.yaml"
-        }
-      ]
-    },
     "PKSA-rhnm-5c6f-xs36": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": "<4.7.5",
@@ -4972,20 +4370,6 @@
         }
       ]
     },
-    "PKSA-rnqk-thjg-kbsv": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.11|>=4.0.0,<4.0.8|>=4.1.0,<4.1.10|>=4.2.0,<4.2.4",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-10-30 20:35:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
     "PKSA-rtwg-5pgp-phn2": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -5039,34 +4423,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7882.yaml"
-        }
-      ]
-    },
-    "PKSA-s1p1-ntwn-t9ty": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "dir, ECDH-ES and ECDH-SS accept a non-empty JWE Encrypted Key, so token strings are malleable",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5cc5-v8qv-6cw7",
-      "reportedAt": "2026-11-08 10:14:12",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-5cc5-v8qv-6cw7.yaml"
-        }
-      ]
-    },
-    "PKSA-s1rk-rr3g-xvgz": {
-      "packageName": "web-token/jwt-encryption-algorithm-ecdh-es",
-      "affectedVersions": ">=2.2.0,<=3.2.10",
-      "cve": null,
-      "title": "ECDH-ES: an oversized \"epk\" coordinate costs seconds to minutes of CPU per token when PHP has no GMP extension",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwq7-mh3q-hwrh",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-ecdh-es/GHSA-wwq7-mh3q-hwrh.yaml"
         }
       ]
     },
@@ -5392,20 +4748,6 @@
         }
       ]
     },
-    "PKSA-t82t-msy3-c4kh": {
-      "packageName": "web-token/jwt-signature",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-signature/GHSA-47cp-rxmj-fwr5.yaml"
-        }
-      ]
-    },
     "PKSA-tb9q-ntdz-hpnd": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18",
@@ -5574,20 +4916,6 @@
         }
       ]
     },
-    "PKSA-v91r-5yvq-6fb3": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<4.2.10|>=4.3.0,<4.3.1",
-      "cve": null,
-      "title": "Denial of service through the shared headers of a general JSON JWE processed again for each recipient",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr",
-      "reportedAt": "2026-12-04 08:34:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-9wrh-rc32-f9pr.yaml"
-        }
-      ]
-    },
     "PKSA-v99q-fjbt-r6ch": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -5613,20 +4941,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7929.yaml"
-        }
-      ]
-    },
-    "PKSA-vc9n-yswj-ynsd": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
-      "cve": null,
-      "title": "Direct encryption (dir) does not check the key size: with a key of half the required size, AES-CBC-HMAC content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-jc6j-46g2-xwqc",
-      "reportedAt": "2026-11-08 10:33:52",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-jc6j-46g2-xwqc.yaml"
         }
       ]
     },
@@ -5669,6 +4983,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "elgentos/magento2-consentmode-v2/GHSA-jp82-8m8m-xf5w.yaml"
+        }
+      ]
+    },
+    "PKSA-vjqr-yjcb-6pnx": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": ">=4.3.0,<4.7.7",
+      "cve": null,
+      "title": "SQL injection in deleteBatch() through an inline-escaped WHERE value (see GHSA-844g-vp44-q5q7)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-844g-vp44-q5q7",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-8.yaml"
         }
       ]
     },
@@ -5798,34 +5126,6 @@
         }
       ]
     },
-    "PKSA-w77v-f7qh-vc53": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "RSA keys of any size are accepted: a key chosen by the sender of a token costs seconds of CPU per operation (RSA-PSS and RSA encryption, and every RSA algorithm without GMP)",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-96f8-m4jr-72xj",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-wb8d-mpq3-3b7k": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "RSA-OAEP accepts an encrypted key made of several RSA blocks, enabling recovery of another JWE's content encryption key through a decryption oracle",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-wwcr-82mc-w3pw",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-wwcr-82mc-w3pw.yaml"
-        }
-      ]
-    },
     "PKSA-wchq-bw5z-5qw4": {
       "packageName": "mfc/oauth2",
       "affectedVersions": "<4.4.1",
@@ -5879,20 +5179,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7849.yaml"
-        }
-      ]
-    },
-    "PKSA-wk1h-k736-nt9j": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": "<3.4.11|>=4.0.0,<4.0.8|>=4.1.0,<4.1.10|>=4.2.0,<4.2.4",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-10-30 20:35:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-j265-mg9q-wpv9.yaml"
         }
       ]
     },
@@ -5966,20 +5252,6 @@
         }
       ]
     },
-    "PKSA-wyjx-ngsd-cmj7": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<2.0.4",
-      "cve": null,
-      "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-5pj7-wx9m-cjh6.yaml"
-        }
-      ]
-    },
     "PKSA-x66t-4jm7-rjy4": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -6005,20 +5277,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "t3g/analytics/CVE-2026-112070.yaml"
-        }
-      ]
-    },
-    "PKSA-x87s-hk5h-38gn": {
-      "packageName": "web-token/jwt-encryption",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "Denial of service through the shared headers of a general JSON JWE processed again for each recipient",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption/GHSA-9wrh-rc32-f9pr.yaml"
         }
       ]
     },
@@ -6120,34 +5378,6 @@
         }
       ]
     },
-    "PKSA-xn9k-w9w9-pcqd": {
-      "packageName": "web-token/jwt-encryption-algorithm-experimental",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "AES-GCM decryption accepts any authentication tag length: a holder of one valid JWE can brute force a 1-byte tag in at most 256 requests and rewrite the plaintext",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-j265-mg9q-wpv9",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-experimental/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
-    "PKSA-xng1-wb13-494y": {
-      "packageName": "web-token/jwt-core",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "Without GMP, PS256/PS384/PS512 verification and RSA-OAEP/RSA1_5 decryption cost seconds to minutes of CPU per forged token, with the application's own keys",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-47cp-rxmj-fwr5",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-core/GHSA-47cp-rxmj-fwr5.yaml"
-        }
-      ]
-    },
     "PKSA-xr2x-4r3c-vyzp": {
       "packageName": "filament/tables",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -6173,34 +5403,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "apache-solr-for-typo3/solr/CVE-2026-56094.yaml"
-        }
-      ]
-    },
-    "PKSA-y172-yvmm-1frv": {
-      "packageName": "elgentos/magento2-inventory-log",
-      "affectedVersions": "<1.2.2",
-      "cve": null,
-      "title": "Missing ACL check on inventory log admin controllers",
-      "link": "https://github.com/elgentos/magento2-inventory-log/security/advisories/GHSA-cvx9-cq2w-3h3p",
-      "reportedAt": "2026-11-25 12:25:25",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/magento2-inventory-log/GHSA-cvx9-cq2w-3h3p.yaml"
-        }
-      ]
-    },
-    "PKSA-y3xw-khw2-xjb1": {
-      "packageName": "web-token/jwt-library",
-      "affectedVersions": "<4.2.10|>=4.3.0,<4.3.1",
-      "cve": null,
-      "title": "Denial of service through the shared headers of a general JSON JWE processed again for each recipient",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr",
-      "reportedAt": "2026-12-04 08:34:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-library/GHSA-9wrh-rc32-f9pr.yaml"
         }
       ]
     },
@@ -6232,6 +5434,20 @@
         }
       ]
     },
+    "PKSA-y8wh-dk2h-mghz": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
+      "cve": null,
+      "title": "Quadratic backtracking in numeric and decimal validation rules can cause denial of service (see GHSA-xvgh-pg9q-6xg7)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-xvgh-pg9q-6xg7",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-12.yaml"
+        }
+      ]
+    },
     "PKSA-yh4t-fxmy-jygr": {
       "packageName": "jweiland/events2",
       "affectedVersions": "<8.6.3|>=9.0.0,<9.4.2|>=10.0.0,<10.2.12",
@@ -6257,6 +5473,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7857.yaml"
+        }
+      ]
+    },
+    "PKSA-ykc7-7bnq-4q4t": {
+      "packageName": "codeigniter4/framework",
+      "affectedVersions": "<4.7.7",
+      "cve": null,
+      "title": "SQL injection via positional bind placeholders in backslash-escaped string literals (see GHSA-fwrw-3m6c-cwjh)",
+      "link": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-fwrw-3m6c-cwjh",
+      "reportedAt": "2026-12-06 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codeigniter4/framework/2026-12-06-11.yaml"
         }
       ]
     },
@@ -6344,20 +5574,6 @@
         }
       ]
     },
-    "PKSA-zcbq-d9w6-9mxb": {
-      "packageName": "web-token/jwt-encryption-algorithm-ecdh-es",
-      "affectedVersions": "<=3.2.10",
-      "cve": null,
-      "title": "ECDH-ES derives at most 256 bits of key material: with A256CBC-HS512 the content is encrypted under an all-zero AES key and anyone holding the token can read it",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-5pj7-wx9m-cjh6",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-encryption-algorithm-ecdh-es/GHSA-5pj7-wx9m-cjh6.yaml"
-        }
-      ]
-    },
     "PKSA-zdhz-ps9q-thgs": {
       "packageName": "symfony/ux-icons",
       "affectedVersions": ">=2.36.1,<2.36.3|>=3.2.0,<3.8.1",
@@ -6411,20 +5627,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7897.yaml"
-        }
-      ]
-    },
-    "PKSA-zhrn-kf82-63mx": {
-      "packageName": "web-token/jwt-framework",
-      "affectedVersions": ">=4.2.7,<4.2.10|>=4.3.0,<4.3.1",
-      "cve": null,
-      "title": "ECDH-SS reads an RSA private key of the key set as an elliptic curve scalar, which lets a third party forge tokens of the sender",
-      "link": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-p254-mv9f-8qjr",
-      "reportedAt": "2026-12-04 08:34:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-token/jwt-framework/GHSA-p254-mv9f-8qjr.yaml"
         }
       ]
     },

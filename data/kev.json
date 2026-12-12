@@ -1,8 +1,15 @@
 {
-  "fetched_at": "2026-12-11T00:18:27Z",
+  "fetched_at": "2026-12-12T00:36:17Z",
   "ok": true,
-  "catalog_version": "2026.12.10",
+  "catalog_version": "2026.12.11",
   "records": [
+    {
+      "cveID": "CVE-2026-140097",
+      "vendorProject": "Vite",
+      "product": "Vite",
+      "dateAdded": "2026-12-11",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-136858",
       "vendorProject": "JetBrains",

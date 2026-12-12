@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-06T03:18:51Z",
-  "updated_since": 1796948007,
+  "updated_since": 1797035477,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -69,20 +69,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8148.yaml"
-        }
-      ]
-    },
-    "PKSA-17pz-5sr9-gx5v": {
-      "packageName": "spomky-labs/otphp",
-      "affectedVersions": ">=11.4.4,<11.4.5|>=11.5.1,<11.5.2",
-      "cve": null,
-      "title": "Zero-padded numeric parameters in a provisioning URI make the factory spend quadratic CPU time",
-      "link": "https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-69fx-fc4h-wm83",
-      "reportedAt": "2026-12-05 16:07:25",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/otphp/GHSA-69fx-fc4h-wm83.yaml"
         }
       ]
     },
@@ -226,20 +212,6 @@
         }
       ]
     },
-    "PKSA-1syt-87gb-gmwr": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Name constraints are never enforced during certification path validation",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-3p3r-m556-g5px",
-      "reportedAt": "2026-09-07 20:09:59",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-3p3r-m556-g5px.yaml"
-        }
-      ]
-    },
     "PKSA-1t7r-3wn1-dsjs": {
       "packageName": "sgalinski/sg-cookie-optin",
       "affectedVersions": ">=8.0.0,<8.1.12|<7.4.6",
@@ -279,34 +251,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "apache-solr-for-typo3/solr/CVE-2026-56096.yaml"
-        }
-      ]
-    },
-    "PKSA-21th-zvqq-b2bv": {
-      "packageName": "phpmailer/phpmailer",
-      "affectedVersions": "<7.4.0",
-      "cve": null,
-      "title": "PHPMailer will read any additional data in the input buffer after a TLS session is started with STARTTLS, which can result in the excess data appearing inside the TLS tunnel",
-      "link": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0",
-      "reportedAt": "2026-12-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpmailer/phpmailer/2026-12-04-6.yaml"
-        }
-      ]
-    },
-    "PKSA-21wq-3n3p-5h6b": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=2.1.0,<5.3.13",
-      "cve": null,
-      "title": "StringStream::read() allocates the length declared by CBOR data before checking it (denial of service)",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-rxc4-cg58-jrpw",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-rxc4-cg58-jrpw.yaml"
         }
       ]
     },
@@ -422,20 +366,6 @@
         }
       ]
     },
-    "PKSA-2h5m-mtv3-857q": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=3.0.0,<5.3.13",
-      "cve": null,
-      "title": "Metadata status report check reads a single report and ignores REVOKED",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-p8cj-mmjr-5c2m.yaml"
-        }
-      ]
-    },
     "PKSA-2hg3-1g7k-dsz8": {
       "packageName": "web-token/jwt-signature-algorithm-rsa",
       "affectedVersions": "<=3.2.10",
@@ -447,20 +377,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-signature-algorithm-rsa/GHSA-47cp-rxmj-fwr5.yaml"
-        }
-      ]
-    },
-    "PKSA-2j9c-3mdb-h2kj": {
-      "packageName": "web-auth/metadata-service",
-      "affectedVersions": ">=3.0.0,<4.9.0",
-      "cve": null,
-      "title": "Metadata status report check reads a single report and ignores REVOKED",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/metadata-service/GHSA-p8cj-mmjr-5c2m.yaml"
         }
       ]
     },
@@ -478,34 +394,6 @@
         }
       ]
     },
-    "PKSA-2pdq-p3wk-d4bg": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Unbounded recursion in the ASN.1/DER decoder causes a stack-exhaustion crash (SIGSEGV)",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-xjj7-24gw-437v",
-      "reportedAt": "2026-09-07 19:53:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-xjj7-24gw-437v.yaml"
-        }
-      ]
-    },
-    "PKSA-2pkn-bwh6-9jwv": {
-      "packageName": "neos/neos",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "Site-switch login tokens never expire because SimpleFileBackend ignores the 30 s lifetime",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-rvv6-qv45-vwwp",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/neos/2026-12-01-3.yaml"
-        }
-      ]
-    },
     "PKSA-2qvv-p5nt-r6k7": {
       "packageName": "contao/contao",
       "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
@@ -517,20 +405,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-4.yaml"
-        }
-      ]
-    },
-    "PKSA-2r9k-94qj-6kdr": {
-      "packageName": "phpmailer/phpmailer",
-      "affectedVersions": "<7.4.0",
-      "cve": null,
-      "title": "Backslashes in attachment filenames are not escaped",
-      "link": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0",
-      "reportedAt": "2026-12-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpmailer/phpmailer/2026-12-04-2.yaml"
         }
       ]
     },
@@ -618,20 +492,6 @@
         }
       ]
     },
-    "PKSA-3216-bpzk-td7p": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=3.0.0,<5.3.13",
-      "cve": null,
-      "title": "Metadata status report check reads a single report and ignores REVOKED",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p8cj-mmjr-5c2m",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-p8cj-mmjr-5c2m.yaml"
-        }
-      ]
-    },
     "PKSA-32g2-byr9-drtw": {
       "packageName": "paragonie/sodium_compat",
       "affectedVersions": ">=2,<2.5.1|<1.24.1",
@@ -699,34 +559,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-8123.yaml"
-        }
-      ]
-    },
-    "PKSA-371z-bxbd-7k8g": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Certificate serial numbers default to 0 and withRandomSerialNumber() yields under 64 bits of entropy",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-8qrh-8g3j-pxvv",
-      "reportedAt": "2026-09-07 21:17:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-8qrh-8g3j-pxvv.yaml"
-        }
-      ]
-    },
-    "PKSA-378j-s2kq-5433": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "Distinguished name comparison is still defeated by TeletexString, by attribute types without a matching rule, and by gaps in the RFC 4518 mapping",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-xmjr-hx87-4x33",
-      "reportedAt": "2026-12-05 22:21:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-xmjr-hx87-4x33.yaml"
         }
       ]
     },
@@ -828,20 +660,6 @@
         }
       ]
     },
-    "PKSA-3k36-7sgf-2j1h": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "The MAX_PATHS bound never fires when no path reaches a trust anchor, so 7 KB of certificates costs minutes of CPU",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-rfxw-c9pp-xvfw",
-      "reportedAt": "2026-09-08 05:31:02",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-rfxw-c9pp-xvfw.yaml"
-        }
-      ]
-    },
     "PKSA-3mtv-676g-xm5m": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -898,20 +716,6 @@
         }
       ]
     },
-    "PKSA-3rgy-w8p4-d8hm": {
-      "packageName": "smile/module-gift-sales-rule",
-      "affectedVersions": ">=1.0.0,<1.2.0|>=2.0.0,<2.0.2",
-      "cve": null,
-      "title": "Gift item price bypass and unauthorized gift rule usage",
-      "link": "https://github.com/Smile-SA/magento2-module-gift-sales-rule/security/advisories/GHSA-rp4h-h93p-fm5q",
-      "reportedAt": "2026-11-24 14:31:02",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "smile/module-gift-sales-rule/GHSA-rp4h-h93p-fm5q.yaml"
-        }
-      ]
-    },
     "PKSA-3skz-jnsp-6kt1": {
       "packageName": "zendframework/zend-mail",
       "affectedVersions": ">=2.0.0,<2.0.99|>=2.1.0,<2.1.99|>=2.3.0,<2.3.8|>=2.4.0,<2.4.1",
@@ -954,20 +758,6 @@
         }
       ]
     },
-    "PKSA-3yvx-trwt-wx7f": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=4.9.0,<5.3.13",
-      "cve": null,
-      "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-11-17 19:19:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-p653-gg6c-rrjw.yaml"
-        }
-      ]
-    },
     "PKSA-486n-vypc-8bw8": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -979,34 +769,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8150.yaml"
-        }
-      ]
-    },
-    "PKSA-48sh-fzf6-rh6z": {
-      "packageName": "flux-se/sylius-stripe-plugin",
-      "affectedVersions": ">=1.0.0,<1.1.0|>=1.1.0,<1.2.0|>=2.0.0,<2.0.3|>=2.1.0,<2.1.1",
-      "cve": null,
-      "title": "Stripe webhook secret keys are written to the application log on every failed signature check",
-      "link": "https://github.com/Sylius/StripePlugin/security/advisories/GHSA-prw9-cw2r-f8rc",
-      "reportedAt": "2026-11-17 14:59:27",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "flux-se/sylius-stripe-plugin/GHSA-prw9-cw2r-f8rc.yaml"
-        }
-      ]
-    },
-    "PKSA-4bv5-whyg-w8m1": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.9.0,<1.10.0|>=1.10.0,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.22|>=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.2.13|>=2.3.0,<2.3.3",
-      "cve": null,
-      "title": "Payment gateway configuration values are resolved as container parameters, services and callables",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-vhpc-rcxq-vfgr",
-      "reportedAt": "2026-11-18 12:18:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-vhpc-rcxq-vfgr.yaml"
         }
       ]
     },
@@ -1035,20 +797,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "bigbridge/product-import/GHSA-243g-fjgc-p572.yaml"
-        }
-      ]
-    },
-    "PKSA-4j8y-7y7g-12nz": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.6.0,<1.7.0|>=1.7.0,<1.8.0|>=1.8.0,<1.9.0|>=1.9.0,<1.10.0|>=1.10.0,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.22|>=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.2.13|>=2.3.0,<2.3.3",
-      "cve": null,
-      "title": "Unvalidated file upload in the Admin API taxon image and avatar image endpoints",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-qf53-r587-295p",
-      "reportedAt": "2026-11-18 12:18:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-qf53-r587-295p.yaml"
         }
       ]
     },
@@ -1094,20 +842,6 @@
         }
       ]
     },
-    "PKSA-4nqr-jbhc-6rpj": {
-      "packageName": "neos/neos",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "CSRF in backend modules: state-changing actions executable via GET",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-944w-5hjq-x6vh",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/neos/2026-12-01-2.yaml"
-        }
-      ]
-    },
     "PKSA-4r49-md5t-884r": {
       "packageName": "filament/filament",
       "affectedVersions": ">=4.0.0,<4.15.0|>=5.0.0,<5.10.0",
@@ -1119,20 +853,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/filament/2026-10-08-2.yaml"
-        }
-      ]
-    },
-    "PKSA-4ssr-1csf-p4p3": {
-      "packageName": "neos/neos",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "User manager can add additional roles to self",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-2cj2-h3gf-63wg",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/neos/2026-12-01-4.yaml"
         }
       ]
     },
@@ -1150,20 +870,6 @@
         }
       ]
     },
-    "PKSA-51gj-rh5j-ynzs": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.9.0,<5.3.13",
-      "cve": null,
-      "title": "SimpleFakeCredentialGenerator decoys can be told apart from real credentials, allowing username enumeration",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-8gvp-8vj9-p3q7",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-8gvp-8vj9-p3q7.yaml"
-        }
-      ]
-    },
     "PKSA-51px-gtvc-vk5w": {
       "packageName": "phpmailer/phpmailer",
       "affectedVersions": ">=6.10.0,<7.4.0",
@@ -1178,20 +884,6 @@
         }
       ]
     },
-    "PKSA-51x2-hcjg-hjwy": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "Decoding and re-encoding ASN.1 numbers is still super-linear, so a few kilobytes of unauthenticated certificate cost tens of seconds of CPU",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-6g3r-wqc4-gmgg",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-6g3r-wqc4-gmgg.yaml"
-        }
-      ]
-    },
     "PKSA-52hv-4mpk-ng57": {
       "packageName": "netcarver/textile",
       "affectedVersions": "<4.1.3",
@@ -1203,34 +895,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "netcarver/textile/GHSA-95m2-chm4-mq7m.yaml"
-        }
-      ]
-    },
-    "PKSA-56fq-xq4n-gc7r": {
-      "packageName": "phpmailer/phpmailer",
-      "affectedVersions": "<7.4.0",
-      "cve": null,
-      "title": "The DKIM_selector, DKIM_domain, and DKIM_identity properties are not validated, permitting header injection",
-      "link": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0",
-      "reportedAt": "2026-12-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpmailer/phpmailer/2026-12-04-5.yaml"
-        }
-      ]
-    },
-    "PKSA-56hc-n44r-kn1v": {
-      "packageName": "web-auth/cose-lib",
-      "affectedVersions": "<4.7.2",
-      "cve": null,
-      "title": "CPU exhaustion through oversized attacker-supplied RSA keys in COSE signature verification",
-      "link": "https://github.com/web-auth/cose-lib/security/advisories/GHSA-9v8c-2mgr-qvx3",
-      "reportedAt": "2026-09-10 16:46:32",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/cose-lib/GHSA-9v8c-2mgr-qvx3.yaml"
         }
       ]
     },
@@ -1458,20 +1122,6 @@
         }
       ]
     },
-    "PKSA-68fs-246t-hgzt": {
-      "packageName": "neos/media-browser",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "Restricted editors can replace asset files, bypassing live-publish restriction",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-4qm2-287m-mx92",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/media-browser/2026-12-01-2.yaml"
-        }
-      ]
-    },
     "PKSA-6bs9-m3c2-gy1z": {
       "packageName": "symbiote/silverstripe-advancedworkflow",
       "affectedVersions": "<6.4.6|>=7.0.0,<7.2.4",
@@ -1626,20 +1276,6 @@
         }
       ]
     },
-    "PKSA-6q5t-h783-x1rw": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.9.0,<5.3.10",
-      "cve": null,
-      "title": "Assertion options return an empty allowCredentials for accounts without credentials, allowing username enumeration",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-pm4w-cq4x-rv8q",
-      "reportedAt": "2026-10-31 12:44:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-pm4w-cq4x-rv8q.yaml"
-        }
-      ]
-    },
     "PKSA-6r81-1ccd-pj1n": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -1738,20 +1374,6 @@
         }
       ]
     },
-    "PKSA-73wk-b4rq-m6qs": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "PEM parsing still backtracks super-linearly on runs of line breaks, so 10 KB of text costs about 3 s of CPU below the stock backtrack limit",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-q69f-pmfg-rrcf",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-q69f-pmfg-rrcf.yaml"
-        }
-      ]
-    },
     "PKSA-749y-d1wb-zjb6": {
       "packageName": "contao/contao",
       "affectedVersions": ">=4.0.0,<5.3.54|>=5.4.0,<5.7.17|>=6.0.0,<6.0.6",
@@ -1763,20 +1385,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-2.yaml"
-        }
-      ]
-    },
-    "PKSA-74bq-dbsv-yp32": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "An unsupported critical extension in an attribute certificate is ignored, so the issuer's restrictions are silently discarded",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-6pj8-5pjp-gj6w",
-      "reportedAt": "2026-09-08 05:58:33",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-6pj8-5pjp-gj6w.yaml"
         }
       ]
     },
@@ -1836,20 +1444,6 @@
         }
       ]
     },
-    "PKSA-7876-kkht-w93s": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Distinguished name comparison is defeated by the ASN.1 string type and by invisible characters, and made to collide by lossy transcoding",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-2rhj-2r69-j232",
-      "reportedAt": "2026-09-08 05:30:19",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-2rhj-2r69-j232.yaml"
-        }
-      ]
-    },
     "PKSA-78dg-trm7-sxrm": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -1864,20 +1458,6 @@
         }
       ]
     },
-    "PKSA-78zd-mp8b-y5gw": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.9.0,<1.10.0|>=1.10.0,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.21|>=2.0.0,<2.1.0|>=2.1.0,<2.1.17|>=2.2.0,<2.2.12|>=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "Host header injection in the shop password reset e-mail link when the channel has no hostname",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-v78h-66q4-h9px",
-      "reportedAt": "2026-10-22 15:20:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-v78h-66q4-h9px.yaml"
-        }
-      ]
-    },
     "PKSA-7gcc-q74v-pz3j": {
       "packageName": "maikschneider/tca-api",
       "affectedVersions": "<2.3.1",
@@ -1889,20 +1469,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "maikschneider/tca-api/CVE-2026-138237.yaml"
-        }
-      ]
-    },
-    "PKSA-7jj5-ctpm-wc51": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "RequestBodyUserEntityGuesser lets users add passkeys to other accounts",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3chw-82qh-p72w",
-      "reportedAt": "2026-11-17 18:44:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-3chw-82qh-p72w.yaml"
         }
       ]
     },
@@ -1959,20 +1525,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7945.yaml"
-        }
-      ]
-    },
-    "PKSA-7kvy-dxs4-nbjt": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "Default client override policy lets the client waive the attestation that a creation profile requests",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-473f-pfcw-p4h2",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-473f-pfcw-p4h2.yaml"
         }
       ]
     },
@@ -2074,20 +1626,6 @@
         }
       ]
     },
-    "PKSA-7x41-jjrb-4gs2": {
-      "packageName": "web-auth/metadata-service",
-      "affectedVersions": ">=4.1.0,<4.9.0",
-      "cve": null,
-      "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/metadata-service/GHSA-c9p6-r72h-rp3x.yaml"
-        }
-      ]
-    },
     "PKSA-7y8r-g64b-ncsw": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -2127,20 +1665,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-framework/GHSA-3prj-6hqw-cm82.yaml"
-        }
-      ]
-    },
-    "PKSA-81jd-gfbn-pwwf": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=5.3.14,<5.3.18",
-      "cve": null,
-      "title": "x5c sent as a CBOR map bypasses attestation chain validation",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-3m9m-888v-4275.yaml"
         }
       ]
     },
@@ -2186,20 +1710,6 @@
         }
       ]
     },
-    "PKSA-84zn-r2ts-xfyv": {
-      "packageName": "spomky-labs/otphp",
-      "affectedVersions": ">=11.4.0,<11.4.4|>=11.5.0,<11.5.1",
-      "cve": null,
-      "title": "Label validation accepts an encoded colon at the start of the account name",
-      "link": "https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-h38w-h2gf-6qv2",
-      "reportedAt": "2026-11-07 16:52:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/otphp/GHSA-h38w-h2gf-6qv2.yaml"
-        }
-      ]
-    },
     "PKSA-87qv-wxs5-j93n": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -2211,20 +1721,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7868.yaml"
-        }
-      ]
-    },
-    "PKSA-894f-2t37-qx16": {
-      "packageName": "neos/fusion",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "Editors can forge Fusion content cache placeholders to execute cache instructions on page render",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-mrg2-7mrr-4qqm",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/fusion/2026-12-01-1.yaml"
         }
       ]
     },
@@ -2284,20 +1780,6 @@
         }
       ]
     },
-    "PKSA-8ckb-ddkt-f3gz": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.1.17|>=2.2.0,<2.2.12|>=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "Channel-based payment method restriction bypass on shop payment request API endpoint",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-ccgh-6w73-crf8",
-      "reportedAt": "2026-10-22 15:23:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-ccgh-6w73-crf8.yaml"
-        }
-      ]
-    },
     "PKSA-8gdx-rksd-rnc6": {
       "packageName": "filament/notifications",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -2323,20 +1805,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7945.yaml"
-        }
-      ]
-    },
-    "PKSA-8kjb-9y3c-jxsg": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=4.9.0,<5.3.10",
-      "cve": null,
-      "title": "Assertion options return an empty allowCredentials for accounts without credentials, allowing username enumeration",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-pm4w-cq4x-rv8q",
-      "reportedAt": "2026-10-31 12:44:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-pm4w-cq4x-rv8q.yaml"
         }
       ]
     },
@@ -2407,34 +1875,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8130.yaml"
-        }
-      ]
-    },
-    "PKSA-8q9p-nqf2-p48x": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=3.0.0,<5.3.13",
-      "cve": null,
-      "title": "CheckMetadataStatement skips the attestation trust path verification under the null AAGUID",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2jv3-c2vg-rhc4",
-      "reportedAt": "2026-11-17 19:20:45",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-2jv3-c2vg-rhc4.yaml"
-        }
-      ]
-    },
-    "PKSA-8r9t-y5kj-mfrc": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-11-17 19:20:45",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-c9p6-r72h-rp3x.yaml"
         }
       ]
     },
@@ -2550,20 +1990,6 @@
         }
       ]
     },
-    "PKSA-92zd-2szp-yd79": {
-      "packageName": "spomky-labs/cbor-php",
-      "affectedVersions": "<3.3.4",
-      "cve": null,
-      "title": "Map keys are stored as native PHP array offsets, causing an uncaught TypeError and silent key collisions",
-      "link": "https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-388j-mw2g-rx5f",
-      "reportedAt": "2026-08-31 18:59:12",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/cbor-php/GHSA-388j-mw2g-rx5f.yaml"
-        }
-      ]
-    },
     "PKSA-9918-214c-x9gs": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.2",
@@ -2606,20 +2032,6 @@
         }
       ]
     },
-    "PKSA-9dng-zq26-zn4d": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=5.3.14,<5.3.18",
-      "cve": null,
-      "title": "x5c sent as a CBOR map bypasses attestation chain validation",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-3m9m-888v-4275.yaml"
-        }
-      ]
-    },
     "PKSA-9h11-x9bn-q1wf": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1,<1.9.4.3",
@@ -2645,20 +2057,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7921.yaml"
-        }
-      ]
-    },
-    "PKSA-9hkr-rfsw-bmqz": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.9.0,<1.10.0|>=1.10.0,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.22|>=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.2.13|>=2.3.0,<2.3.3",
-      "cve": null,
-      "title": "Changing the e-mail address through the Shop API skips account re-verification",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-fpgw-g9hj-m43q",
-      "reportedAt": "2026-11-18 12:18:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-fpgw-g9hj-m43q.yaml"
         }
       ]
     },
@@ -2788,20 +2186,6 @@
         }
       ]
     },
-    "PKSA-9wky-px1z-pdsy": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=4.2.0,<5.3.18",
-      "cve": null,
-      "title": "Registration username check ignores user providers: account takeover",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-27jj-799j-9253",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-27jj-799j-9253.yaml"
-        }
-      ]
-    },
     "PKSA-b2k6-xbsy-xh97": {
       "packageName": "web-token/jwt-library",
       "affectedVersions": ">=4.2.7,<4.2.10|>=4.3.0,<4.3.1",
@@ -2827,20 +2211,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "mediaessenz/mail/CVE-2026-120327.yaml"
-        }
-      ]
-    },
-    "PKSA-b33s-bn63-h4tb": {
-      "packageName": "phpmailer/phpmailer",
-      "affectedVersions": "<7.4.0",
-      "cve": null,
-      "title": "The Priority property is not validated, permitting header injection",
-      "link": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0",
-      "reportedAt": "2026-12-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpmailer/phpmailer/2026-12-04-3.yaml"
         }
       ]
     },
@@ -2928,20 +2298,6 @@
         }
       ]
     },
-    "PKSA-b7q9-vk2h-x54x": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.11.0,<1.12.0|>=1.12.0,<1.12.25|>=1.13.0,<1.13.17|>=1.14.0,<1.14.20|>=2.0.0,<2.1.0|>=2.1.0,<2.1.16|>=2.2.0,<2.2.9",
-      "cve": "CVE-2026-100871",
-      "title": "CVE-2026-100871: JWT audience confusion allows shop customer to authenticate as administrator",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-f6mx-qxjc-55xf",
-      "reportedAt": "2026-09-02 13:28:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/CVE-2026-100871.yaml"
-        }
-      ]
-    },
     "PKSA-b9ry-rdbq-rgzj": {
       "packageName": "web-token/jwt-encryption-algorithm-aesgcmkw",
       "affectedVersions": "<=3.2.10",
@@ -2953,20 +2309,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption-algorithm-aesgcmkw/GHSA-4mxj-75j2-j8hc.yaml"
-        }
-      ]
-    },
-    "PKSA-bbfy-2xqm-gd8t": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=5.3.0,<5.3.15",
-      "cve": null,
-      "title": "webauthn-stimulus registration and authentication controllers send the PRF extension results to the server",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-79w9-wmw2-9hh3",
-      "reportedAt": "2026-11-19 11:21:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-79w9-wmw2-9hh3.yaml"
         }
       ]
     },
@@ -3026,20 +2368,6 @@
         }
       ]
     },
-    "PKSA-bj3k-h5z5-tvfw": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "ECDSA signature values are re-encoded before verification, so one certificate has an unlimited supply of accepted byte encodings",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-mx53-vr97-rxr2",
-      "reportedAt": "2026-09-08 05:46:40",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-mx53-vr97-rxr2.yaml"
-        }
-      ]
-    },
     "PKSA-bm6c-1d7t-rxwt": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -3093,20 +2421,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-8114.yaml"
-        }
-      ]
-    },
-    "PKSA-bqq7-pykv-vwcc": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.12.0,<1.12.25|>=1.13.0,<1.13.17|>=1.14.0,<1.14.20|>=2.0.0,<2.1.0|>=2.1.0,<2.1.16|>=2.2.0,<2.2.9",
-      "cve": "CVE-2026-100870",
-      "title": "CVE-2026-100870: Administrator password-reset link is built from the request Host header, allowing reset-token theft",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-77w3-2367-7xvq",
-      "reportedAt": "2026-09-02 13:28:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/CVE-2026-100870.yaml"
         }
       ]
     },
@@ -3177,20 +2491,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7934.yaml"
-        }
-      ]
-    },
-    "PKSA-bz9d-2s5r-ttpt": {
-      "packageName": "neos/media-browser",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "CSRF in backend modules: state-changing actions executable via GET",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-944w-5hjq-x6vh",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/media-browser/2026-12-01-1.yaml"
         }
       ]
     },
@@ -3320,20 +2620,6 @@
         }
       ]
     },
-    "PKSA-cc3j-tk8g-4j9v": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=4.9.0,<5.3.13",
-      "cve": null,
-      "title": "SimpleFakeCredentialGenerator decoys can be told apart from real credentials, allowing username enumeration",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-8gvp-8vj9-p3q7",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-8gvp-8vj9-p3q7.yaml"
-        }
-      ]
-    },
     "PKSA-cc98-rghx-4jpv": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3373,20 +2659,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-9.yaml"
-        }
-      ]
-    },
-    "PKSA-cdnr-zkdb-szxk": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "A second [3] extensions element in tbsCertificate silently replaces the first, hiding basicConstraints and keyUsage",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-9hcj-84c7-2pj8",
-      "reportedAt": "2026-09-08 05:30:11",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-9hcj-84c7-2pj8.yaml"
         }
       ]
     },
@@ -3432,34 +2704,6 @@
         }
       ]
     },
-    "PKSA-cknr-8ckg-k248": {
-      "packageName": "doctrine/mongodb-odm",
-      "affectedVersions": ">=2.12.0,<2.17.3",
-      "cve": null,
-      "title": "EncryptedFieldsMapGenerator may silently omit encrypted fields when a document has embedded documents",
-      "link": "https://github.com/doctrine/mongodb-odm/security/advisories/GHSA-cr6x-45gj-q6f5",
-      "reportedAt": "2026-11-03 05:21:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "doctrine/mongodb-odm/GHSA-cr6x-45gj-q6f5.yaml"
-        }
-      ]
-    },
-    "PKSA-cn74-5mmr-kbwj": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "KeyUsage and reasonFlags bits are read from the wrong end of an over-long BIT STRING, so keyCertSign can be forged",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-gjx8-fvx6-qg7q",
-      "reportedAt": "2026-09-08 05:29:58",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-gjx8-fvx6-qg7q.yaml"
-        }
-      ]
-    },
     "PKSA-cpw3-q519-4vhp": {
       "packageName": "filament/support",
       "affectedVersions": ">=4.12.0,<4.17.1|>=5.7.0,<5.12.1",
@@ -3471,20 +2715,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/support/2026-11-28-1.yaml"
-        }
-      ]
-    },
-    "PKSA-cqwb-x2mv-br99": {
-      "packageName": "spomky-labs/cbor-php",
-      "affectedVersions": "<3.3.4",
-      "cve": null,
-      "title": "Unbounded exponent in BigFloat and DecimalFraction tags allows uncatchable memory exhaustion",
-      "link": "https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-pf28-pvhp-7mm5",
-      "reportedAt": "2026-08-31 18:59:08",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/cbor-php/GHSA-pf28-pvhp-7mm5.yaml"
         }
       ]
     },
@@ -3569,20 +2799,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/2018-11-28.yaml"
-        }
-      ]
-    },
-    "PKSA-cxq1-7yc3-35nm": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Name constraints are evaded by names the matcher does not canonicalise: a trailing dot, and URIs PHP parses differently from browsers",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-mh5j-7xj5-9h45",
-      "reportedAt": "2026-09-08 05:30:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-mh5j-7xj5-9h45.yaml"
         }
       ]
     },
@@ -3712,20 +2928,6 @@
         }
       ]
     },
-    "PKSA-dcq4-gts4-f67g": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.2.0,<5.3.18",
-      "cve": null,
-      "title": "Registration username check ignores user providers: account takeover",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-27jj-799j-9253",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-27jj-799j-9253.yaml"
-        }
-      ]
-    },
     "PKSA-dfqh-kw56-yg73": {
       "packageName": "maikschneider/tca-api",
       "affectedVersions": "<2.3.1",
@@ -3796,20 +2998,6 @@
         }
       ]
     },
-    "PKSA-dns6-y2zs-tvqb": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "Path building compares names before checking signatures, at a cost of seconds for a few kilobytes of unsigned certificates",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-73xv-r2ch-g9rg",
-      "reportedAt": "2026-12-05 22:21:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-73xv-r2ch-g9rg.yaml"
-        }
-      ]
-    },
     "PKSA-dp5z-g943-nbyy": {
       "packageName": "yiisoft/yii2-dev",
       "affectedVersions": "<2.0.4",
@@ -3835,20 +3023,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7875.yaml"
-        }
-      ]
-    },
-    "PKSA-dth6-kz6z-9v4f": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "Promotion and coupon usage limit bypass via race condition",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-h76r-rr27-3gm4",
-      "reportedAt": "2026-10-22 15:40:31",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-h76r-rr27-3gm4.yaml"
         }
       ]
     },
@@ -3950,20 +3124,6 @@
         }
       ]
     },
-    "PKSA-f652-rtjq-ksry": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=3.0.0,<5.3.13",
-      "cve": null,
-      "title": "CheckMetadataStatement skips the attestation trust path verification under the null AAGUID",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2jv3-c2vg-rhc4",
-      "reportedAt": "2026-11-17 19:20:45",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-2jv3-c2vg-rhc4.yaml"
-        }
-      ]
-    },
     "PKSA-f6gy-fhxc-y5sv": {
       "packageName": "web-token/jwt-signature",
       "affectedVersions": "<=3.2.10",
@@ -3978,20 +3138,6 @@
         }
       ]
     },
-    "PKSA-f6p8-f4dm-swn4": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Missing loop detection in CertificationPathBuilder allows memory exhaustion with two crafted certificates",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-c67f-8q64-6hxh",
-      "reportedAt": "2026-09-07 20:34:54",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-c67f-8q64-6hxh.yaml"
-        }
-      ]
-    },
     "PKSA-fbrt-y53f-d6st": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<1.2.0",
@@ -4003,20 +3149,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-j265-mg9q-wpv9.yaml"
-        }
-      ]
-    },
-    "PKSA-fbxf-rqk7-hwmk": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "MD4, MD5 and SHA-1 certificate signatures are accepted with no way to restrict the algorithm set",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-5gp6-jr6q-ffx7",
-      "reportedAt": "2026-09-07 21:06:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-5gp6-jr6q-ffx7.yaml"
         }
       ]
     },
@@ -4062,20 +3194,6 @@
         }
       ]
     },
-    "PKSA-fv5q-2gfz-mq1n": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Unrecognized critical certificate extensions are silently ignored during path validation",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-v76j-9ghr-85fr",
-      "reportedAt": "2026-09-07 20:03:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-v76j-9ghr-85fr.yaml"
-        }
-      ]
-    },
     "PKSA-fvpj-qtjy-j3br": {
       "packageName": "web-token/jwt-core",
       "affectedVersions": "<=3.2.10",
@@ -4087,20 +3205,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-core/GHSA-2qpx-pwmq-r27r.yaml"
-        }
-      ]
-    },
-    "PKSA-fvs2-22qc-z2jy": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.0.0,<5.3.18",
-      "cve": null,
-      "title": "CurrentUserEntityGuesser binds passkeys to namesakes across user providers",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-xj53-6vp8-fg9v",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-xj53-6vp8-fg9v.yaml"
         }
       ]
     },
@@ -4199,20 +3303,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7913.yaml"
-        }
-      ]
-    },
-    "PKSA-gpg9-8tkq-y35y": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "The signature policy cannot refuse weak EC curves or an RSA exponent of 1, and with e = 1 anyone can forge certificates under that CA",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-cw43-4q57-3pf3",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-cw43-4q57-3pf3.yaml"
         }
       ]
     },
@@ -4342,20 +3432,6 @@
         }
       ]
     },
-    "PKSA-hh72-nt3p-hqck": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "The certificate policy tree grows multiplicatively per certificate, so a signed chain from a delegated sub-CA exhausts memory",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-34rx-vp5j-q2wr",
-      "reportedAt": "2026-09-08 05:46:49",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-34rx-vp5j-q2wr.yaml"
-        }
-      ]
-    },
     "PKSA-hjzh-rs44-2jsh": {
       "packageName": "symfony/security-guard",
       "affectedVersions": ">=2.8.0,<2.8.41|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.3.17|>=3.4.0,<3.4.11|>=4.0.0,<4.0.11",
@@ -4381,20 +3457,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-framework/GHSA-2qpx-pwmq-r27r.yaml"
-        }
-      ]
-    },
-    "PKSA-hn7c-cnny-jr72": {
-      "packageName": "spomky-labs/otphp",
-      "affectedVersions": ">=11.4.0,<11.4.4|>=11.5.0,<11.5.1",
-      "cve": null,
-      "title": "TOTP::expiresIn() throws an uncaught TypeError for a provisioning URI with a future epoch and a very large period",
-      "link": "https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-4v5c-4hwq-6f6m",
-      "reportedAt": "2026-11-07 16:52:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/otphp/GHSA-4v5c-4hwq-6f6m.yaml"
         }
       ]
     },
@@ -4437,34 +3499,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7875.yaml"
-        }
-      ]
-    },
-    "PKSA-hyt6-3qsc-nfjv": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=1.2.0,<5.3.13",
-      "cve": null,
-      "title": "Symfony bundle: user verification bypass with a challenge issued by another endpoint",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-g9ff-w9h6-7ff3",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-g9ff-w9h6-7ff3.yaml"
-        }
-      ]
-    },
-    "PKSA-hz9x-zf4z-41zg": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "A few kilobytes of crafted DER cost minutes of CPU: unbounded quadratic accumulation in tag numbers, OID sub-identifiers and REAL mantissas",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-v473-mx2x-xqpv",
-      "reportedAt": "2026-09-08 05:36:24",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-v473-mx2x-xqpv.yaml"
         }
       ]
     },
@@ -4521,20 +3555,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "jweiland/pforum/CVE-2026-77143.yaml"
-        }
-      ]
-    },
-    "PKSA-j78x-bbgt-7dfv": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "PEM_REGEX backtracks cubically, so 4 KB of text costs more CPU than parsing thousands of real certificates",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-x673-qv99-7268",
-      "reportedAt": "2026-09-08 05:58:42",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-x673-qv99-7268.yaml"
         }
       ]
     },
@@ -4720,20 +3740,6 @@
         }
       ]
     },
-    "PKSA-jwdx-f1bs-4j5r": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Signature is verified over a re-encoded TBSCertificate, making certificates malleable",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-f28f-xc9q-m482",
-      "reportedAt": "2026-09-07 20:48:23",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-f28f-xc9q-m482.yaml"
-        }
-      ]
-    },
     "PKSA-jx7x-rkr7-n2tb": {
       "packageName": "ameos/ameos_filemanager",
       "affectedVersions": "<3.1.3",
@@ -4759,34 +3765,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7853.yaml"
-        }
-      ]
-    },
-    "PKSA-jy43-r7wq-rrvj": {
-      "packageName": "spomky-labs/cbor-php",
-      "affectedVersions": "<3.3.5",
-      "cve": null,
-      "title": "Denial of service and error-contract escapes when decoding hostile CBOR (quadratic map normalize, tag 4/5 key memory exhaustion, bignum base conversion, ValueError/RuntimeException from decode)",
-      "link": "https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-jfrf-557c-963v",
-      "reportedAt": "2026-09-10 08:30:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/cbor-php/GHSA-jfrf-557c-963v.yaml"
-        }
-      ]
-    },
-    "PKSA-k38w-253z-y23x": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "iPAddress GeneralNames silently encode a different address, turning an IPv6 name constraint into a wildcard IPv4 constraint",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-6chf-2x6r-fjhg",
-      "reportedAt": "2026-09-08 05:30:53",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-6chf-2x6r-fjhg.yaml"
         }
       ]
     },
@@ -4846,20 +3824,6 @@
         }
       ]
     },
-    "PKSA-kkj2-twt4-2665": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.9.6,<1.10.0|>=1.10.1,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.21|>=2.0.0,<2.1.0|>=2.1.0,<2.1.17|>=2.2.0,<2.2.12|>=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "A disabled API stays reachable through a percent-encoded path",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-mw28-p745-4jrv",
-      "reportedAt": "2026-10-22 15:20:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-mw28-p745-4jrv.yaml"
-        }
-      ]
-    },
     "PKSA-kktn-kpty-jrfh": {
       "packageName": "cpsit/t3import_export",
       "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
@@ -4899,34 +3863,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "jweiland/telephonedirectory/CVE-2026-77140.yaml"
-        }
-      ]
-    },
-    "PKSA-kr7q-qxym-fvrm": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "Extensions and tagged fields decoded without their ASN.1 template let a malformed encoding signed by an issuer drop its restriction",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-2jpc-5g88-6926",
-      "reportedAt": "2026-12-05 22:21:47",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-2jpc-5g88-6926.yaml"
-        }
-      ]
-    },
-    "PKSA-ktqk-pv7f-ynkv": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "Attestation certificates sent as PEM text allow forged packed/TPM attestations and an unauthenticated denial of service",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-c9p6-r72h-rp3x",
-      "reportedAt": "2026-11-17 19:20:45",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-c9p6-r72h-rp3x.yaml"
         }
       ]
     },
@@ -4972,34 +3908,6 @@
         }
       ]
     },
-    "PKSA-m1mn-d52b-bcqs": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=1.9.0,<1.10.0|>=1.10.0,<1.11.0|>=1.11.0,<1.12.0|>=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.14.21|>=2.0.0,<2.1.0|>=2.1.0,<2.1.17|>=2.2.0,<2.2.12|>=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "Unpublished product reviews disclosed through the Shop API item endpoint",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-5mpg-w6q2-2vrw",
-      "reportedAt": "2026-10-22 15:20:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-5mpg-w6q2-2vrw.yaml"
-        }
-      ]
-    },
-    "PKSA-m23n-1z6m-hzcv": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=3.0.0,<5.3.15",
-      "cve": null,
-      "title": "Client override of authenticatorAttachment or residentKey resets the user verification of a creation profile to preferred",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2989-5cjp-qc2p",
-      "reportedAt": "2026-11-19 10:15:40",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-2989-5cjp-qc2p.yaml"
-        }
-      ]
-    },
     "PKSA-m629-7qjw-gkp6": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -5025,20 +3933,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/2018-06-27.yaml"
-        }
-      ]
-    },
-    "PKSA-m9bc-sj5r-v5ry": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=1.2.0,<5.3.13",
-      "cve": null,
-      "title": "Symfony bundle: user verification bypass with a challenge issued by another endpoint",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-g9ff-w9h6-7ff3",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-g9ff-w9h6-7ff3.yaml"
         }
       ]
     },
@@ -5084,20 +3978,6 @@
         }
       ]
     },
-    "PKSA-mhzj-n1yw-fvjm": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.1.16|>=2.2.0,<2.2.9",
-      "cve": "CVE-2026-100872",
-      "title": "CVE-2026-100872: Order total can be inflated after a Payment Request has started a gateway transaction, marking the order fully paid",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-vv4h-q2x8-74g4",
-      "reportedAt": "2026-09-02 13:50:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/CVE-2026-100872.yaml"
-        }
-      ]
-    },
     "PKSA-mj5v-gkcv-w3pp": {
       "packageName": "smile/module-custom-entity",
       "affectedVersions": ">=1.3.14,<1.3.16",
@@ -5137,20 +4017,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "theonedemon/phpwhois/CVE-2015-5243.yaml"
-        }
-      ]
-    },
-    "PKSA-mstn-ywch-n48d": {
-      "packageName": "web-auth/webauthn-lib",
-      "affectedVersions": ">=2.1.0,<5.3.13",
-      "cve": null,
-      "title": "StringStream::read() allocates the length declared by CBOR data before checking it (denial of service)",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-rxc4-cg58-jrpw",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-lib/GHSA-rxc4-cg58-jrpw.yaml"
         }
       ]
     },
@@ -5207,20 +4073,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7925.yaml"
-        }
-      ]
-    },
-    "PKSA-myn3-jcvj-22v7": {
-      "packageName": "phpmailer/phpmailer",
-      "affectedVersions": "<7.4.0",
-      "cve": null,
-      "title": "Punycoded IDN addresses malformed due to using a mismatched CharSet could allow additional attacker-provided addresses to be used for sending",
-      "link": "https://github.com/PHPMailer/PHPMailer/releases/tag/v7.4.0",
-      "reportedAt": "2026-12-04 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "phpmailer/phpmailer/2026-12-04-7.yaml"
         }
       ]
     },
@@ -5322,20 +4174,6 @@
         }
       ]
     },
-    "PKSA-ncw3-rqxv-cmqp": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Attribute certificate signatures are exempt from the configured signature algorithm and RSA key size policy",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-85g4-f9rx-c6ww",
-      "reportedAt": "2026-09-08 05:46:17",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-85g4-f9rx-c6ww.yaml"
-        }
-      ]
-    },
     "PKSA-ndff-wyg7-66xc": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.16|>=2.2,<2.2.7",
@@ -5347,34 +4185,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/2018-11-28.yaml"
-        }
-      ]
-    },
-    "PKSA-nf11-tzdy-csc5": {
-      "packageName": "spomky-labs/cbor-php",
-      "affectedVersions": "<3.3.4",
-      "cve": null,
-      "title": "Hostile input raises exceptions outside the documented error contract (64-bit headers, assert() used as validation)",
-      "link": "https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-pjwm-422x-vvh5",
-      "reportedAt": "2026-08-31 18:59:25",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/cbor-php/GHSA-pjwm-422x-vvh5.yaml"
-        }
-      ]
-    },
-    "PKSA-nf6j-vdvf-v8vb": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Malformed ASN.1 input raises a TypeError that escapes catch(Exception), crashing the caller",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-jj8p-rwmj-6rjj",
-      "reportedAt": "2026-09-07 21:06:09",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-jj8p-rwmj-6rjj.yaml"
         }
       ]
     },
@@ -5445,20 +4255,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/schemas/2026-11-28-1.yaml"
-        }
-      ]
-    },
-    "PKSA-nq9j-9tdc-rmf5": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.1.16|>=2.2.0,<2.2.9",
-      "cve": "CVE-2026-100869",
-      "title": "CVE-2026-100869: Shop API accepts arbitrary PaymentRequest actions, allowing a customer-triggered refund",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-2rv4-pjmm-7fxf",
-      "reportedAt": "2026-09-02 13:50:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/CVE-2026-100869.yaml"
         }
       ]
     },
@@ -5630,34 +4426,6 @@
         }
       ]
     },
-    "PKSA-p8rk-sxy7-vpc3": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "A negative RC2 version in an AlgorithmIdentifier raises a TypeError that escapes catch (Exception)",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-ffhw-jhcg-cg73",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-ffhw-jhcg-cg73.yaml"
-        }
-      ]
-    },
-    "PKSA-p93z-m9jw-kvt3": {
-      "packageName": "rhyru9/waffle",
-      "affectedVersions": "<0.2.1",
-      "cve": null,
-      "title": "Shared normalisation deletes /*...*/ content, allowing a systematic parameter-level WAF bypass",
-      "link": "https://github.com/Rhyru9/Waffle/security/advisories/GHSA-9jq6-c4jj-qxj2",
-      "reportedAt": "2026-12-08 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "rhyru9/waffle/2026-12-08-1.yaml"
-        }
-      ]
-    },
     "PKSA-p9f6-mxdz-cqjt": {
       "packageName": "web-token/jwt-library",
       "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
@@ -5669,20 +4437,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-library/GHSA-96f8-m4jr-72xj.yaml"
-        }
-      ]
-    },
-    "PKSA-p9yd-17ns-8fmj": {
-      "packageName": "web-auth/cose-lib",
-      "affectedVersions": ">=2.1.0,<4.7.2",
-      "cve": null,
-      "title": "Ed25519 private key recovery when EdDSA::sign() is given a public key inconsistent with the private seed",
-      "link": "https://github.com/web-auth/cose-lib/security/advisories/GHSA-h7p4-6f74-7w4g",
-      "reportedAt": "2026-09-10 14:28:29",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/cose-lib/GHSA-h7p4-6f74-7w4g.yaml"
         }
       ]
     },
@@ -5812,20 +4566,6 @@
         }
       ]
     },
-    "PKSA-q4rr-c5vh-f3tc": {
-      "packageName": "web-auth/metadata-service",
-      "affectedVersions": ">=4.0.0,<4.9.0",
-      "cve": null,
-      "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-12-10 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/metadata-service/GHSA-p653-gg6c-rrjw.yaml"
-        }
-      ]
-    },
     "PKSA-q7jt-dsmx-j2vm": {
       "packageName": "web-token/jwt-framework",
       "affectedVersions": "<3.4.13|>=4.0.0,<4.0.9|>=4.1.0,<4.1.11|>=4.2.0,<4.2.6",
@@ -5924,20 +4664,6 @@
         }
       ]
     },
-    "PKSA-qhzj-f6yd-s76w": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=5.3.14,<5.3.18",
-      "cve": null,
-      "title": "x5c sent as a CBOR map bypasses attestation chain validation",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3m9m-888v-4275",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-3m9m-888v-4275.yaml"
-        }
-      ]
-    },
     "PKSA-qjvc-bn1y-x71m": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -6008,34 +4734,6 @@
         }
       ]
     },
-    "PKSA-qqv5-p1pp-1m81": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=5.2.1,<5.3.13",
-      "cve": null,
-      "title": "WebauthnPassport ignores the firewall's user provider, allowing impersonation",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-4485-9q39-m27g",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-4485-9q39-m27g.yaml"
-        }
-      ]
-    },
-    "PKSA-qsdp-jtc5-2hfd": {
-      "packageName": "web-auth/webauthn-stimulus",
-      "affectedVersions": ">=5.3.0,<5.3.15",
-      "cve": null,
-      "title": "webauthn-stimulus registration and authentication controllers send the PRF extension results to the server",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-79w9-wmw2-9hh3",
-      "reportedAt": "2026-11-19 11:21:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-stimulus/GHSA-79w9-wmw2-9hh3.yaml"
-        }
-      ]
-    },
     "PKSA-qtrc-qt5f-gpgg": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -6092,34 +4790,6 @@
         }
       ]
     },
-    "PKSA-qz4d-2sqn-xnx1": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Comparing a multi-valued RDN re-encodes and re-parses both names, so a 14 KB certificate costs 0.3 s per name comparison",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-894f-9q28-7w2x",
-      "reportedAt": "2026-09-08 05:58:45",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-894f-9q28-7w2x.yaml"
-        }
-      ]
-    },
-    "PKSA-qzkx-mfzr-b1gq": {
-      "packageName": "sylius/sylius",
-      "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.1.17|>=2.2.0,<2.2.12|>=2.3.0,<2.3.2",
-      "cve": null,
-      "title": "Percent-encoded API path bypasses shop API ownership filters, exposing and modifying other customers' data",
-      "link": "https://github.com/Sylius/Sylius/security/advisories/GHSA-cqw6-3fwg-cfv4",
-      "reportedAt": "2026-10-22 15:23:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "sylius/sylius/GHSA-cqw6-3fwg-cfv4.yaml"
-        }
-      ]
-    },
     "PKSA-r2r5-6x3d-nz2p": {
       "packageName": "symfony/ux-icons",
       "affectedVersions": ">=2.36.1,<2.36.3|>=3.2.0,<3.8.1",
@@ -6145,20 +4815,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7935.yaml"
-        }
-      ]
-    },
-    "PKSA-r3dn-365h-vh6j": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "The certificate policy tree is still unbounded in work, so a 20 KB chain from a delegated sub-CA costs 9 seconds of CPU",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-8455-6cc5-5q3x",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-8455-6cc5-5q3x.yaml"
         }
       ]
     },
@@ -6215,20 +4871,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7934.yaml"
-        }
-      ]
-    },
-    "PKSA-rc8n-37yg-d17w": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "CertificationPath::validate() silently treats the first certificate of the chain as the trust anchor",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-mxjh-6r54-88x9",
-      "reportedAt": "2026-09-07 20:26:55",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-mxjh-6r54-88x9.yaml"
         }
       ]
     },
@@ -6344,48 +4986,6 @@
         }
       ]
     },
-    "PKSA-rp1g-rszn-yky7": {
-      "packageName": "neos/neos",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "Backend users can modify other users' electronic addresses via User Settings module",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-jpfx-76cc-7hqq",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/neos/2026-12-01-1.yaml"
-        }
-      ]
-    },
-    "PKSA-rpfb-zysg-cdwj": {
-      "packageName": "paragonie/halite",
-      "affectedVersions": ">=5,<5.1.5",
-      "cve": null,
-      "title": "AAD parameter not correctly bound in File cryptography",
-      "link": "https://github.com/paragonie/halite/security/advisories/GHSA-jw8x-c445-phrm",
-      "reportedAt": "2026-11-06 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "paragonie/halite/2026-11-06.yaml"
-        }
-      ]
-    },
-    "PKSA-rr36-c229-sgrp": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.6.2,<1.6.4",
-      "cve": null,
-      "title": "Name constraint checking compares every name with every subtree with no cap, so a 21 KB chain from a delegated sub-CA costs 4.6 s",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-rrcw-wmw5-fhhf",
-      "reportedAt": "2026-12-05 22:21:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-rrcw-wmw5-fhhf.yaml"
-        }
-      ]
-    },
     "PKSA-rtwg-5pgp-phn2": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -6411,20 +5011,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codeigniter4/framework/2026-10-09-5.yaml"
-        }
-      ]
-    },
-    "PKSA-rw88-g4yh-mc3d": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "Name constraints are still evaded by URIs whose host other parsers read differently, and by wildcard dNSNames under an excluded subtree",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-7mch-3x43-w5pp",
-      "reportedAt": "2026-12-05 22:21:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-7mch-3x43-w5pp.yaml"
         }
       ]
     },
@@ -6512,20 +5098,6 @@
         }
       ]
     },
-    "PKSA-s3y4-b4tj-26mt": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "FidoAllianceCompliantMetadataService accepts a metadata BLOB that does not chain to a trust anchor",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-p653-gg6c-rrjw",
-      "reportedAt": "2026-11-17 19:19:48",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-p653-gg6c-rrjw.yaml"
-        }
-      ]
-    },
     "PKSA-s44k-d1rr-dkpm": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -6582,20 +5154,6 @@
         }
       ]
     },
-    "PKSA-sdtj-3ybs-8qds": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "No syntax validation on dNSName / rfc822Name allows embedded NUL bytes in subjectAltName",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-6q28-45jq-2628",
-      "reportedAt": "2026-09-07 21:25:24",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-6q28-45jq-2628.yaml"
-        }
-      ]
-    },
     "PKSA-sfhm-5ntq-1hrw": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -6607,20 +5165,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7872.yaml"
-        }
-      ]
-    },
-    "PKSA-sh22-rchv-256h": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "Duplicate certificate extensions are silently merged, last occurrence wins",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-wc4q-rp39-hwpf",
-      "reportedAt": "2026-09-07 21:25:21",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-wc4q-rp39-hwpf.yaml"
         }
       ]
     },
@@ -6862,34 +5406,6 @@
         }
       ]
     },
-    "PKSA-t85t-2sdq-9qvz": {
-      "packageName": "spomky-labs/otphp",
-      "affectedVersions": "<11.4.4|>=11.5.0,<11.5.1",
-      "cve": null,
-      "title": "Unbounded counter parameter in a provisioning URI triggers an uncaught TypeError in HOTP verification",
-      "link": "https://github.com/Spomky-Labs/otphp/security/advisories/GHSA-526c-px8p-72x8",
-      "reportedAt": "2026-11-07 16:52:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/otphp/GHSA-526c-px8p-72x8.yaml"
-        }
-      ]
-    },
-    "PKSA-t8mb-j7qb-p8rt": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "The unsigned outer fields of certificates, CSRs and attribute certificates are malleable, so one signed object has unlimited accepted encodings",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-cj2p-wqcw-66qf",
-      "reportedAt": "2026-12-05 22:21:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-cj2p-wqcw-66qf.yaml"
-        }
-      ]
-    },
     "PKSA-tb9q-ntdz-hpnd": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18",
@@ -6946,20 +5462,6 @@
         }
       ]
     },
-    "PKSA-tkhm-sbj2-85rf": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=3.0.0,<5.3.15",
-      "cve": null,
-      "title": "Client override of authenticatorAttachment or residentKey resets the user verification of a creation profile to preferred",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-2989-5cjp-qc2p",
-      "reportedAt": "2026-11-19 10:15:40",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-2989-5cjp-qc2p.yaml"
-        }
-      ]
-    },
     "PKSA-tpx2-95gx-cb2w": {
       "packageName": "filament/actions",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -6985,20 +5487,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "drupal/core/CVE-2019-6338.yaml"
-        }
-      ]
-    },
-    "PKSA-tt47-xzdh-sfv5": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "Default client override policy lets the client waive the attestation that a creation profile requests",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-473f-pfcw-p4h2",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-473f-pfcw-p4h2.yaml"
         }
       ]
     },
@@ -7198,34 +5686,6 @@
         }
       ]
     },
-    "PKSA-vkcf-kt71-r3mr": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "UTCTime two-digit years 50-69 are decoded with the wrong century, so expired certificates can be seen as valid",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-j49g-8r6c-p7w2",
-      "reportedAt": "2026-09-07 21:25:15",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-j49g-8r6c-p7w2.yaml"
-        }
-      ]
-    },
-    "PKSA-vn5k-bk44-86fg": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "X.509 v1/v2 certificates are accepted as intermediate CAs without any basicConstraints check",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-vw7q-hxmh-m835",
-      "reportedAt": "2026-09-07 20:26:31",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-vw7q-hxmh-m835.yaml"
-        }
-      ]
-    },
     "PKSA-vtsh-c9df-2j1j": {
       "packageName": "contao/contao",
       "affectedVersions": ">=5.7.0,<5.7.12",
@@ -7352,20 +5812,6 @@
         }
       ]
     },
-    "PKSA-w7hg-g8g6-knnh": {
-      "packageName": "web-auth/cose-lib",
-      "affectedVersions": "<4.7.2",
-      "cve": null,
-      "title": "RSA signature verification accepts trivially forged signatures under keys with public exponent 1",
-      "link": "https://github.com/web-auth/cose-lib/security/advisories/GHSA-rh56-4rc8-hj58",
-      "reportedAt": "2026-09-10 16:21:43",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/cose-lib/GHSA-rh56-4rc8-hj58.yaml"
-        }
-      ]
-    },
     "PKSA-wb8d-mpq3-3b7k": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<2.0.4",
@@ -7377,20 +5823,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "web-token/jwt-encryption/GHSA-wwcr-82mc-w3pw.yaml"
-        }
-      ]
-    },
-    "PKSA-wc8v-81qh-4vd5": {
-      "packageName": "spomky-labs/cbor-php",
-      "affectedVersions": ">=3.4.0,<3.4.3",
-      "cve": null,
-      "title": "Multi-dimensional array tags (40, 1040) let a few kilobytes exhaust memory, inside decode() through a map key",
-      "link": "https://github.com/Spomky-Labs/cbor-php/security/advisories/GHSA-38w6-mw8w-m6fx",
-      "reportedAt": "2026-12-05 22:23:28",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/cbor-php/GHSA-38w6-mw8w-m6fx.yaml"
         }
       ]
     },
@@ -7419,20 +5851,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "drupal-pattern-lab/add-attributes-twig-extension/2024-11-04.yaml"
-        }
-      ]
-    },
-    "PKSA-wd83-b29h-1h8t": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.13",
-      "cve": null,
-      "title": "RequestBodyUserEntityGuesser lets users add passkeys to other accounts",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-3chw-82qh-p72w",
-      "reportedAt": "2026-11-17 18:44:35",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-3chw-82qh-p72w.yaml"
         }
       ]
     },
@@ -7548,20 +5966,6 @@
         }
       ]
     },
-    "PKSA-wvqs-nbvm-rfmr": {
-      "packageName": "neos/workspace-ui",
-      "affectedVersions": "<8.3.37|>=8.4.0,<8.4.10|>=9.0.0,<9.0.20|>=9.1.0,<9.1.12|>=9.2.0,<9.2.2",
-      "cve": null,
-      "title": "CSRF in backend modules: state-changing actions executable via GET",
-      "link": "https://github.com/neos/neos-development-collection/security/advisories/GHSA-944w-5hjq-x6vh",
-      "reportedAt": "2026-12-01 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "neos/workspace-ui/2026-12-01-1.yaml"
-        }
-      ]
-    },
     "PKSA-wyjx-ngsd-cmj7": {
       "packageName": "web-token/jwt-encryption",
       "affectedVersions": "<2.0.4",
@@ -7646,20 +6050,6 @@
         }
       ]
     },
-    "PKSA-xcbx-sqvp-q6yt": {
-      "packageName": "web-auth/webauthn-framework",
-      "affectedVersions": ">=5.2.1,<5.3.13",
-      "cve": null,
-      "title": "WebauthnPassport ignores the firewall's user provider, allowing impersonation",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-4485-9q39-m27g",
-      "reportedAt": "2026-11-17 19:20:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-framework/GHSA-4485-9q39-m27g.yaml"
-        }
-      ]
-    },
     "PKSA-xf71-q2f9-j6qg": {
       "packageName": "syssy/syssy-typo3-extension",
       "affectedVersions": "<3.0.6",
@@ -7713,20 +6103,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7885.yaml"
-        }
-      ]
-    },
-    "PKSA-xn3c-rw63-92sd": {
-      "packageName": "web-auth/webauthn-symfony-bundle",
-      "affectedVersions": ">=4.0.0,<5.3.18",
-      "cve": null,
-      "title": "CurrentUserEntityGuesser binds passkeys to namesakes across user providers",
-      "link": "https://github.com/web-auth/webauthn-framework/security/advisories/GHSA-xj53-6vp8-fg9v",
-      "reportedAt": "2026-12-04 09:04:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "web-auth/webauthn-symfony-bundle/GHSA-xj53-6vp8-fg9v.yaml"
         }
       ]
     },
@@ -7811,20 +6187,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "elgentos/magento2-inventory-log/GHSA-cvx9-cq2w-3h3p.yaml"
-        }
-      ]
-    },
-    "PKSA-y3t1-5d5g-9rn8": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": ">=1.0.0,<1.6.4",
-      "cve": null,
-      "title": "[APPLICATION 0] and [PRIVATE 0] elements are taken for end-of-contents, so BER content is read differently from OpenSSL and an RFC 3161 timestamp can be re-targeted",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-rh7f-69vc-w2m3",
-      "reportedAt": "2026-12-05 22:21:22",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-rh7f-69vc-w2m3.yaml"
         }
       ]
     },
@@ -7965,20 +6327,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/symfony/CVE-2024-51996.yaml"
-        }
-      ]
-    },
-    "PKSA-z3d4-bmy9-h7cg": {
-      "packageName": "spomky-labs/pki-framework",
-      "affectedVersions": "<1.6.2",
-      "cve": null,
-      "title": "TBSCertificate::fromCSR() copies attacker-controlled extensions, allowing a requester to obtain a CA certificate",
-      "link": "https://github.com/Spomky-Labs/pki-framework/security/advisories/GHSA-5474-45mw-c3xq",
-      "reportedAt": "2026-09-07 20:04:42",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "spomky-labs/pki-framework/GHSA-5474-45mw-c3xq.yaml"
         }
       ]
     },

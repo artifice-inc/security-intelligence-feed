@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11T00:18:27Z",
+  "updated_at": "2026-12-12T00:36:17Z",
   "cursor": {
-    "modified_date": "2026-12-10",
-    "cve_id": "CVE-2026-145922"
+    "modified_date": "2026-12-12",
+    "cve_id": "CVE-2026-145928"
   },
   "backfill_complete": true,
-  "last_success_date": "2026-12-11",
+  "last_success_date": "2026-12-12",
   "retry": [],
   "known_packages": [
     "amzn1/kernel",
@@ -4137,13 +4137,6 @@
           "released": null
         },
         {
-          "key": "amzn2023/kernel6.12",
-          "status": "Fixed",
-          "advisory": "ALAS2023-2026-3448",
-          "advisory_url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3448.html",
-          "released": "2026-11-12"
-        },
-        {
           "key": "amzn2023/kernel6.18",
           "status": "Fixed",
           "advisory": "ALAS2023-2026-3538",
@@ -4329,39 +4322,11 @@
           "released": "2026-11-17"
         },
         {
-          "key": "amzn2/kernel@kernel-5.10",
-          "status": "Fixed",
-          "advisory": "ALAS2KERNEL-5.10-2026-139",
-          "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.10-2026-139.html",
-          "released": "2026-11-12"
-        },
-        {
-          "key": "amzn2/kernel@kernel-5.15",
-          "status": "Fixed",
-          "advisory": "ALAS2KERNEL-5.15-2026-121",
-          "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.15-2026-121.html",
-          "released": "2026-11-12"
-        },
-        {
           "key": "amzn2/kernel@kernel-5.4",
           "status": "Fixed",
           "advisory": "ALAS2KERNEL-5.4-2026-138",
           "advisory_url": "https://alas.aws.amazon.com/AL2/ALAS2KERNEL-5.4-2026-138.html",
           "released": "2026-11-17"
-        },
-        {
-          "key": "amzn2023/kernel",
-          "status": "Fixed",
-          "advisory": "ALAS2023-2026-3455",
-          "advisory_url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3455.html",
-          "released": "2026-11-12"
-        },
-        {
-          "key": "amzn2023/kernel6.12",
-          "status": "Fixed",
-          "advisory": "ALAS2023-2026-3448",
-          "advisory_url": "https://alas.aws.amazon.com/AL2023/ALAS2023-2026-3448.html",
-          "released": "2026-11-12"
         },
         {
           "key": "amzn2023/kernel6.18",

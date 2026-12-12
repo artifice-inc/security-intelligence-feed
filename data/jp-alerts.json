@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-11T00:18:27Z",
+  "updated_at": "2026-12-12T00:36:17Z",
   "items": [
+    {
+      "source": "jpcert",
+      "id": "at260039",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "date": "2026-12-11T13:30+09:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-11T00:18:27Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU95465400",
+      "title": "東芝テック製複合機における安全ではない初期設定の問題",
+      "link": "https://jvn.jp/vu/JVNVU95465400/",
+      "date": "2026-12-11T13:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-12T00:36:17Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN08613919",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "link": "https://jvn.jp/jp/JVN08613919/",
+      "date": "2026-12-11T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-12T00:36:17Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU94213869",
@@ -19,18 +51,6 @@
       "date": "2026-12-11T09:00:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
-      "first_seen_at": "2026-12-11T00:18:27Z"
-    },
-    {
-      "source": "jpcert",
-      "id": "at260039",
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-      "link": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "date": "2026-12-10T15:56+09:00",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "verification_status": "text_extracted",
       "first_seen_at": "2026-12-11T00:18:27Z"
     },
     {

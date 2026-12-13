@@ -1,6 +1,6 @@
 {
-  "full_sync_at": "2026-12-06T03:18:51Z",
-  "updated_since": 1797116795,
+  "full_sync_at": "2026-12-13T22:55:33Z",
+  "updated_since": 1797202233,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -674,6 +674,20 @@
         }
       ]
     },
+    "PKSA-3x8n-wm49-n67d": {
+      "packageName": "simplesamlphp/simplesamlphp",
+      "affectedVersions": ">=1.12.0,<1.13.0|>=1.13.0,<1.14.0|>=1.14.0,<1.15.0|>=1.15.0,<1.16.0|>=1.16.0,<1.17.0|>=1.17.0,<1.17.3",
+      "cve": null,
+      "title": "Reflected Cross-Site-Scripting",
+      "link": "https://simplesamlphp.org/security/201907-01",
+      "reportedAt": "2019-07-10 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "simplesamlphp/simplesamlphp/2019-07-10.yaml"
+        }
+      ]
+    },
     "PKSA-3y43-281n-shh9": {
       "packageName": "itzbund/gsb-core",
       "affectedVersions": ">=5.5.0,<5.8.3|>=5.9.0-beta1,<5.9.0-beta27|>=5.9.0-rc1,<5.9.0-rc27",
@@ -825,20 +839,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "phpmailer/phpmailer/2026-12-04-1.yaml"
-        }
-      ]
-    },
-    "PKSA-52hv-4mpk-ng57": {
-      "packageName": "netcarver/textile",
-      "affectedVersions": "<4.1.3",
-      "cve": null,
-      "title": "Persistent XSS vulnerability in image link handling",
-      "link": "https://github.com/textile/php-textile/security/advisories/GHSA-95m2-chm4-mq7m",
-      "reportedAt": "2025-01-07 14:03:16",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "netcarver/textile/GHSA-95m2-chm4-mq7m.yaml"
         }
       ]
     },
@@ -2788,6 +2788,20 @@
         }
       ]
     },
+    "PKSA-f5jr-dg29-ng7s": {
+      "packageName": "typo3/cms-core",
+      "affectedVersions": ">=8.0.0,<8.7.27|>=9.0.0,<9.5.8",
+      "cve": null,
+      "title": "Arbitrary Code Execution and Cross-Site Scripting in Backend API",
+      "link": "https://typo3.org/security/advisory/typo3-core-sa-2019-019",
+      "reportedAt": "2019-06-25 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "typo3/cms-core/2019-06-25-4.yaml"
+        }
+      ]
+    },
     "PKSA-f79z-yqn6-fkpq": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": "<4.7.7",
@@ -3079,6 +3093,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8112.yaml"
+        }
+      ]
+    },
+    "PKSA-hs3m-xyq3-pnj7": {
+      "packageName": "symfony/symfony",
+      "affectedVersions": ">=5.3.14,<5.3.15|>=5.4.3,<5.4.4|>=6.0.3,<6.0.4",
+      "cve": "CVE-2022-23601",
+      "title": "CVE-2022-23601: CSRF token missing in forms",
+      "link": "https://symfony.com/cve-2022-23601",
+      "reportedAt": "2022-01-29 12:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/symfony/CVE-2022-23601.yaml"
         }
       ]
     },
@@ -3597,20 +3625,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8138.yaml"
-        }
-      ]
-    },
-    "PKSA-n3jt-6ytb-s57s": {
-      "packageName": "litesaml/lightsaml",
-      "affectedVersions": ">=6.0.0,<6.0.1",
-      "cve": null,
-      "title": "Signature validation bypass",
-      "link": "https://github.com/litesaml/lightsaml/security/advisories/GHSA-rm7m-7jq4-gw46",
-      "reportedAt": "2026-10-16 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "litesaml/lightsaml/2026-10-16-1.yaml"
         }
       ]
     },
@@ -4286,6 +4300,20 @@
         }
       ]
     },
+    "PKSA-rb2q-qy38-2dj7": {
+      "packageName": "symfony/symfony",
+      "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
+      "cve": "CVE-2024-50345",
+      "title": "CVE-2024-50345: Open redirect via browser-sanitized URLs",
+      "link": "https://symfony.com/cve-2024-50345",
+      "reportedAt": "2024-11-05 08:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/symfony/CVE-2024-50345.yaml"
+        }
+      ]
+    },
     "PKSA-rcyx-cgtp-wmy7": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -4636,20 +4664,6 @@
         }
       ]
     },
-    "PKSA-srvj-dsfz-1mqf": {
-      "packageName": "run-as-root/magento2-prometheus-exporter",
-      "affectedVersions": "<4.4.0",
-      "cve": null,
-      "title": "Metrics endpoint is readable without authentication by default",
-      "link": "https://github.com/run-as-root/magento2-prometheus-exporter/security/advisories/GHSA-f839-c954-vr6x",
-      "reportedAt": "2026-11-25 10:56:46",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "run-as-root/magento2-prometheus-exporter/GHSA-f839-c954-vr6x.yaml"
-        }
-      ]
-    },
     "PKSA-ssst-436n-fwd4": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1,<1.14.4.2",
@@ -4675,6 +4689,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-3.yaml"
+        }
+      ]
+    },
+    "PKSA-t1pf-cbfj-xyc5": {
+      "packageName": "typo3/cms",
+      "affectedVersions": ">=7.0.0,<7.6.32|>=8.0.0,<8.7.21|>=9.0.0,<9.5.2",
+      "cve": null,
+      "title": "Information Disclosure in Install Tool",
+      "link": "https://typo3.org/security/advisory/typo3-core-sa-2018-010",
+      "reportedAt": "2018-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "typo3/cms/2018-12-11-5.yaml"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797202233,
+  "updated_since": 1797306097,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -730,20 +730,6 @@
         }
       ]
     },
-    "PKSA-4cv2-dmh8-4z71": {
-      "packageName": "bigbridge/product-import",
-      "affectedVersions": ">=1.0.0,<1.7.9|>=1.8.0,<1.8.2",
-      "cve": null,
-      "title": "Catalog API users can write and read files outside the import directories via the product import web API",
-      "link": "https://github.com/bigbridge-nl/product-import/security/advisories/GHSA-243g-fjgc-p572",
-      "reportedAt": "2026-11-26 08:50:14",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "bigbridge/product-import/GHSA-243g-fjgc-p572.yaml"
-        }
-      ]
-    },
     "PKSA-4jc4-zmvb-njr2": {
       "packageName": "symfony/ux-live-component",
       "affectedVersions": ">=2.7.0,<2.36.3|>=3.0.0,<3.8.1",
@@ -1024,20 +1010,6 @@
         }
       ]
     },
-    "PKSA-6828-gpxk-8rck": {
-      "packageName": "smile/elasticsuite",
-      "affectedVersions": ">=2.10.9.1,<2.10.36.2|>=2.11.0,<2.11.21.2|>=2.12.0,<2.12.2.2",
-      "cve": null,
-      "title": "SQL injection through unquoted SKUs in the widget \"position by SKU\" sort",
-      "link": "https://github.com/Smile-SA/elasticsuite/security/advisories/GHSA-7j9j-4fph-828g",
-      "reportedAt": "2026-11-16 13:43:17",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "smile/elasticsuite/GHSA-7j9j-4fph-828g.yaml"
-        }
-      ]
-    },
     "PKSA-6bs9-m3c2-gy1z": {
       "packageName": "symbiote/silverstripe-advancedworkflow",
       "affectedVersions": "<6.4.6|>=7.0.0,<7.2.4",
@@ -1110,7 +1082,7 @@
     },
     "PKSA-6gxq-x8g5-sj9b": {
       "packageName": "pagemachine/typo3-formlog",
-      "affectedVersions": "<2.6.3",
+      "affectedVersions": "<2.4.11|>=2.5.0,<2.6.3",
       "cve": "CVE-2026-138253",
       "title": "Cross-Site Scripting in extension \"Form log\" (formlog)",
       "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-048",
@@ -1959,20 +1931,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-6.yaml"
-        }
-      ]
-    },
-    "PKSA-9r8g-xx43-jr5b": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138249",
-      "title": "Path Traversal in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138249.yaml"
         }
       ]
     },
@@ -3362,20 +3320,6 @@
         }
       ]
     },
-    "PKSA-kgxb-qzz7-94kj": {
-      "packageName": "smile/elasticsuite",
-      "affectedVersions": ">=2.1.0,<2.10.37|>=2.11.0,<2.11.22|>=2.12.0,<2.12.3",
-      "cve": null,
-      "title": "SQL injection in the admin Thesaurus grid \"Terms\" filter",
-      "link": "https://github.com/Smile-SA/elasticsuite/security/advisories/GHSA-j4vw-mj39-fg2x",
-      "reportedAt": "2026-11-23 19:16:02",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "smile/elasticsuite/GHSA-j4vw-mj39-fg2x.yaml"
-        }
-      ]
-    },
     "PKSA-kk39-vqqg-74n6": {
       "packageName": "nitsan/ns-t3ai",
       "affectedVersions": "<14.0.2",
@@ -3387,20 +3331,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "nitsan/ns-t3ai/CVE-2026-113459.yaml"
-        }
-      ]
-    },
-    "PKSA-kktn-kpty-jrfh": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138245",
-      "title": "Path Traversal in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138245.yaml"
         }
       ]
     },
@@ -4244,20 +4174,6 @@
         }
       ]
     },
-    "PKSA-r4ts-gx9n-5p8k": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138248",
-      "title": "Unrestricted File Upload in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138248.yaml"
-        }
-      ]
-    },
     "PKSA-r5k2-9jwp-nhhh": {
       "packageName": "silverstripe/userforms",
       "affectedVersions": "<7.1.4",
@@ -4577,20 +4493,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7947.yaml"
-        }
-      ]
-    },
-    "PKSA-snw5-cvjq-kq4y": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138247",
-      "title": "Cross-Site Scripting in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138247.yaml"
         }
       ]
     },
@@ -5532,20 +5434,6 @@
         }
       ]
     },
-    "PKSA-ypgd-2s4b-95dj": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138246",
-      "title": "Server-Side Request Forgery in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138246.yaml"
-        }
-      ]
-    },
     "PKSA-ys21-4vkn-ktz8": {
       "packageName": "in2code/femanager",
       "affectedVersions": ">=13.0.0,<13.3.5|>=8.0.0,<8.4.2|>=7.0.0,<7.5.5|<6.4.5",
@@ -5585,20 +5473,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/symfony/CVE-2024-51996.yaml"
-        }
-      ]
-    },
-    "PKSA-z5j5-4mq6-g5pm": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": "<1.1.5|>=2.0.0,<2.0.6|>=3.0.0,<3.3.2",
-      "cve": "CVE-2026-138244",
-      "title": "Unrestricted File Upload in extension \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-043",
-      "reportedAt": "2026-11-30 18:41:41",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-138244.yaml"
         }
       ]
     },

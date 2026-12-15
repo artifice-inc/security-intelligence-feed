@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-12T00:36:17Z",
+  "updated_at": "2026-12-15T03:46:37Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN73724633",
+      "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+      "link": "https://jvn.jp/jp/JVN73724633/",
+      "date": "2026-12-14T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-15T03:46:37Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN40700717",
+      "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN40700717/",
+      "date": "2026-12-14T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-15T03:46:37Z"
+    },
     {
       "source": "jpcert",
       "id": "at260039",

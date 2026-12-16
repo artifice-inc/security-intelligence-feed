@@ -1,8 +1,22 @@
 {
-  "fetched_at": "2026-12-15T03:46:37Z",
+  "fetched_at": "2026-12-16T02:59:18Z",
   "ok": true,
-  "catalog_version": "2026.12.11",
+  "catalog_version": "2026.12.15",
   "records": [
+    {
+      "cveID": "CVE-2026-142119",
+      "vendorProject": "ONLYOFFICE",
+      "product": "Workspace",
+      "dateAdded": "2026-12-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-123903",
+      "vendorProject": "Broadcom",
+      "product": "VMware vCenter Server",
+      "dateAdded": "2026-12-15",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-140097",
       "vendorProject": "Vite",
@@ -3095,7 +3109,7 @@
       "vendorProject": "CrushFTP",
       "product": "CrushFTP",
       "dateAdded": "2025-07-22",
-      "knownRansomwareCampaignUse": "Unknown"
+      "knownRansomwareCampaignUse": "Known"
     },
     {
       "cveID": "CVE-2025-49704",
@@ -6126,7 +6140,7 @@
       "vendorProject": "VMware",
       "product": "Tools",
       "dateAdded": "2023-06-23",
-      "knownRansomwareCampaignUse": "Unknown"
+      "knownRansomwareCampaignUse": "Known"
     },
     {
       "cveID": "CVE-2023-27992",

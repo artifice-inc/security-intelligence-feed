@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797306097,
+  "updated_since": 1797389658,
   "advisories": {
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
@@ -783,6 +783,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/filament/2026-10-08-2.yaml"
+        }
+      ]
+    },
+    "PKSA-4rky-1jfb-x8y7": {
+      "packageName": "kanow/operations",
+      "affectedVersions": ">=3.0.0,<6.0.1|>=7.0.0,<8.0.6|>=8.1.0,<8.2.1",
+      "cve": null,
+      "title": "Stored Cross-Site Scripting in map popups",
+      "link": "https://github.com/kanow/operations/security/advisories/GHSA-vf2w-rg8f-3ffq",
+      "reportedAt": "2026-11-29 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "kanow/operations/2026-11-29-1.yaml"
         }
       ]
     },
@@ -4101,20 +4115,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8092.yaml"
-        }
-      ]
-    },
-    "PKSA-qtsg-x8mf-t4dd": {
-      "packageName": "elgentos/serversideanalytics2",
-      "affectedVersions": "<2.0.8",
-      "cve": null,
-      "title": "Missing cart ownership check in the AddGaUserId GraphQL mutation",
-      "link": "https://github.com/elgentos/magento2-serversideanalytics/security/advisories/GHSA-ph9j-6fvm-fr48",
-      "reportedAt": "2026-11-25 12:29:19",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/serversideanalytics2/GHSA-ph9j-6fvm-fr48.yaml"
         }
       ]
     },

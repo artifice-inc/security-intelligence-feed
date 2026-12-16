@@ -1,7 +1,21 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797389658,
+  "updated_since": 1797443988,
   "advisories": {
+    "PKSA-12q8-r5h9-rmqm": {
+      "packageName": "hyva-themes/magento2-hyva-checkout",
+      "affectedVersions": ">=1.0.0,<1.1.28",
+      "cve": null,
+      "title": "Hyva January 2025 Security Release: Hyva Checkout",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#sensitive-details-exposure-in-url-on-guest-login",
+      "reportedAt": "2025-01-23 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout/2025-01-23-1.yaml"
+        }
+      ]
+    },
     "PKSA-138c-dqwc-4pfb": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -13,6 +27,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7899.yaml"
+        }
+      ]
+    },
+    "PKSA-13t8-fwhz-945s": {
+      "packageName": "xima/xima-typo3-recordlist",
+      "affectedVersions": "<15.1.1",
+      "cve": "CVE-2026-150594",
+      "title": "TYPO3-EXT-SA-2026-062: Cross-Site Scripting in \"xima-typo3-recordlist\" (xima_typo3_recordlist)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-062",
+      "reportedAt": "2026-12-15 09:17:32",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "xima/xima-typo3-recordlist/CVE-2026-150594.yaml"
         }
       ]
     },
@@ -69,6 +97,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8148.yaml"
+        }
+      ]
+    },
+    "PKSA-17xm-697b-w4wm": {
+      "packageName": "friendsoftypo3/content-blocks-gui",
+      "affectedVersions": "<1.0.3",
+      "cve": "CVE-2026-149892",
+      "title": "TYPO3-EXT-SA-2026-052: Path Traversal in \"TYPO3 Content Blocks GUI\" (content_blocks_gui)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-052",
+      "reportedAt": "2026-12-14 19:49:11",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "friendsoftypo3/content-blocks-gui/CVE-2026-149892.yaml"
         }
       ]
     },
@@ -198,6 +240,20 @@
         }
       ]
     },
+    "PKSA-1sqm-prxc-cb4f": {
+      "packageName": "symfony/ux-icons",
+      "affectedVersions": ">=2.36.1,<2.36.5|>=3.2.0,<3.9.1",
+      "cve": "CVE-2026-152731",
+      "title": "CVE-2026-152731: XSS in symfony/ux-icons via a NUL Byte in Iconify Icon Bodies: Incomplete Fix for CVE-2026-55877",
+      "link": "https://symfony.com/cve-2026-152731",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-icons/CVE-2026-152731.yaml"
+        }
+      ]
+    },
     "PKSA-1t7r-3wn1-dsjs": {
       "packageName": "sgalinski/sg-cookie-optin",
       "affectedVersions": ">=8.0.0,<8.1.12|<7.4.6",
@@ -310,6 +366,20 @@
         }
       ]
     },
+    "PKSA-29g2-bc5x-z8zs": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.19.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152727",
+      "title": "CVE-2026-152727: Unauthorized Entity Changes in symfony/ux-live-component via Nested Paths of Fully Writable Arrays",
+      "link": "https://symfony.com/cve-2026-152727",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152727.yaml"
+        }
+      ]
+    },
     "PKSA-2bc7-7mnn-h1fk": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -321,6 +391,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7866.yaml"
+        }
+      ]
+    },
+    "PKSA-2gky-4dnp-1ypk": {
+      "packageName": "friendsoftypo3/content-blocks-gui",
+      "affectedVersions": "<1.0.3",
+      "cve": "CVE-2026-149891",
+      "title": "TYPO3-EXT-SA-2026-052: Arbitrary File Write in \"TYPO3 Content Blocks GUI\" (content_blocks_gui)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-052",
+      "reportedAt": "2026-12-14 19:49:11",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "friendsoftypo3/content-blocks-gui/CVE-2026-149891.yaml"
         }
       ]
     },
@@ -489,6 +573,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-8123.yaml"
+        }
+      ]
+    },
+    "PKSA-36xm-pr8w-9gdm": {
+      "packageName": "hyva-themes/magento2-ee-magento-rma",
+      "affectedVersions": ">=0.2.0,<1.0.1",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: RMA",
+      "link": "https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#rma-returns-list-ownership",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-ee-magento-rma/2026-12-11-1.yaml"
         }
       ]
     },
@@ -870,6 +968,34 @@
         }
       ]
     },
+    "PKSA-5b18-5xg7-vvvp": {
+      "packageName": "in2code/femanager",
+      "affectedVersions": ">=13.0.0,<13.4.2|>=8.0.0,<8.4.3|<7.5.6",
+      "cve": "CVE-2026-150610",
+      "title": "TYPO3-EXT-SA-2026-051: Broken Access Control in \"femanager\"",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-051",
+      "reportedAt": "2026-12-15 07:05:36",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "in2code/femanager/CVE-2026-150610.yaml"
+        }
+      ]
+    },
+    "PKSA-5dp4-nngq-14fh": {
+      "packageName": "hyva-themes/commerce-module-menu-builder",
+      "affectedVersions": ">=0.1.0,<1.1.2",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Menu Builder",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#menu-builder-save-permission-publish-bypass",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-menu-builder/2026-12-11-1.yaml"
+        }
+      ]
+    },
     "PKSA-5gky-mh38-q88s": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -895,6 +1021,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7887.yaml"
+        }
+      ]
+    },
+    "PKSA-5hjz-z4r2-t4b1": {
+      "packageName": "hyva-themes/magento2-cms-tailwind-jit",
+      "affectedVersions": ">=1.0.0,<2.0.5",
+      "cve": null,
+      "title": "Hyva November 2026 Security Release: CMS Tailwind JIT",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-via-the-tailwind-jit-compiler-iframe",
+      "reportedAt": "2026-11-10 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-cms-tailwind-jit/2026-11-10-1.yaml"
         }
       ]
     },
@@ -951,6 +1091,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7849.yaml"
+        }
+      ]
+    },
+    "PKSA-64j3-3pnj-gsbn": {
+      "packageName": "georgringer/news",
+      "affectedVersions": ">=14.0.0,<14.1.4|>=13.0.0,<13.0.3|>=12.0.0,<12.3.3|>=11.0.0,<11.4.5|>=10.0.0,<10.0.5|<9.4.2",
+      "cve": "CVE-2026-147605",
+      "title": "TYPO3-EXT-SA-2026-049: Broken Access Control in \"News system\" (news)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-049",
+      "reportedAt": "2026-12-14 18:10:39",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "georgringer/news/CVE-2026-147605.yaml"
         }
       ]
     },
@@ -1024,6 +1178,20 @@
         }
       ]
     },
+    "PKSA-67j9-pw96-bykb": {
+      "packageName": "zeroseven/z7-semantilizer",
+      "affectedVersions": ">=4.2.0,<4.3.4",
+      "cve": "CVE-2026-149894",
+      "title": "TYPO3-EXT-SA-2026-061: Cross-Site Scripting in \"The Semantilizer\" (z7_semantilizer)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-061",
+      "reportedAt": "2026-12-15 08:36:06",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "zeroseven/z7-semantilizer/CVE-2026-149894.yaml"
+        }
+      ]
+    },
     "PKSA-6bs9-m3c2-gy1z": {
       "packageName": "symbiote/silverstripe-advancedworkflow",
       "affectedVersions": "<6.4.6|>=7.0.0,<7.2.4",
@@ -1066,6 +1234,20 @@
         }
       ]
     },
+    "PKSA-6f1x-tffs-p117": {
+      "packageName": "hyva-themes/magento2-hyva-checkout",
+      "affectedVersions": ">=1.0.0,<1.0.7|>=1.0.7,<1.0.7.2|>=1.1.0,<1.1.0.2|>=1.1.1,<1.1.1.2|>=1.1.2,<1.1.2.2|>=1.1.3,<1.1.3.2|>=1.1.4,<1.1.4.2|>=1.1.5,<1.1.5.2|>=1.1.6,<1.1.6.2|>=1.1.7,<1.1.7.2|>=1.1.8,<1.1.8.2|>=1.1.9,<1.1.9.2|>=1.1.10,<1.1.10.2|>=1.1.11,<1.1.11.2|>=1.1.12,<1.1.12.2|>=1.1.13,<1.1.13.2|>=1.1.14,<1.1.14.2|>=1.1.15,<1.1.15.2|>=1.1.16,<1.1.16.2|>=1.1.17,<1.1.17.2|>=1.1.18,<1.1.18.2|>=1.1.19,<1.1.19.2|>=1.1.20,<1.1.20.2|>=1.1.21,<1.1.21.2|>=1.1.22,<1.1.22.2|>=1.1.23,<1.1.23.2|>=1.1.24,<1.1.24.2|>=1.1.25,<1.1.25.2|>=1.1.26,<1.1.26.2|>=1.1.27,<1.1.27.2|>=1.1.28,<1.1.28.2|>=1.1.29,<1.1.29.2|>=1.2.0,<1.2.0.2|>=1.3.0,<1.3.0.2|>=1.3.1,<1.3.1.1|>=1.3.2,<1.3.2.1|>=1.3.3,<1.3.3.1|>=1.3.4,<1.3.4.1|>=1.3.5,<1.3.5.2|>=1.3.6,<1.3.6.2|>=1.3.7,<1.3.7.2|>=1.3.8,<1.3.8.2|>=1.3.9,<1.3.9.1|>=1.3.10,<1.3.10.1|>=1.3.11,<1.3.11.1|>=1.4.0-beta1,<1.4.0-beta2",
+      "cve": null,
+      "title": "Hyva July 2026 Security Release: Hyva Checkout",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#payment-method-availability-bypass",
+      "reportedAt": "2026-07-13 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout/2026-07-13-1.yaml"
+        }
+      ]
+    },
     "PKSA-6fd1-3wth-znhr": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1.5.0.1,<1.9.3.2",
@@ -1077,6 +1259,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/2017-02-07.yaml"
+        }
+      ]
+    },
+    "PKSA-6fng-p1g7-3wt4": {
+      "packageName": "symfony/ux-upload",
+      "affectedVersions": ">=3.8.0,<3.9.1",
+      "cve": "CVE-2026-152723",
+      "title": "CVE-2026-152723: Signature Bypass in symfony/ux-upload via a NUL Byte in Upload Tokens",
+      "link": "https://symfony.com/cve-2026-152723",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-upload/CVE-2026-152723.yaml"
         }
       ]
     },
@@ -1329,6 +1525,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7932.yaml"
+        }
+      ]
+    },
+    "PKSA-7fgm-fjvy-5g29": {
+      "packageName": "hyva-themes/magento2-module-ai",
+      "affectedVersions": ">=1.0.0,<1.3.2",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: AI Module",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#missing-authorisation-on-the-generic-ai-endpoint",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-module-ai/2026-12-11-1.yaml"
         }
       ]
     },
@@ -1626,6 +1836,20 @@
         }
       ]
     },
+    "PKSA-8g58-m1by-y259": {
+      "packageName": "cpsit/t3import_export",
+      "affectedVersions": ">=4.0.0,<4.6.1|>=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
+      "cve": "CVE-2026-152137",
+      "title": "TYPO3-EXT-SA-2026-059: Privilege Escalation in \"Import & Export\" (t3import_export)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
+      "reportedAt": "2026-12-15 07:22:38",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "cpsit/t3import_export/CVE-2026-152137.yaml"
+        }
+      ]
+    },
     "PKSA-8gdx-rksd-rnc6": {
       "packageName": "filament/notifications",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -1665,6 +1889,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-5.yaml"
+        }
+      ]
+    },
+    "PKSA-8mf5-7xn6-fwp3": {
+      "packageName": "hyva-themes/magento2-hyva-checkout",
+      "affectedVersions": ">=1.0.0,<1.3.4",
+      "cve": null,
+      "title": "Hyva July 2025 Security Release: Hyva Checkout",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#conditional-customer-session-id-regeneration",
+      "reportedAt": "2025-07-16 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout/2025-07-16-1.yaml"
         }
       ]
     },
@@ -1724,6 +1962,34 @@
         }
       ]
     },
+    "PKSA-8sb4-nryr-whzq": {
+      "packageName": "hyva-themes/commerce-module-cms",
+      "affectedVersions": ">=0.1.0,<1.0.3|>=1.1.0,<1.1.3|>=1.2.0,<1.2.5|>=1.3.0,<1.3.5",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Hyva CMS",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#cms-preview-xss-directive-injection",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-cms/2026-12-11-1.yaml"
+        }
+      ]
+    },
+    "PKSA-8t9q-f2p3-3m13": {
+      "packageName": "symfony/ux-cropperjs",
+      "affectedVersions": ">=3.5.0,<3.9.1",
+      "cve": "CVE-2026-152714",
+      "title": "CVE-2026-152714: Denial of Service in symfony/ux-cropperjs via Unbounded Crop Offsets With the GD Driver",
+      "link": "https://symfony.com/cve-2026-152714",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-cropperjs/CVE-2026-152714.yaml"
+        }
+      ]
+    },
     "PKSA-8x19-j2j3-bn67": {
       "packageName": "paragonie/sodium_compat",
       "affectedVersions": ">=2,<2.5.0|<1.24.0",
@@ -1735,6 +2001,34 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "paragonie/sodium_compat/2025-12-30.yaml"
+        }
+      ]
+    },
+    "PKSA-8x6y-6bhb-xvvx": {
+      "packageName": "hyva-themes/magento2-theme-module",
+      "affectedVersions": ">=1.3.0,<1.3.24|>=1.4.0,<1.4.12|>=1.5.0,<1.5.7",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Theme Module",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-bundle-radio-option-label",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-theme-module/2026-12-11-1.yaml"
+        }
+      ]
+    },
+    "PKSA-8ysf-b2wc-pwmn": {
+      "packageName": "derhansen/sf_event_mgt",
+      "affectedVersions": ">=9.0.0,<9.0.7|>=8.0.0,<8.6.4",
+      "cve": "CVE-2026-150599",
+      "title": "TYPO3-EXT-SA-2026-053: Business Logic Flaw in \"Event management and registration\" (sf_event_mgt)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-053",
+      "reportedAt": "2026-12-14 17:57:53",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "derhansen/sf_event_mgt/CVE-2026-150599.yaml"
         }
       ]
     },
@@ -1833,6 +2127,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7882.yaml"
+        }
+      ]
+    },
+    "PKSA-99nf-vbv3-p22m": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.0.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152733",
+      "title": "CVE-2026-152733: XSS in symfony/ux-live-component via Redirects of Live Actions to javascript: URLs",
+      "link": "https://symfony.com/cve-2026-152733",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152733.yaml"
         }
       ]
     },
@@ -2018,6 +2326,34 @@
         }
       ]
     },
+    "PKSA-9zqd-txdh-chgb": {
+      "packageName": "zeroseven/z7-semantilizer",
+      "affectedVersions": ">=4.2.0,<4.3.4",
+      "cve": "CVE-2026-149915",
+      "title": "TYPO3-EXT-SA-2026-061: Privilege Escalation in \"The Semantilizer\" (z7_semantilizer)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-061",
+      "reportedAt": "2026-12-15 08:36:06",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "zeroseven/z7-semantilizer/CVE-2026-149915.yaml"
+        }
+      ]
+    },
+    "PKSA-9zzb-pjnt-k84w": {
+      "packageName": "symfony/ux-toolkit",
+      "affectedVersions": ">=2.32.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152718",
+      "title": "CVE-2026-152718: File Write Outside the Project in symfony/ux-toolkit via Existing Symbolic Links: Incomplete Fix for CVE-2026-55878",
+      "link": "https://symfony.com/cve-2026-152718",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-toolkit/CVE-2026-152718.yaml"
+        }
+      ]
+    },
     "PKSA-b2p7-6qcf-92nb": {
       "packageName": "mediaessenz/mail",
       "affectedVersions": ">=4.0.0,<4.2.0|<3.12.5",
@@ -2043,6 +2379,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "silverstripe/framework/SS-2026-009.yaml"
+        }
+      ]
+    },
+    "PKSA-b63s-x9hv-kngd": {
+      "packageName": "symfony/ux-autocomplete",
+      "affectedVersions": ">=2.6.0,<2.36.5",
+      "cve": "CVE-2026-152712",
+      "title": "CVE-2026-152712: Denial of Service in symfony/ux-autocomplete via Malformed Submits That Make ParentEntityAutocompleteType Load the Whole Table",
+      "link": "https://symfony.com/cve-2026-152712",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-autocomplete/CVE-2026-152712.yaml"
         }
       ]
     },
@@ -2085,6 +2435,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7947.yaml"
+        }
+      ]
+    },
+    "PKSA-bdv7-4mw9-bk6f": {
+      "packageName": "hyva-themes/magento2-default-theme-csp",
+      "affectedVersions": ">=1.3.6,<1.3.23|>=1.4.0,<1.4.11|>=1.5.0,<1.5.3",
+      "cve": null,
+      "title": "Hyva October 2026 Security Release: Default Theme CSP",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-msrp-price-and-popup-templates",
+      "reportedAt": "2026-10-12 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-default-theme-csp/2026-10-12-1.yaml"
         }
       ]
     },
@@ -2169,6 +2533,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/2026-11-11-8.yaml"
+        }
+      ]
+    },
+    "PKSA-bphy-sn5k-y1hk": {
+      "packageName": "hyva-themes/magento2-theme-fallback",
+      "affectedVersions": ">=1.0.0,<1.0.5",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Theme Fallback",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#fallback-theme-applied-through-the-query-string",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-theme-fallback/2026-12-11-1.yaml"
         }
       ]
     },
@@ -2368,6 +2746,20 @@
         }
       ]
     },
+    "PKSA-cmx9-ych7-k59m": {
+      "packageName": "xima/xima-typo3-recordlist",
+      "affectedVersions": "<15.1.1",
+      "cve": "CVE-2026-150590",
+      "title": "TYPO3-EXT-SA-2026-062: Sensitive Data Exposure in \"xima-typo3-recordlist\" (xima_typo3_recordlist)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-062",
+      "reportedAt": "2026-12-15 09:17:32",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "xima/xima-typo3-recordlist/CVE-2026-150590.yaml"
+        }
+      ]
+    },
     "PKSA-cpw3-q519-4vhp": {
       "packageName": "filament/support",
       "affectedVersions": ">=4.12.0,<4.17.1|>=5.7.0,<5.12.1",
@@ -2438,6 +2830,20 @@
         }
       ]
     },
+    "PKSA-cxbn-htr3-nsvt": {
+      "packageName": "hyva-themes/magento2-ee-magento-catalog-event",
+      "affectedVersions": ">=1.0.0,<1.0.4",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Catalog Event",
+      "link": "https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#catalog-event-sale-window",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-ee-magento-catalog-event/2026-12-11-1.yaml"
+        }
+      ]
+    },
     "PKSA-cxdx-bpt1-tc74": {
       "packageName": "magento/magento1ce",
       "affectedVersions": ">=1.5.0.0,<1.9.4.0",
@@ -2491,6 +2897,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8118.yaml"
+        }
+      ]
+    },
+    "PKSA-d831-wf5z-c9yb": {
+      "packageName": "hyva-themes/magento2-hyva-checkout-csp",
+      "affectedVersions": ">=1.1.29,<1.1.29.2",
+      "cve": null,
+      "title": "Hyva November 2026 Security Release: Hyva Checkout CSP",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#order-comment-html-injection",
+      "reportedAt": "2026-11-17 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout-csp/2026-11-17-1.yaml"
         }
       ]
     },
@@ -2648,6 +3068,20 @@
         }
       ]
     },
+    "PKSA-dnpt-pksv-kxcd": {
+      "packageName": "hyva-themes/magento2-hyva-checkout-csp",
+      "affectedVersions": ">=1.1.29,<1.1.29.1",
+      "cve": null,
+      "title": "Hyva July 2026 Security Release: Hyva Checkout CSP",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#payment-method-availability-bypass",
+      "reportedAt": "2026-07-13 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout-csp/2026-07-13-1.yaml"
+        }
+      ]
+    },
     "PKSA-dp5z-g943-nbyy": {
       "packageName": "yiisoft/yii2-dev",
       "affectedVersions": "<2.0.4",
@@ -2659,6 +3093,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "yiisoft/yii2-dev/CVE-2015-3397.yaml"
+        }
+      ]
+    },
+    "PKSA-dqfx-nmz7-6pgv": {
+      "packageName": "xima/xima-typo3-recordlist",
+      "affectedVersions": "<15.1.1",
+      "cve": "CVE-2026-150589",
+      "title": "TYPO3-EXT-SA-2026-062: SQL Injection in \"xima-typo3-recordlist\" (xima_typo3_recordlist)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-062",
+      "reportedAt": "2026-12-15 09:17:32",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "xima/xima-typo3-recordlist/CVE-2026-150589.yaml"
         }
       ]
     },
@@ -2715,6 +3163,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7875.yaml"
+        }
+      ]
+    },
+    "PKSA-dz4z-n5vm-jx7g": {
+      "packageName": "hyva-themes/magento2-order-cancellation-webapi",
+      "affectedVersions": ">=1.0.0,<1.0.2",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Order Cancellation Web API",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#unvalidated-cancellation-reason-stored-as-an-order-comment",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-order-cancellation-webapi/2026-12-11-1.yaml"
         }
       ]
     },
@@ -2788,6 +3250,20 @@
         }
       ]
     },
+    "PKSA-fbpf-ctxx-4h82": {
+      "packageName": "symfony/ux-upload",
+      "affectedVersions": ">=3.8.0,<3.9.1",
+      "cve": "CVE-2026-152710",
+      "title": "CVE-2026-152710: Bypass of Field Size and Type Limits in symfony/ux-upload via Live Upload Targets",
+      "link": "https://symfony.com/cve-2026-152710",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-upload/CVE-2026-152710.yaml"
+        }
+      ]
+    },
     "PKSA-fdgy-vhd7-sfwx": {
       "packageName": "fab/media-upload",
       "affectedVersions": ">=0.9.0,<4.1.2",
@@ -2799,6 +3275,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "fab/media-upload/CVE-2026-138251.yaml"
+        }
+      ]
+    },
+    "PKSA-fhpy-knhd-v3f5": {
+      "packageName": "cpsit/t3import_export",
+      "affectedVersions": ">=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
+      "cve": "CVE-2026-152135",
+      "title": "TYPO3-EXT-SA-2026-059: Server-Side Request Forgery in \"Import & Export\" (t3import_export)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
+      "reportedAt": "2026-12-15 07:22:38",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "cpsit/t3import_export/CVE-2026-152135.yaml"
         }
       ]
     },
@@ -2830,6 +3320,34 @@
         }
       ]
     },
+    "PKSA-frdd-qf9g-vyb6": {
+      "packageName": "zeroseven/z7-semantilizer",
+      "affectedVersions": ">=4.2.0,<4.3.4",
+      "cve": "CVE-2026-149893",
+      "title": "TYPO3-EXT-SA-2026-061: Cross-Site Scripting in \"The Semantilizer\" (z7_semantilizer)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-061",
+      "reportedAt": "2026-12-15 08:36:06",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "zeroseven/z7-semantilizer/CVE-2026-149893.yaml"
+        }
+      ]
+    },
+    "PKSA-frhr-9qw8-vt7b": {
+      "packageName": "hyva-themes/magento2-graphql-tokens",
+      "affectedVersions": ">=1.0.0,<1.0.5",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: GraphQL Tokens",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#customer-api-token-remained-valid-after-logout",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-graphql-tokens/2026-12-11-1.yaml"
+        }
+      ]
+    },
     "PKSA-g2bv-42bk-bsyt": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -2858,17 +3376,31 @@
         }
       ]
     },
-    "PKSA-ggns-sv2d-stv8": {
-      "packageName": "kitodo/presentation",
-      "affectedVersions": ">=7.0.0,<7.0.2|<6.0.1",
-      "cve": "CVE-2026-112237",
-      "title": "TYPO3-EXT-SA-2026-032: Server-Side Request Forgery in extension \"Kitodo.Presentation\" (dlf)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-032",
-      "reportedAt": "2026-10-20 09:00:00",
+    "PKSA-g4sy-jqpf-zwjb": {
+      "packageName": "hyva-themes/commerce-module-admin-dashboard",
+      "affectedVersions": ">=0.1.0,<2.0.4",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Admin Dashboard",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#admin-dashboard-widget-takeover",
+      "reportedAt": "2026-12-11 00:00:00",
       "sources": [
         {
           "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "kitodo/presentation/CVE-2026-112237.yaml"
+          "remoteId": "hyva-themes/commerce-module-admin-dashboard/2026-12-11-1.yaml"
+        }
+      ]
+    },
+    "PKSA-g584-x45g-ybhc": {
+      "packageName": "symfony/ux-router",
+      "affectedVersions": ">=3.6.0,<3.9.1",
+      "cve": "CVE-2026-152721",
+      "title": "CVE-2026-152721: Open Redirect in symfony/ux-router via Parameters That Make Generated Paths Start With //",
+      "link": "https://symfony.com/cve-2026-152721",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-router/CVE-2026-152721.yaml"
         }
       ]
     },
@@ -2928,6 +3460,20 @@
         }
       ]
     },
+    "PKSA-grdz-wpj2-gfyn": {
+      "packageName": "nitsan/ns-license",
+      "affectedVersions": ">=14.2.0,<14.5.6",
+      "cve": "CVE-2026-149042",
+      "title": "TYPO3-EXT-SA-2026-050: Broken Access Control in \"T3Planet Shop\" (ns_license)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-050",
+      "reportedAt": "2026-12-14 04:53:21",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "nitsan/ns-license/CVE-2026-149042.yaml"
+        }
+      ]
+    },
     "PKSA-grsv-gc9r-djpk": {
       "packageName": "jayanta/laravel-threat-detection",
       "affectedVersions": "<1.9.0",
@@ -2984,6 +3530,20 @@
         }
       ]
     },
+    "PKSA-h3nc-vprs-rv4n": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.8.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152722",
+      "title": "CVE-2026-152722: Read-Only Prop Tampering in symfony/ux-live-component via Props From a Parent Replayed on Another Child",
+      "link": "https://symfony.com/cve-2026-152722",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152722.yaml"
+        }
+      ]
+    },
     "PKSA-h6s2-79xk-1xwg": {
       "packageName": "apache-solr-for-typo3/solr",
       "affectedVersions": ">=13.0.0,<13.1.4|>=12.0.0,<12.1.4|<11.2.8|>=11.5.0,<11.6.6",
@@ -3026,6 +3586,48 @@
         }
       ]
     },
+    "PKSA-hf8h-c1zd-3921": {
+      "packageName": "hyva-themes/magento2-ee-hyva-enterprise-checkout",
+      "affectedVersions": ">=0.1.0,<1.1.2",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Enterprise Checkout",
+      "link": "https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#enterprise-checkout-gift-card-recaptcha",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-ee-hyva-enterprise-checkout/2026-12-11-1.yaml"
+        }
+      ]
+    },
+    "PKSA-hg33-ggxw-z6xd": {
+      "packageName": "hyva-themes/magento2-hyva-checkout",
+      "affectedVersions": ">=1.0.0,<1.0.0.1|>=1.0.1,<1.0.1.1|>=1.0.2,<1.0.2.1|>=1.0.3,<1.0.3.1|>=1.0.4,<1.0.4.1|>=1.0.5,<1.0.5.1|>=1.0.6,<1.0.6.1|>=1.0.7,<1.0.7.3|>=1.1.0,<1.1.0.3|>=1.1.1,<1.1.1.3|>=1.1.2,<1.1.2.3|>=1.1.3,<1.1.3.3|>=1.1.4,<1.1.4.3|>=1.1.5,<1.1.5.3|>=1.1.6,<1.1.6.3|>=1.1.7,<1.1.7.3|>=1.1.8,<1.1.8.3|>=1.1.9,<1.1.9.3|>=1.1.10,<1.1.10.3|>=1.1.11,<1.1.11.3|>=1.1.12,<1.1.12.3|>=1.1.13,<1.1.13.3|>=1.1.14,<1.1.14.3|>=1.1.15,<1.1.15.3|>=1.1.16,<1.1.16.3|>=1.1.17,<1.1.17.3|>=1.1.18,<1.1.18.3|>=1.1.19,<1.1.19.3|>=1.1.20,<1.1.20.3|>=1.1.21,<1.1.21.3|>=1.1.22,<1.1.22.3|>=1.1.23,<1.1.23.3|>=1.1.24,<1.1.24.3|>=1.1.25,<1.1.25.3|>=1.1.26,<1.1.26.3|>=1.1.27,<1.1.27.3|>=1.1.28,<1.1.28.3|>=1.1.29,<1.1.29.3|>=1.2.0,<1.2.0.3|>=1.3.0,<1.3.0.3|>=1.3.1,<1.3.1.2|>=1.3.2,<1.3.2.2|>=1.3.3,<1.3.3.2|>=1.3.4,<1.3.4.2|>=1.3.5,<1.3.5.3|>=1.3.6,<1.3.6.3|>=1.3.7,<1.3.7.3|>=1.3.8,<1.3.8.3|>=1.3.9,<1.3.9.2|>=1.3.10,<1.3.10.2|>=1.3.11,<1.3.11.2|>=1.3.12,<1.3.12.1|>=1.3.13,<1.3.13.1|>=1.3.14,<1.3.14.1|>=1.3.15,<1.3.15.1|>=3.0.0-beta1,<3.0.0.1|>=3.0.1,<3.0.1.1|>=1.3.1000-beta1,<1.4.0",
+      "cve": null,
+      "title": "Hyva November 2026 Security Release: Hyva Checkout",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#order-comment-html-injection",
+      "reportedAt": "2026-11-17 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout/2026-11-17-1.yaml"
+        }
+      ]
+    },
+    "PKSA-hj48-w3wm-ptz2": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.0.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152709",
+      "title": "CVE-2026-152709: Authorization Bypass in symfony/ux-live-component via LiveActions Named Like the Mutator of a Prop",
+      "link": "https://symfony.com/cve-2026-152709",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152709.yaml"
+        }
+      ]
+    },
     "PKSA-hjzh-rs44-2jsh": {
       "packageName": "symfony/security-guard",
       "affectedVersions": ">=2.8.0,<2.8.41|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.3.17|>=3.4.0,<3.4.11|>=4.0.0,<4.0.11",
@@ -3051,6 +3653,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "zendframework/zend-ldap/CVE-2014-8088.yaml"
+        }
+      ]
+    },
+    "PKSA-hrwx-t47p-dnzn": {
+      "packageName": "cpsit/t3import_export",
+      "affectedVersions": ">=4.0.0,<4.6.1|>=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
+      "cve": "CVE-2026-152138",
+      "title": "TYPO3-EXT-SA-2026-059: Cross-Site Scripting in \"Import & Export\" (t3import_export)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
+      "reportedAt": "2026-12-15 07:22:38",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "cpsit/t3import_export/CVE-2026-152138.yaml"
         }
       ]
     },
@@ -3194,6 +3810,20 @@
         }
       ]
     },
+    "PKSA-jb6f-qr4y-xfyp": {
+      "packageName": "hyva-themes/commerce-module-form-builder",
+      "affectedVersions": ">=0.1.0,<1.0.3",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Form Builder",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#form-builder-css-publish-bypass",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-form-builder/2026-12-11-1.yaml"
+        }
+      ]
+    },
     "PKSA-jbgd-4zf8-h9d7": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3247,6 +3877,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8134.yaml"
+        }
+      ]
+    },
+    "PKSA-jp92-9jgf-cptc": {
+      "packageName": "xima/xima-typo3-recordlist",
+      "affectedVersions": "<15.1.1",
+      "cve": "CVE-2026-150588",
+      "title": "TYPO3-EXT-SA-2026-062: SQL Injection in \"xima-typo3-recordlist\" (xima_typo3_recordlist)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-062",
+      "reportedAt": "2026-12-15 09:17:32",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "xima/xima-typo3-recordlist/CVE-2026-150588.yaml"
         }
       ]
     },
@@ -3334,6 +3978,20 @@
         }
       ]
     },
+    "PKSA-kcyv-kvjr-vcg7": {
+      "packageName": "symfony/ux-calendar-link",
+      "affectedVersions": ">=3.1.0,<3.9.1",
+      "cve": "CVE-2026-152711",
+      "title": "CVE-2026-152711: CRLF Injection in symfony/ux-calendar-link via Line Breaks in the Event URL Written to ICS Files",
+      "link": "https://symfony.com/cve-2026-152711",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-calendar-link/CVE-2026-152711.yaml"
+        }
+      ]
+    },
     "PKSA-kk39-vqqg-74n6": {
       "packageName": "nitsan/ns-t3ai",
       "affectedVersions": "<14.0.2",
@@ -3373,6 +4031,34 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/2018-09-10.yaml"
+        }
+      ]
+    },
+    "PKSA-m2nr-pd4p-t6rs": {
+      "packageName": "hyva-themes/commerce-module-advanced-admin-permissions",
+      "affectedVersions": ">=0.1.0,<2.0.0",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Advanced Admin Permissions",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#aap-scope-child-records",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-advanced-admin-permissions/2026-12-11-1.yaml"
+        }
+      ]
+    },
+    "PKSA-m5cz-8gg3-fsjy": {
+      "packageName": "hyva-themes/commerce-module-image-editor",
+      "affectedVersions": ">=0.1.0,<1.1.1",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Image Editor",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#image-editor-media-gallery-permissions",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-image-editor/2026-12-11-1.yaml"
         }
       ]
     },
@@ -3516,6 +4202,20 @@
         }
       ]
     },
+    "PKSA-mxbp-6bvw-tt8k": {
+      "packageName": "symfony/ux-upload",
+      "affectedVersions": ">=3.8.0,<3.9.1",
+      "cve": "CVE-2026-152724",
+      "title": "CVE-2026-152724: Storage Exhaustion in symfony/ux-upload via Failed Completions That Keep the Assembled File",
+      "link": "https://symfony.com/cve-2026-152724",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-upload/CVE-2026-152724.yaml"
+        }
+      ]
+    },
     "PKSA-mxzj-97qp-vz74": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3656,6 +4356,20 @@
         }
       ]
     },
+    "PKSA-nh68-8fwh-52gt": {
+      "packageName": "symfony/ux-autocomplete",
+      "affectedVersions": ">=2.15.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152719",
+      "title": "CVE-2026-152719: Information Exposure in symfony/ux-autocomplete via Extra Options Signed for Another Field",
+      "link": "https://symfony.com/cve-2026-152719",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-autocomplete/CVE-2026-152719.yaml"
+        }
+      ]
+    },
     "PKSA-nmhg-n7vm-6z1n": {
       "packageName": "apache-solr-for-typo3/solr",
       "affectedVersions": ">=13.0.0,<13.1.4|>=12.0.0,<12.1.4|>=11.5.0,<11.6.6",
@@ -3684,6 +4398,20 @@
         }
       ]
     },
+    "PKSA-nqnv-htwv-617v": {
+      "packageName": "symfony/ux-router",
+      "affectedVersions": ">=3.6.0,<3.9.1",
+      "cve": "CVE-2026-152720",
+      "title": "CVE-2026-152720: Open Redirect in symfony/ux-router via Host Parameters That Contain Characters Forbidden in a Host",
+      "link": "https://symfony.com/cve-2026-152720",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-router/CVE-2026-152720.yaml"
+        }
+      ]
+    },
     "PKSA-nqyj-w4wy-fs47": {
       "packageName": "contao/contao",
       "affectedVersions": ">=5.0.0,<5.3.50|>=5.4.0,<5.7.12",
@@ -3709,6 +4437,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8119.yaml"
+        }
+      ]
+    },
+    "PKSA-nv8t-q185-dhqz": {
+      "packageName": "hyva-themes/commerce-module-ai-worker-cms",
+      "affectedVersions": ">=1.0.0,<1.0.1",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: AI Worker CMS",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#ai-worker-cms-content-permissions",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-ai-worker-cms/2026-12-11-1.yaml"
         }
       ]
     },
@@ -3796,6 +4538,20 @@
         }
       ]
     },
+    "PKSA-p5zn-yqz2-sqt9": {
+      "packageName": "symfony/ux-icons",
+      "affectedVersions": ">=2.36.1,<2.36.5|>=3.2.0,<3.9.1",
+      "cve": "CVE-2026-152730",
+      "title": "CVE-2026-152730: XSS in symfony/ux-icons via Non-SVG Elements That Pages Turn Into HTML: Incomplete Fix for CVE-2026-55877",
+      "link": "https://symfony.com/cve-2026-152730",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-icons/CVE-2026-152730.yaml"
+        }
+      ]
+    },
     "PKSA-p66c-68m1-hrjb": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -3838,6 +4594,20 @@
         }
       ]
     },
+    "PKSA-p8yd-qvvy-xw8f": {
+      "packageName": "hyva-themes/commerce-module-email-templates",
+      "affectedVersions": ">=1.0.0,<1.0.2",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: Email & Newsletter Templates",
+      "link": "https://docs.hyva.io/hyva-commerce/upgrading/security-changelog.html#email-templates-preview-order-disclosure",
+      "reportedAt": "2026-12-14 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/commerce-module-email-templates/2026-12-14-1.yaml"
+        }
+      ]
+    },
     "PKSA-pcvm-mkvz-dp3g": {
       "packageName": "magento/magento1ee",
       "affectedVersions": ">=1.9.0.0,<1.14.4.1",
@@ -3849,6 +4619,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7139.yaml"
+        }
+      ]
+    },
+    "PKSA-pftt-tv87-jfwt": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.5.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-153407",
+      "title": "CVE-2026-153407: Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components",
+      "link": "https://symfony.com/cve-2026-153407",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-153407.yaml"
         }
       ]
     },
@@ -3894,6 +4678,20 @@
         }
       ]
     },
+    "PKSA-pmvj-2r5q-m3m5": {
+      "packageName": "hyva-themes/magento2-hyva-checkout",
+      "affectedVersions": ">=1.0.0,<1.0.1",
+      "cve": null,
+      "title": "Hyva May 2023 Security Release: Hyva Checkout",
+      "link": "https://docs.hyva.io/hyva-checkout/upgrading/security-changelog.html#bypass-of-required-form-fields",
+      "reportedAt": "2023-05-02 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-hyva-checkout/2023-05-02-1.yaml"
+        }
+      ]
+    },
     "PKSA-pth7-jz73-t51g": {
       "packageName": "aptoma/twig-markdown",
       "affectedVersions": ">=0.0.0,<=3.4.1",
@@ -3922,6 +4720,20 @@
         }
       ]
     },
+    "PKSA-pv3d-hdmm-5nvg": {
+      "packageName": "dwenzel/t3events",
+      "affectedVersions": ">=4.0.0,<4.1.1|>=3.0.0,<3.0.4|<2.0.5",
+      "cve": "CVE-2026-149923",
+      "title": "TYPO3-EXT-SA-2026-056: Broken Access Control in \"Events\" (t3events)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-056",
+      "reportedAt": "2026-12-14 18:51:56",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "dwenzel/t3events/CVE-2026-149923.yaml"
+        }
+      ]
+    },
     "PKSA-pwrg-9hf1-r8jr": {
       "packageName": "grpc/grpc",
       "affectedVersions": "<1.84.1",
@@ -3947,6 +4759,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "j0k3r/httplug-ssrf-plugin/2024-11-04.yaml"
+        }
+      ]
+    },
+    "PKSA-q5n3-trkd-c2pz": {
+      "packageName": "symfony/ux-autocomplete",
+      "affectedVersions": ">=2.7.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152707",
+      "title": "CVE-2026-152707: Authorization Bypass in symfony/ux-autocomplete via the Default Route of Fields Configured With a Custom Route",
+      "link": "https://symfony.com/cve-2026-152707",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-autocomplete/CVE-2026-152707.yaml"
         }
       ]
     },
@@ -4020,6 +4846,20 @@
         }
       ]
     },
+    "PKSA-qh1w-m46k-jtvj": {
+      "packageName": "symfony/ux-turbo",
+      "affectedVersions": ">=2.25.0,<2.36.5|>=3.0.0,<3.5.0",
+      "cve": "CVE-2026-152717",
+      "title": "CVE-2026-152717: Exposure of Private Updates in symfony/ux-turbo via Mercure Topics That Collide for Identifiers Made of Associations",
+      "link": "https://symfony.com/cve-2026-152717",
+      "reportedAt": "2026-09-19 11:07:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-turbo/CVE-2026-152717.yaml"
+        }
+      ]
+    },
     "PKSA-qhwt-xm13-c263": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -4045,6 +4885,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7940.yaml"
+        }
+      ]
+    },
+    "PKSA-qkgn-3mz7-d92j": {
+      "packageName": "symfony/ux-calendar-link",
+      "affectedVersions": ">=3.1.0,<3.9.1",
+      "cve": "CVE-2026-152713",
+      "title": "CVE-2026-152713: Denial of Service in symfony/ux-calendar-link via an Endless Loop When Folding Malformed UTF-8",
+      "link": "https://symfony.com/cve-2026-152713",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-calendar-link/CVE-2026-152713.yaml"
         }
       ]
     },
@@ -4454,6 +5308,34 @@
         }
       ]
     },
+    "PKSA-sf1c-xc88-t473": {
+      "packageName": "symfony/ux-icons",
+      "affectedVersions": ">=2.36.1,<2.36.5|>=3.2.0,<3.9.1",
+      "cve": "CVE-2026-152729",
+      "title": "CVE-2026-152729: XSS in symfony/ux-icons via DTD Entities That Hide JavaScript URLs: Incomplete Fix for CVE-2026-55877",
+      "link": "https://symfony.com/cve-2026-152729",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-icons/CVE-2026-152729.yaml"
+        }
+      ]
+    },
+    "PKSA-sf3w-4ryp-82dz": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.8.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152708",
+      "title": "CVE-2026-152708: Authorization Bypass in symfony/ux-live-component via Edits Saved on the Previous Entity of a LiveProp",
+      "link": "https://symfony.com/cve-2026-152708",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152708.yaml"
+        }
+      ]
+    },
     "PKSA-sfhm-5ntq-1hrw": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -4465,6 +5347,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7872.yaml"
+        }
+      ]
+    },
+    "PKSA-sfk9-t83t-wdb5": {
+      "packageName": "hyva-themes/magento2-default-theme",
+      "affectedVersions": ">=1.3.6,<1.3.23|>=1.4.0,<1.4.11|>=1.5.0,<1.5.3",
+      "cve": null,
+      "title": "Hyva October 2026 Security Release: Default Theme",
+      "link": "https://docs.hyva.io/hyva-themes/upgrading/security-changelog.html#cross-site-scripting-in-the-msrp-price-and-popup-templates",
+      "reportedAt": "2026-10-12 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-default-theme/2026-10-12-1.yaml"
         }
       ]
     },
@@ -4535,6 +5431,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "mediaessenz/mail/CVE-2026-120331.yaml"
+        }
+      ]
+    },
+    "PKSA-sppr-8hn9-yq1m": {
+      "packageName": "dwenzel/t3events",
+      "affectedVersions": ">=4.0.0,<4.1.1|>=3.0.0,<3.0.4|<2.0.5",
+      "cve": "CVE-2026-149922",
+      "title": "TYPO3-EXT-SA-2026-056: Information Disclosure in \"Events\" (t3events)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-056",
+      "reportedAt": "2026-12-14 18:51:56",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "dwenzel/t3events/CVE-2026-149922.yaml"
         }
       ]
     },
@@ -4650,6 +5560,34 @@
         }
       ]
     },
+    "PKSA-t5qc-2vk6-cg4z": {
+      "packageName": "symfony/ux-turbo",
+      "affectedVersions": ">=2.25.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152716",
+      "title": "CVE-2026-152716: Exposure of Private Updates in symfony/ux-turbo via Mercure Topics That Collide for Composite Identifiers",
+      "link": "https://symfony.com/cve-2026-152716",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-turbo/CVE-2026-152716.yaml"
+        }
+      ]
+    },
+    "PKSA-t6t5-3bpb-m8ff": {
+      "packageName": "georgringer/news",
+      "affectedVersions": ">=14.0.0,<14.1.4|>=13.0.0,<13.0.3|>=12.0.0,<12.3.3|>=11.0.0,<11.4.5|>=10.0.0,<10.0.5|<9.4.2",
+      "cve": "CVE-2026-147609",
+      "title": "TYPO3-EXT-SA-2026-049: Broken Access Control in \"News system\" (news)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-049",
+      "reportedAt": "2026-12-14 18:10:39",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "georgringer/news/CVE-2026-147609.yaml"
+        }
+      ]
+    },
     "PKSA-t6y1-4qy6-z9zv": {
       "packageName": "alekseon/alekseon-eav",
       "affectedVersions": "<101.2.28",
@@ -4734,6 +5672,34 @@
         }
       ]
     },
+    "PKSA-tjrs-cqb8-v5pd": {
+      "packageName": "symfony/ux-cloudinary-image",
+      "affectedVersions": ">=3.6.0,<3.9.1",
+      "cve": "CVE-2026-152726",
+      "title": "CVE-2026-152726: Transformation Injection in symfony/ux-cloudinary-image via Public IDs That Get Signed as Transformations",
+      "link": "https://symfony.com/cve-2026-152726",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-cloudinary-image/CVE-2026-152726.yaml"
+        }
+      ]
+    },
+    "PKSA-tm5y-nh1t-2rfs": {
+      "packageName": "xima/xima-typo3-recordlist",
+      "affectedVersions": "<15.1.1",
+      "cve": "CVE-2026-150591",
+      "title": "TYPO3-EXT-SA-2026-062: Broken Access Control in \"xima-typo3-recordlist\" (xima_typo3_recordlist)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-062",
+      "reportedAt": "2026-12-15 09:17:32",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "xima/xima-typo3-recordlist/CVE-2026-150591.yaml"
+        }
+      ]
+    },
     "PKSA-tpx2-95gx-cb2w": {
       "packageName": "filament/actions",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -4801,6 +5767,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "elgentos/module-prismicio/GHSA-565q-h7w8-7hvh.yaml"
+        }
+      ]
+    },
+    "PKSA-v31d-f7sz-rfdh": {
+      "packageName": "symfony/ux-cropperjs",
+      "affectedVersions": ">=2.0.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152715",
+      "title": "CVE-2026-152715: Denial of Service in symfony/ux-cropperjs via Unbounded Crop Sizes",
+      "link": "https://symfony.com/cve-2026-152715",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-cropperjs/CVE-2026-152715.yaml"
         }
       ]
     },
@@ -5056,6 +6036,34 @@
         }
       ]
     },
+    "PKSA-w6xj-4wzv-n1zf": {
+      "packageName": "in2code/femanager",
+      "affectedVersions": ">=13.0.0,<13.4.2|>=8.0.0,<8.4.3|<7.5.6",
+      "cve": "CVE-2026-150609",
+      "title": "TYPO3-EXT-SA-2026-051: Broken Access Control in \"femanager\"",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-051",
+      "reportedAt": "2026-11-16 12:28:28",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "in2code/femanager/CVE-2026-150609.yaml"
+        }
+      ]
+    },
+    "PKSA-w9my-5cqr-61pw": {
+      "packageName": "symfony/ux-live-component",
+      "affectedVersions": ">=2.5.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152734",
+      "title": "CVE-2026-152734: XSS in symfony/ux-live-component via Text and JSON Responses That the Error Modal Parses as HTML",
+      "link": "https://symfony.com/cve-2026-152734",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-live-component/CVE-2026-152734.yaml"
+        }
+      ]
+    },
     "PKSA-wchq-bw5z-5qw4": {
       "packageName": "mfc/oauth2",
       "affectedVersions": "<4.4.1",
@@ -5095,6 +6103,34 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-7908.yaml"
+        }
+      ]
+    },
+    "PKSA-wjn2-g8wh-hgtc": {
+      "packageName": "symfony/ux-icons",
+      "affectedVersions": ">=2.36.1,<2.36.5|>=3.2.0,<3.9.1",
+      "cve": "CVE-2026-152732",
+      "title": "CVE-2026-152732: XSS in symfony/ux-icons via data-* Attributes That Start Stimulus Controllers: Incomplete Fix for CVE-2026-55877",
+      "link": "https://symfony.com/cve-2026-152732",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-icons/CVE-2026-152732.yaml"
+        }
+      ]
+    },
+    "PKSA-wjtg-jtrg-vwcw": {
+      "packageName": "symfony/ux-upload",
+      "affectedVersions": ">=3.8.0,<3.9.1",
+      "cve": "CVE-2026-152725",
+      "title": "CVE-2026-152725: Temporary Directory Exhaustion in symfony/ux-upload via the Same Upload Submitted Many Times in One Form",
+      "link": "https://symfony.com/cve-2026-152725",
+      "reportedAt": "2026-12-16 10:24:25",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-upload/CVE-2026-152725.yaml"
         }
       ]
     },
@@ -5224,6 +6260,20 @@
         }
       ]
     },
+    "PKSA-xc1h-vsc7-kxm4": {
+      "packageName": "hyva-themes/magento2-ee-hyva-enterprise-checkout-b2b",
+      "affectedVersions": ">=0.1.2,<1.1.1",
+      "cve": null,
+      "title": "Hyva December 2026 Security Release: B2B Checkout",
+      "link": "https://docs.hyva.io/hyva-enterprise/upgrading/security-changelog.html#b2b-checkout-purchase-order-approval",
+      "reportedAt": "2026-12-11 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "hyva-themes/magento2-ee-hyva-enterprise-checkout-b2b/2026-12-11-1.yaml"
+        }
+      ]
+    },
     "PKSA-xc65-qxpn-2x5q": {
       "packageName": "sgalinski/sg-cookie-optin",
       "affectedVersions": ">=8.0.0,<8.1.12|<7.4.6",
@@ -5263,6 +6313,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/filament/2026-10-14-1.yaml"
+        }
+      ]
+    },
+    "PKSA-xgfw-279k-5bhr": {
+      "packageName": "georgringer/news",
+      "affectedVersions": ">=14.0.0,<14.1.4|>=13.0.0,<13.0.3|>=12.0.0,<12.3.3|>=11.0.0,<11.4.5|>=10.0.0,<10.0.5|<9.4.2",
+      "cve": "CVE-2026-151714",
+      "title": "TYPO3-EXT-SA-2026-049: Broken Access Control in \"News system\" (news)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-049",
+      "reportedAt": "2026-12-14 18:10:39",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "georgringer/news/CVE-2026-151714.yaml"
         }
       ]
     },
@@ -5322,6 +6386,34 @@
         }
       ]
     },
+    "PKSA-xsfj-fqnv-qfv6": {
+      "packageName": "friendsoftypo3/content-blocks-gui",
+      "affectedVersions": "<1.0.3",
+      "cve": "CVE-2026-149887",
+      "title": "TYPO3-EXT-SA-2026-052: Broken Access Control in \"TYPO3 Content Blocks GUI\" (content_blocks_gui)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-052",
+      "reportedAt": "2026-12-14 19:49:11",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "friendsoftypo3/content-blocks-gui/CVE-2026-149887.yaml"
+        }
+      ]
+    },
+    "PKSA-xt77-cy8p-99qd": {
+      "packageName": "codingms/shop",
+      "affectedVersions": ">=6.1.0,<6.5.1|<5.21.2",
+      "cve": "CVE-2026-149820",
+      "title": "TYPO3-EXT-SA-2026-058: Cross-Site Scripting in \"TYPO3 Shop by coding.ms\" (shop)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-058",
+      "reportedAt": "2026-12-15 06:16:40",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "codingms/shop/CVE-2026-149820.yaml"
+        }
+      ]
+    },
     "PKSA-xyyb-y2c3-k558": {
       "packageName": "apache-solr-for-typo3/solr",
       "affectedVersions": ">=13.0.0,<13.1.4|>=12.0.0,<12.1.4|<11.2.8|>=11.5.0,<11.6.6",
@@ -5375,6 +6467,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codeigniter4/framework/2026-12-06-12.yaml"
+        }
+      ]
+    },
+    "PKSA-yghs-c86n-qmsz": {
+      "packageName": "lochmueller/staticfilecache",
+      "affectedVersions": ">=16.0.0,<16.3.2|>=13.0.0,<15.2.4",
+      "cve": "CVE-2026-149917",
+      "title": "TYPO3-EXT-SA-2026-054: Remote Code Execution in \"StaticFileCache\" (staticfilecache)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-054",
+      "reportedAt": "2026-12-14 21:30:38",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "lochmueller/staticfilecache/CVE-2026-149917.yaml"
         }
       ]
     },
@@ -5476,6 +6582,20 @@
         }
       ]
     },
+    "PKSA-yvg4-g4vb-pvjz": {
+      "packageName": "symfony/ux-icons",
+      "affectedVersions": ">=2.17.0,<2.36.5|>=3.0.0,<3.9.1",
+      "cve": "CVE-2026-152728",
+      "title": "CVE-2026-152728: XSS in symfony/ux-icons via Attribute Names That Are Printed Unescaped",
+      "link": "https://symfony.com/cve-2026-152728",
+      "reportedAt": "2026-12-16 10:20:10",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "symfony/ux-icons/CVE-2026-152728.yaml"
+        }
+      ]
+    },
     "PKSA-zdhz-ps9q-thgs": {
       "packageName": "symfony/ux-icons",
       "affectedVersions": ">=2.36.1,<2.36.3|>=3.2.0,<3.8.1",
@@ -5487,6 +6607,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/ux-icons/CVE-2026-133777.yaml"
+        }
+      ]
+    },
+    "PKSA-zg53-2rpn-4xrg": {
+      "packageName": "visol/shibboleth-auth",
+      "affectedVersions": ">=7.0.0,<7.0.3",
+      "cve": "CVE-2026-149918",
+      "title": "TYPO3-EXT-SA-2026-055: Cross-Site Request Forgery in \"Shibboleth Authentication\" (shibboleth_auth)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-055",
+      "reportedAt": "2026-12-14 21:40:33",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "visol/shibboleth-auth/CVE-2026-149918.yaml"
         }
       ]
     },
@@ -5557,6 +6691,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/forms/2026-10-08-2.yaml"
+        }
+      ]
+    },
+    "PKSA-zmrk-yp6x-dkjk": {
+      "packageName": "cpsit/t3import_export",
+      "affectedVersions": ">=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
+      "cve": "CVE-2026-152136",
+      "title": "TYPO3-EXT-SA-2026-059: Information Disclosure in \"Import & Export\" (t3import_export)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
+      "reportedAt": "2026-12-15 07:22:38",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "cpsit/t3import_export/CVE-2026-152136.yaml"
         }
       ]
     },

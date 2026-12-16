@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T02:59:18Z",
+  "updated_at": "2026-12-16T18:04:48Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN11272932",
+      "title": "Hinemosにおける認証不備の脆弱性",
+      "link": "https://jvn.jp/jp/JVN11272932/",
+      "date": "2026-12-16T16:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-16T18:04:48Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN57289356",
+      "title": "Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
+      "link": "https://jvn.jp/jp/JVN57289356/",
+      "date": "2026-12-16T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-16T18:04:48Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN11335265",
+      "title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+      "link": "https://jvn.jp/jp/JVN11335265/",
+      "date": "2026-12-16T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-16T18:04:48Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU92029921",

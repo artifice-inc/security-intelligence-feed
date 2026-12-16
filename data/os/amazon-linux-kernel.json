@@ -1,8 +1,8 @@
 {
   "updated_at": "2026-12-12T00:36:17Z",
   "cursor": {
-    "modified_date": "2026-12-14",
-    "cve_id": "CVE-2026-145927"
+    "modified_date": "2026-12-16",
+    "cve_id": "CVE-2026-90049"
   },
   "backfill_complete": true,
   "last_success_date": "2026-12-16",

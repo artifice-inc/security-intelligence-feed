@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797443988,
+  "updated_since": 1797474343,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -881,20 +881,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/filament/2026-10-08-2.yaml"
-        }
-      ]
-    },
-    "PKSA-4rky-1jfb-x8y7": {
-      "packageName": "kanow/operations",
-      "affectedVersions": ">=3.0.0,<6.0.1|>=7.0.0,<8.0.6|>=8.1.0,<8.2.1",
-      "cve": null,
-      "title": "Stored Cross-Site Scripting in map popups",
-      "link": "https://github.com/kanow/operations/security/advisories/GHSA-vf2w-rg8f-3ffq",
-      "reportedAt": "2026-11-29 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "kanow/operations/2026-11-29-1.yaml"
         }
       ]
     },

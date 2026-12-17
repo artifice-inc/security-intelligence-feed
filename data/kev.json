@@ -1,8 +1,162 @@
 {
-  "fetched_at": "2026-12-16T18:04:48Z",
+  "fetched_at": "2026-12-17T02:30:43Z",
   "ok": true,
-  "catalog_version": "2026.12.15",
+  "catalog_version": "2026.12.16",
   "records": [
+    {
+      "cveID": "CVE-2022-32793",
+      "vendorProject": "Apple",
+      "product": "Multiple Products",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2022-26771",
+      "vendorProject": "Apple",
+      "product": "Multiple Products",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2024-3157",
+      "vendorProject": "Google",
+      "product": "Chromium",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-120017",
+      "vendorProject": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-29927",
+      "vendorProject": "Vercel",
+      "product": "Next.js",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-86934",
+      "vendorProject": "Claris",
+      "product": "FileMaker Server",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-58072",
+      "vendorProject": "Veeam",
+      "product": "Service Provider Console",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-58073",
+      "vendorProject": "Veeam",
+      "product": "Service Provider Console",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-41225",
+      "vendorProject": "F5",
+      "product": "BIG-IP",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-54249",
+      "vendorProject": "Adobe",
+      "product": "Experience Manager",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-4576",
+      "vendorProject": "Liferay",
+      "product": "Portal and DXP",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-4123",
+      "vendorProject": "Grafana",
+      "product": "Grafana",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-4388",
+      "vendorProject": "Liferay",
+      "product": "Portal and DXP",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2025-46337",
+      "vendorProject": "ADOdb",
+      "product": "ADOdb",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2024-38474",
+      "vendorProject": "Apache",
+      "product": "HTTP Server",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2024-25608",
+      "vendorProject": "Liferay",
+      "product": "Portal and DXP",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2024-37152",
+      "vendorProject": "Argo Project",
+      "product": "Argo CD",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2023-45648",
+      "vendorProject": "Apache",
+      "product": "Tomcat",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2022-0342",
+      "vendorProject": "Zyxel",
+      "product": "Multiple Firewalls",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-142383",
+      "vendorProject": "Fortinet",
+      "product": "FortiWeb",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-131524",
+      "vendorProject": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-145705",
+      "vendorProject": "Microsoft",
+      "product": "Windows",
+      "dateAdded": "2026-12-16",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-142119",
       "vendorProject": "ONLYOFFICE",

@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T18:04:48Z",
+  "updated_at": "2026-12-17T02:30:43Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU97767394",
+      "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU97767394/",
+      "date": "2026-12-17T09:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-17T02:30:43Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94213869",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "link": "https://jvn.jp/vu/JVNVU94213869/",
+      "date": "2026-12-17T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
     {
       "source": "jvn",
       "id": "JVN11272932",
@@ -80,16 +100,6 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-16T02:59:18Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVNVU94213869",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "link": "https://jvn.jp/vu/JVNVU94213869/",
-      "date": "2026-12-16T09:45:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-02T17:33:28Z"
     },
     {
       "source": "jpcert",

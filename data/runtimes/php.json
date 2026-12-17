@@ -1,6 +1,6 @@
 {
   "runtime": "php",
-  "updated_at": "2026-11-21T16:38:55Z",
+  "updated_at": "2026-12-17T14:27:51Z",
   "branches": [
     {
       "branch": "4.0",
@@ -789,6 +789,51 @@
         "https://github.com/php/php-src/security/advisories/GHSA-94p6-54jq-9mwp"
       ],
       "published_at": "2024-09-27T17:51:24Z"
+    },
+    {
+      "key": "CVE-2024-8928",
+      "aliases": [
+        "CVE-2024-8928",
+        "GHSA-626f-5vcj-8h2p"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-626f-5vcj-8h2p"
+      ],
+      "published_at": "2026-12-17T14:14:08Z"
     },
     {
       "key": "CVE-2024-8929",
@@ -1764,6 +1809,51 @@
       "published_at": "2026-11-19T14:08:01Z"
     },
     {
+      "key": "CVE-2026-128988",
+      "aliases": [
+        "CVE-2026-128988",
+        "GHSA-8w5p-3fr7-83xp"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+      ],
+      "published_at": "2026-12-17T14:14:06Z"
+    },
+    {
       "key": "CVE-2026-129182",
       "aliases": [
         "CVE-2026-129182",
@@ -2162,6 +2252,591 @@
         "https://github.com/php/php-src/security/advisories/GHSA-7jrw-539f-x6vr"
       ],
       "published_at": "2026-07-02T16:56:26Z"
+    },
+    {
+      "key": "CVE-2026-150185",
+      "aliases": [
+        "CVE-2026-150185",
+        "GHSA-m3cg-vcm6-v2vc"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc"
+      ],
+      "published_at": "2026-12-17T14:13:06Z"
+    },
+    {
+      "key": "CVE-2026-150387",
+      "aliases": [
+        "CVE-2026-150387",
+        "GHSA-q8fm-p8fx-h6r6"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-q8fm-p8fx-h6r6"
+      ],
+      "published_at": "2026-12-17T14:13:57Z"
+    },
+    {
+      "key": "CVE-2026-150630",
+      "aliases": [
+        "CVE-2026-150630",
+        "GHSA-q3c8-9r63-7m6r"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r"
+      ],
+      "published_at": "2026-12-17T14:13:28Z"
+    },
+    {
+      "key": "CVE-2026-150690",
+      "aliases": [
+        "CVE-2026-150690",
+        "GHSA-846w-7xwm-8x7c"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-846w-7xwm-8x7c"
+      ],
+      "published_at": "2026-12-17T14:13:22Z"
+    },
+    {
+      "key": "CVE-2026-150691",
+      "aliases": [
+        "CVE-2026-150691",
+        "GHSA-72xx-jh52-448m"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m"
+      ],
+      "published_at": "2026-12-17T14:13:25Z"
+    },
+    {
+      "key": "CVE-2026-150728",
+      "aliases": [
+        "CVE-2026-150728",
+        "GHSA-8mvj-9vcm-2r68"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-8mvj-9vcm-2r68"
+      ],
+      "published_at": "2026-12-17T14:13:31Z"
+    },
+    {
+      "key": "CVE-2026-150739",
+      "aliases": [
+        "CVE-2026-150739",
+        "GHSA-2cjx-4p9f-p5vq"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq"
+      ],
+      "published_at": "2026-12-17T14:13:37Z"
+    },
+    {
+      "key": "CVE-2026-151055",
+      "aliases": [
+        "CVE-2026-151055",
+        "GHSA-m3cq-rxj5-32q9"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-m3cq-rxj5-32q9"
+      ],
+      "published_at": "2026-12-17T14:13:43Z"
+    },
+    {
+      "key": "CVE-2026-151056",
+      "aliases": [
+        "CVE-2026-151056",
+        "GHSA-2j6r-mvv5-p6pf"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-2j6r-mvv5-p6pf"
+      ],
+      "published_at": "2026-12-17T14:13:16Z"
+    },
+    {
+      "key": "CVE-2026-151070",
+      "aliases": [
+        "CVE-2026-151070",
+        "GHSA-2pc2-jj6q-5rph"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph"
+      ],
+      "published_at": "2026-12-17T14:13:20Z"
+    },
+    {
+      "key": "CVE-2026-151083",
+      "aliases": [
+        "CVE-2026-151083",
+        "GHSA-588p-2r25-9crr"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-588p-2r25-9crr"
+      ],
+      "published_at": "2026-12-17T14:13:13Z"
+    },
+    {
+      "key": "CVE-2026-151112",
+      "aliases": [
+        "CVE-2026-151112",
+        "GHSA-jh9v-8282-q3w8"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-jh9v-8282-q3w8"
+      ],
+      "published_at": "2026-12-17T14:14:03Z"
+    },
+    {
+      "key": "CVE-2026-151113",
+      "aliases": [
+        "CVE-2026-151113",
+        "GHSA-6mvj-rw88-vq2q"
+      ],
+      "ranges": [
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.2",
+          "fixed": "8.2.37"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.6",
+          "fixed": "8.6.1"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.3",
+          "fixed": "8.3.38"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.5",
+          "fixed": "8.5.14"
+        },
+        {
+          "type": "PHP_BRANCH",
+          "branch": "8.4",
+          "fixed": "8.4.29"
+        }
+      ],
+      "fixed_versions": [
+        "8.2.37",
+        "8.3.38",
+        "8.4.29",
+        "8.5.14",
+        "8.6.1"
+      ],
+      "source_urls": [
+        "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q"
+      ],
+      "published_at": "2026-12-17T14:13:34Z"
     },
     {
       "key": "CVE-2026-15353",

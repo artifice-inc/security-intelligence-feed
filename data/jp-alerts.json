@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-17T02:30:43Z",
+  "updated_at": "2026-12-17T14:27:51Z",
   "items": [
+    {
+      "source": "jpcert",
+      "id": "at260040",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "date": "2026-12-17T15:50+09:00",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-17T14:27:51Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU91053774",
+      "title": "三菱電機製GX Works3における認証回避の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU91053774/",
+      "date": "2026-12-17T12:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-17T14:27:51Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN33903110",
+      "title": "ヤマハ製無線LANアクセスポイントにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN33903110/",
+      "date": "2026-12-17T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-17T14:27:51Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN10589590",
+      "title": "GroupSessionにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN10589590/",
+      "date": "2026-12-17T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-17T14:27:51Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU97767394",
@@ -20,6 +62,18 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "ipa",
+      "id": "alert20261217.html",
+      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+      "date": "2026-12-17T00:00:00+09:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-17T14:27:51Z"
     },
     {
       "source": "jvn",

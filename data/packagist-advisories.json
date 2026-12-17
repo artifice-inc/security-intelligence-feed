@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797474343,
+  "updated_since": 1797517371,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -6747,6 +6747,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "zendframework/zend-validator/CVE-2015-1786.yaml"
+        }
+      ]
+    },
+    "PKSA-zq2r-2xt3-rm1p": {
+      "packageName": "jvmtech/neos-hardening",
+      "affectedVersions": "<1.4.0|>=2.0.0,<2.2.0",
+      "cve": null,
+      "title": "IP allowlist for the Neos backend can be bypassed",
+      "link": "https://github.com/jvm-tech/JvMTECH.NeosHardening/security/advisories/GHSA-v9mq-4wx7-gr7v",
+      "reportedAt": "2026-12-07 00:00:00",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "jvmtech/neos-hardening/2026-12-07.yaml"
         }
       ]
     },

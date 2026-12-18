@@ -1,8 +1,29 @@
 {
-  "fetched_at": "2026-12-17T14:27:51Z",
+  "fetched_at": "2026-12-18T01:31:44Z",
   "ok": true,
-  "catalog_version": "2026.12.16",
+  "catalog_version": "2026.12.17",
   "records": [
+    {
+      "cveID": "CVE-2026-151754",
+      "vendorProject": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-154269",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-133146",
+      "vendorProject": "Ping Identity",
+      "product": "PingAM",
+      "dateAdded": "2026-12-17",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2022-32793",
       "vendorProject": "Apple",

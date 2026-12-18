@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T14:27:51Z",
+  "updated_at": "2026-12-18T01:31:44Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN64740097",
+      "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
+      "link": "https://jvn.jp/jp/JVN64740097/",
+      "date": "2026-12-18T10:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-11-12T03:00:06Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94213869",
+      "title": "Siemens製品に対するアップデート（2026年12月）",
+      "link": "https://jvn.jp/vu/JVNVU94213869/",
+      "date": "2026-12-18T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-02T17:33:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU94611426",
+      "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
+      "link": "https://jvn.jp/vu/JVNVU94611426/",
+      "date": "2026-12-18T08:45:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-18T01:31:44Z"
+    },
     {
       "source": "jpcert",
       "id": "at260040",
@@ -52,16 +82,6 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-17T02:30:43Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVNVU94213869",
-      "title": "Siemens製品に対するアップデート（2026年12月）",
-      "link": "https://jvn.jp/vu/JVNVU94213869/",
-      "date": "2026-12-17T09:00:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-02T17:33:28Z"
     },
     {
       "source": "ipa",
@@ -675,16 +695,6 @@
       ],
       "verification_status": "text_extracted",
       "first_seen_at": "2026-10-24T17:52:00Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVN64740097",
-      "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
-      "link": "https://jvn.jp/jp/JVN64740097/",
-      "date": "2026-11-20T10:00:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-11-12T03:00:06Z"
     },
     {
       "source": "jvn",

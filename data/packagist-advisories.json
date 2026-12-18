@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797557204,
+  "updated_since": 1797602034,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -1822,20 +1822,6 @@
         }
       ]
     },
-    "PKSA-8g58-m1by-y259": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=4.0.0,<4.6.1|>=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
-      "cve": "CVE-2026-152137",
-      "title": "TYPO3-EXT-SA-2026-059: Privilege Escalation in \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
-      "reportedAt": "2026-12-15 07:22:38",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-152137.yaml"
-        }
-      ]
-    },
     "PKSA-8gdx-rksd-rnc6": {
       "packageName": "filament/notifications",
       "affectedVersions": ">=3.0.0,<3.3.59|>=4.0.0,<4.17.1|>=5.0.0,<5.12.1",
@@ -3264,20 +3250,6 @@
         }
       ]
     },
-    "PKSA-fhpy-knhd-v3f5": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
-      "cve": "CVE-2026-152135",
-      "title": "TYPO3-EXT-SA-2026-059: Server-Side Request Forgery in \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
-      "reportedAt": "2026-12-15 07:22:38",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-152135.yaml"
-        }
-      ]
-    },
     "PKSA-fjb7-b1nb-sn7f": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -3639,20 +3611,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "zendframework/zend-ldap/CVE-2014-8088.yaml"
-        }
-      ]
-    },
-    "PKSA-hrwx-t47p-dnzn": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=4.0.0,<4.6.1|>=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
-      "cve": "CVE-2026-152138",
-      "title": "TYPO3-EXT-SA-2026-059: Cross-Site Scripting in \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
-      "reportedAt": "2026-12-15 07:22:38",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-152138.yaml"
         }
       ]
     },
@@ -5868,20 +5826,6 @@
         }
       ]
     },
-    "PKSA-vgz6-rnnt-vjgc": {
-      "packageName": "elgentos/magento2-consentmode-v2",
-      "affectedVersions": "<1.1.1",
-      "cve": null,
-      "title": "Cross-site scripting in the Hyvä cookie banner, cached by the full-page cache",
-      "link": "https://github.com/elgentos/magento2-consentmode-v2/security/advisories/GHSA-jp82-8m8m-xf5w",
-      "reportedAt": "2026-11-25 12:29:51",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/magento2-consentmode-v2/GHSA-jp82-8m8m-xf5w.yaml"
-        }
-      ]
-    },
     "PKSA-vjqr-yjcb-6pnx": {
       "packageName": "codeigniter4/framework",
       "affectedVersions": ">=4.3.0,<4.7.7",
@@ -6677,20 +6621,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "filament/forms/2026-10-08-2.yaml"
-        }
-      ]
-    },
-    "PKSA-zmrk-yp6x-dkjk": {
-      "packageName": "cpsit/t3import_export",
-      "affectedVersions": ">=3.0.0,<3.3.3|>=2.0.0,<2.0.7|<1.1.6",
-      "cve": "CVE-2026-152136",
-      "title": "TYPO3-EXT-SA-2026-059: Information Disclosure in \"Import & Export\" (t3import_export)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-059",
-      "reportedAt": "2026-12-15 07:22:38",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "cpsit/t3import_export/CVE-2026-152136.yaml"
         }
       ]
     },

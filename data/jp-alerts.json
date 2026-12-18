@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-18T01:31:44Z",
+  "updated_at": "2026-12-18T13:58:54Z",
   "items": [
+    {
+      "source": "jpcert",
+      "id": "at260041",
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "date": "2026-12-18T15:31+09:00",
+      "cves": [
+        "CVE-2026-143945"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-18T13:58:54Z"
+    },
     {
       "source": "jvn",
       "id": "JVN64740097",
@@ -30,6 +42,28 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-18T01:31:44Z"
+    },
+    {
+      "source": "ipa",
+      "id": "alert20261218.html",
+      "title": "PHPの脆弱性対策について（2026年12月）",
+      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+      "date": "2026-12-18T00:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-18T13:58:54Z"
+    },
+    {
+      "source": "ipa",
+      "id": "alert20261218_2.html",
+      "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
+      "link": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
+      "date": "2026-12-18T00:00:00+09:00",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-18T13:58:54Z"
     },
     {
       "source": "jpcert",

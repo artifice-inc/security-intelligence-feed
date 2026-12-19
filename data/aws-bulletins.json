@@ -1,6 +1,311 @@
 {
-  "updated_at": "2026-12-02T17:33:28Z",
+  "updated_at": "2026-12-19T01:23:50Z",
   "items": [
+    {
+      "id": "2026-236-aws",
+      "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-236-aws/",
+      "rss_pub_date": "2026-12-18T22:22:05Z",
+      "cves": [
+        "CVE-2026-144287"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-235-aws",
+      "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-235-aws/",
+      "rss_pub_date": "2026-12-18T22:21:56Z",
+      "cves": [
+        "CVE-2026-154233",
+        "CVE-2026-154234",
+        "CVE-2026-154235"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-234-aws",
+      "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-234-aws/",
+      "rss_pub_date": "2026-12-18T22:21:48Z",
+      "cves": [
+        "CVE-2026-155687",
+        "CVE-2026-155688"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-233-aws",
+      "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-233-aws/",
+      "rss_pub_date": "2026-12-18T22:21:35Z",
+      "cves": [
+        "CVE-2026-155221",
+        "CVE-2026-155222"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-232-aws",
+      "title": "PHP Foundation Security Releases – December 17, 2026",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-232-aws/",
+      "rss_pub_date": "2026-12-17T22:42:51Z",
+      "cves": [],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-231-aws",
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-231-aws/",
+      "rss_pub_date": "2026-12-17T22:42:42Z",
+      "cves": [
+        "CVE-2026-154223"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-230-aws",
+      "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "rss_pub_date": "2026-12-17T22:42:32Z",
+      "cves": [],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-229-aws",
+      "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-229-aws/",
+      "rss_pub_date": "2026-12-17T22:42:23Z",
+      "cves": [
+        "CVE-2026-150292",
+        "CVE-2026-150370"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-227-aws",
+      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-227-aws/",
+      "rss_pub_date": "2026-12-17T22:42:06Z",
+      "cves": [
+        "CVE-2026-152764"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-226-aws",
+      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-226-aws/",
+      "rss_pub_date": "2026-12-17T22:41:55Z",
+      "cves": [
+        "CVE-2026-151627",
+        "CVE-2026-151628"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-225-aws",
+      "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-225-aws/",
+      "rss_pub_date": "2026-12-17T22:41:44Z",
+      "cves": [
+        "CVE-2026-127506",
+        "CVE-2026-127507",
+        "CVE-2026-127508"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-228-aws",
+      "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-228-aws/",
+      "rss_pub_date": "2026-12-17T19:55:24Z",
+      "cves": [
+        "CVE-2026-149929"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-224-aws",
+      "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-224-aws/",
+      "rss_pub_date": "2026-12-16T23:39:14Z",
+      "cves": [
+        "CVE-2026-149930"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-222-aws",
+      "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-222-aws/",
+      "rss_pub_date": "2026-12-16T23:36:10Z",
+      "cves": [
+        "CVE-2026-151802"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-221-aws",
+      "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-221-aws/",
+      "rss_pub_date": "2026-12-16T19:17:15Z",
+      "cves": [
+        "CVE-2026-152905"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-220-aws",
+      "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-220-aws/",
+      "rss_pub_date": "2026-12-15T21:25:43Z",
+      "cves": [
+        "CVE-2026-151629"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-219-aws",
+      "title": "CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-219-aws/",
+      "rss_pub_date": "2026-12-15T21:25:30Z",
+      "cves": [
+        "CVE-2026-151630"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-218-aws",
+      "title": "Issue with Loom for AWS - Authorization, authentication and server-side request forgery issues",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-218-aws/",
+      "rss_pub_date": "2026-12-15T21:25:13Z",
+      "cves": [],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-217-aws",
+      "title": "Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-217-aws/",
+      "rss_pub_date": "2026-12-15T21:24:53Z",
+      "cves": [
+        "CVE-2026-151562",
+        "CVE-2026-152803",
+        "CVE-2026-152804"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-216-aws",
+      "title": "Issue with AWS Defect Detection Application - Edge CV Portal authorization issues (CVE-2026-150126, CVE-2026-150290, CVE-2026-150291) Scope: AWS",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-216-aws/",
+      "rss_pub_date": "2026-12-14T22:00:47Z",
+      "cves": [
+        "CVE-2026-150126",
+        "CVE-2026-150290",
+        "CVE-2026-150291"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-215-aws",
+      "title": "CVE-2026-150272 - Missing authentication for the Chef local mode server in the AWS-ApplyChefRecipes document in AWS Systems Manager",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-215-aws/",
+      "rss_pub_date": "2026-12-14T17:54:16Z",
+      "cves": [
+        "CVE-2026-150272"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-214-aws",
+      "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-214-aws/",
+      "rss_pub_date": "2026-12-11T21:56:36Z",
+      "cves": [
+        "CVE-2026-150127"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-213-aws",
+      "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-213-aws/",
+      "rss_pub_date": "2026-12-11T21:56:26Z",
+      "cves": [
+        "CVE-2026-149916"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-212-aws",
+      "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-212-aws/",
+      "rss_pub_date": "2026-12-11T17:53:38Z",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-211-aws",
+      "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-211-aws/",
+      "rss_pub_date": "2026-12-09T19:50:02Z",
+      "cves": [
+        "CVE-2026-146624"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-210-aws",
+      "title": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-210-aws/",
+      "rss_pub_date": "2026-12-08T20:27:26Z",
+      "cves": [
+        "CVE-2026-146623"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
+    {
+      "id": "2026-209-aws",
+      "title": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-209-aws/",
+      "rss_pub_date": "2026-12-03T22:14:57Z",
+      "cves": [
+        "CVE-2026-144226"
+      ],
+      "first_seen_at": "2026-12-19T01:23:50Z",
+      "last_changed_at": null
+    },
     {
       "id": "2026-206-aws",
       "title": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues (CVE-2026-137931, CVE-2026-137932, CVE-2026-137933, CVE-2026-137934, CVE-2026-137935)",

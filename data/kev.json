@@ -1,8 +1,78 @@
 {
-  "fetched_at": "2026-12-18T13:58:54Z",
+  "fetched_at": "2026-12-19T01:23:50Z",
   "ok": true,
-  "catalog_version": "2026.12.17",
+  "catalog_version": "2026.12.18",
   "records": [
+    {
+      "cveID": "CVE-2026-152070",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-152079",
+      "vendorProject": "Acronis",
+      "product": "Acronis Backup",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146888",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146879",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146868",
+      "vendorProject": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146859",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-146857",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155117",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155111",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155112",
+      "vendorProject": "Mitel",
+      "product": "MiCollab",
+      "dateAdded": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-151754",
       "vendorProject": "Barracuda Networks",
@@ -280,20 +350,6 @@
       "cveID": "CVE-2026-139934",
       "vendorProject": "Microsoft",
       "product": "Azure API Management (APIM)",
-      "dateAdded": "2026-12-04",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80325",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
-      "dateAdded": "2026-12-04",
-      "knownRansomwareCampaignUse": "Unknown"
-    },
-    {
-      "cveID": "CVE-2026-80326",
-      "vendorProject": "Ping Identity",
-      "product": "PingIDM",
       "dateAdded": "2026-12-04",
       "knownRansomwareCampaignUse": "Unknown"
     },

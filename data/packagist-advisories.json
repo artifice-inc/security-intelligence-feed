@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797602034,
+  "updated_since": 1797643130,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -5210,20 +5210,6 @@
         }
       ]
     },
-    "PKSA-s52d-n7sx-trsg": {
-      "packageName": "mcp/sdk",
-      "affectedVersions": ">=0.8.0,<0.9.0",
-      "cve": null,
-      "title": "OAuth middleware endpoints bypass request body limits and allow unauthenticated memory exhaustion",
-      "link": "https://github.com/modelcontextprotocol/php-sdk/security/advisories/GHSA-f4rf-6ghj-mhr6",
-      "reportedAt": "2026-10-18 14:45:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "mcp/sdk/GHSA-f4rf-6ghj-mhr6.yaml"
-        }
-      ]
-    },
     "PKSA-s8v1-krjv-23c8": {
       "packageName": "codingms/fluid-form",
       "affectedVersions": ">=6.0.0,<6.0.6|<5.0.10",
@@ -5529,20 +5515,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "georgringer/news/CVE-2026-147609.yaml"
-        }
-      ]
-    },
-    "PKSA-t6y1-4qy6-z9zv": {
-      "packageName": "alekseon/alekseon-eav",
-      "affectedVersions": "<101.2.28",
-      "cve": null,
-      "title": "Arbitrary file deletion through an unvalidated image attribute value",
-      "link": "https://github.com/Alekseon/AlekseonEav/security/advisories/GHSA-6cf9-v5jc-7jv5",
-      "reportedAt": "2026-11-23 14:04:37",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "alekseon/alekseon-eav/GHSA-6cf9-v5jc-7jv5.yaml"
         }
       ]
     },

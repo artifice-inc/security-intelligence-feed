@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-13T22:55:33Z",
-  "updated_since": 1797728375,
+  "updated_since": 1797773091,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -195,20 +195,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ce/CVE-2019-7898.yaml"
-        }
-      ]
-    },
-    "PKSA-1nr4-5xd6-jgjp": {
-      "packageName": "jayanta/laravel-threat-detection",
-      "affectedVersions": "<1.8.0",
-      "cve": null,
-      "title": "Plaintext credentials written to the threat log and readable by any authenticated user",
-      "link": "https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-9jh8-pj82-6ccg",
-      "reportedAt": "2026-09-06 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "jayanta/laravel-threat-detection/2026-09-06-1.yaml"
         }
       ]
     },
@@ -3264,20 +3250,6 @@
         }
       ]
     },
-    "PKSA-fq5s-jjn9-17wq": {
-      "packageName": "jayanta/laravel-threat-detection",
-      "affectedVersions": "<1.9.0",
-      "cve": null,
-      "title": "Credentials under prefixed or nested names stored in cleartext in the threat log",
-      "link": "https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-6gg9-q48h-56vx",
-      "reportedAt": "2026-09-29 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "jayanta/laravel-threat-detection/2026-09-29-3.yaml"
-        }
-      ]
-    },
     "PKSA-frdd-qf9g-vyb6": {
       "packageName": "zeroseven/z7-semantilizer",
       "affectedVersions": ">=4.2.0,<4.3.4",
@@ -3429,20 +3401,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "nitsan/ns-license/CVE-2026-149042.yaml"
-        }
-      ]
-    },
-    "PKSA-grsv-gc9r-djpk": {
-      "packageName": "jayanta/laravel-threat-detection",
-      "affectedVersions": "<1.9.0",
-      "cve": null,
-      "title": "Marking a detection as a false positive could create a wider exclusion rule than intended",
-      "link": "https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-rppj-hxxm-v5pr",
-      "reportedAt": "2026-09-29 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "jayanta/laravel-threat-detection/2026-09-29-2.yaml"
         }
       ]
     },
@@ -3723,20 +3681,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "jweiland/events2/CVE-2026-77145.yaml"
-        }
-      ]
-    },
-    "PKSA-j8sb-5q45-xtvw": {
-      "packageName": "jayanta/laravel-threat-detection",
-      "affectedVersions": "<1.9.0",
-      "cve": null,
-      "title": "Attacks go unrecorded when a request carries malformed headers or oversized fields",
-      "link": "https://github.com/jay123anta/laravel-threat-detection/security/advisories/GHSA-3c4c-m8xj-3vc8",
-      "reportedAt": "2026-09-29 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "jayanta/laravel-threat-detection/2026-09-29-1.yaml"
         }
       ]
     },
@@ -6341,20 +6285,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7911.yaml"
-        }
-      ]
-    },
-    "PKSA-y5wp-w8qz-bwpt": {
-      "packageName": "hms5232/laravel-swagger",
-      "affectedVersions": "<0.2.1",
-      "cve": null,
-      "title": "Path traversal in OpenAPI document route allows reading arbitrary files",
-      "link": "https://github.com/hms5232/laravel-swagger/security/advisories/GHSA-jmrx-p2pv-cj26",
-      "reportedAt": "2026-10-23 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "hms5232/laravel-swagger/2026-10-23-1.yaml"
         }
       ]
     },

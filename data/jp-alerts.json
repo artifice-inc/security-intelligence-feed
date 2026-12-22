@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-21T16:56:21Z",
+  "updated_at": "2026-12-22T03:22:24Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN87281170",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN87281170/",
+      "date": "2026-12-22T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-22T03:22:24Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN76673568",
+      "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+      "link": "https://jvn.jp/jp/JVN76673568/",
+      "date": "2026-12-22T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-22T03:22:24Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU96673373",

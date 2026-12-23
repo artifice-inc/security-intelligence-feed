@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-23T02:33:00Z",
+  "updated_at": "2026-12-23T14:57:28Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN29322985",
+      "title": "GROWIにおける情報漏えいの脆弱性",
+      "link": "https://jvn.jp/jp/JVN29322985/",
+      "date": "2026-12-23T14:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-23T14:57:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU92853521",
+      "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU92853521/",
+      "date": "2026-12-23T13:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-23T14:57:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN03446866",
+      "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+      "link": "https://jvn.jp/jp/JVN03446866/",
+      "date": "2026-12-23T12:00:15+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-23T14:57:28Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN15964389",
+      "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN15964389/",
+      "date": "2026-12-23T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-23T14:57:28Z"
+    },
     {
       "source": "jpcert",
       "id": "wr261223",

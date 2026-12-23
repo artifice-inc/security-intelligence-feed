@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22T03:22:24Z",
+  "updated_at": "2026-12-23T02:33:00Z",
   "items": [
+    {
+      "id": "2026-238-aws",
+      "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+      "url": "https://aws.amazon.com/security/security-bulletins/2026-238-aws/",
+      "rss_pub_date": "2026-12-22T20:08:42Z",
+      "cves": [
+        "CVE-2026-158040"
+      ],
+      "first_seen_at": "2026-12-23T02:33:00Z",
+      "last_changed_at": null
+    },
     {
       "id": "2026-237-aws",
       "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",

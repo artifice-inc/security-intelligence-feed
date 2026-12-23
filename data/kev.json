@@ -1,8 +1,22 @@
 {
-  "fetched_at": "2026-12-22T15:04:54Z",
+  "fetched_at": "2026-12-23T02:33:00Z",
   "ok": true,
-  "catalog_version": "2026.12.18",
+  "catalog_version": "2026.12.22",
   "records": [
+    {
+      "cveID": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "dateAdded": "2026-12-22",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "dateAdded": "2026-12-22",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-152070",
       "vendorProject": "Acronis",
@@ -1994,7 +2008,7 @@
     {
       "cveID": "CVE-2026-20122",
       "vendorProject": "Cisco",
-      "product": "Catalyst SD-WAN Manger",
+      "product": "Catalyst SD-WAN Manager",
       "dateAdded": "2026-04-20",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -3240,14 +3254,14 @@
     {
       "cveID": "CVE-2025-8876",
       "vendorProject": "N-able",
-      "product": "N-Central",
+      "product": "N-central",
       "dateAdded": "2025-08-13",
       "knownRansomwareCampaignUse": "Unknown"
     },
     {
       "cveID": "CVE-2025-8875",
       "vendorProject": "N-able",
-      "product": "N-Central",
+      "product": "N-central",
       "dateAdded": "2025-08-13",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -9883,7 +9897,7 @@
     {
       "cveID": "CVE-2017-6744",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "dateAdded": "2022-03-03",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -10002,7 +10016,7 @@
     {
       "cveID": "CVE-2017-12231",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "dateAdded": "2022-03-03",
       "knownRansomwareCampaignUse": "Unknown"
     },
@@ -10583,7 +10597,7 @@
     {
       "cveID": "CVE-2021-20038",
       "vendorProject": "SonicWall",
-      "product": "SMA 100 Appliances",
+      "product": "SMA100 Appliances",
       "dateAdded": "2022-01-28",
       "knownRansomwareCampaignUse": "Known"
     },
@@ -11570,7 +11584,7 @@
     {
       "cveID": "CVE-2018-7600",
       "vendorProject": "Drupal",
-      "product": "Drupal Core",
+      "product": "Drupal core",
       "dateAdded": "2021-11-03",
       "knownRansomwareCampaignUse": "Known"
     },

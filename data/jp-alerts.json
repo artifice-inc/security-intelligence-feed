@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-22T15:04:54Z",
+  "updated_at": "2026-12-23T02:33:00Z",
   "items": [
+    {
+      "source": "jpcert",
+      "id": "wr261223",
+      "title": "Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開",
+      "link": "https://www.jpcert.or.jp/wr/2026/wr261223.html#23",
+      "date": "2026-12-23T09:10+09:00",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-23T02:33:00Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVNVU99579794",
+      "title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+      "link": "https://jvn.jp/vu/JVNVU99579794/",
+      "date": "2026-12-23T09:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-23T02:33:00Z"
+    },
     {
       "source": "jvn",
       "id": "JVN87281170",

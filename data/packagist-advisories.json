@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-21T01:20:05Z",
-  "updated_since": 1797951594,
+  "updated_since": 1797992880,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -153,20 +153,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8123.yaml"
-        }
-      ]
-    },
-    "PKSA-1h47-pfyv-wg3h": {
-      "packageName": "alekseon/widget-forms",
-      "affectedVersions": "<102.5.13",
-      "cve": null,
-      "title": "Widget form submit stores records for forms not enabled for widget use",
-      "link": "https://github.com/Alekseon/magento2-widget-forms/security/advisories/GHSA-259h-r874-8c9g",
-      "reportedAt": "2026-11-21 18:42:37",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "alekseon/widget-forms/GHSA-259h-r874-8c9g.yaml"
         }
       ]
     },
@@ -2043,20 +2029,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/polyfill-php55/CVE-2013-5958.yaml"
-        }
-      ]
-    },
-    "PKSA-92mb-7k5v-1v5p": {
-      "packageName": "alekseon/custom-forms-builder",
-      "affectedVersions": "<102.4.1",
-      "cve": null,
-      "title": "Missing ACL check on form and form field admin controllers",
-      "link": "https://github.com/Alekseon/magento2-custom-forms-builder/security/advisories/GHSA-pwc3-46j3-p3p8",
-      "reportedAt": "2026-11-23 10:28:08",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "alekseon/custom-forms-builder/GHSA-pwc3-46j3-p3p8.yaml"
         }
       ]
     },

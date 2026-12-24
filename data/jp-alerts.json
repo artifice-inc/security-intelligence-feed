@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-23T14:57:28Z",
+  "updated_at": "2026-12-24T14:54:38Z",
   "items": [
+    {
+      "source": "jpcert",
+      "id": "at260042",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "date": "2026-12-24T16:40+09:00",
+      "cves": [
+        "CVE-2026-139968",
+        "CVE-2026-144980",
+        "CVE-2026-150519",
+        "CVE-2026-154040"
+      ],
+      "verification_status": "text_extracted",
+      "first_seen_at": "2026-12-22T15:04:54Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN87281170",
+      "title": "Movable Typeにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN87281170/",
+      "date": "2026-12-24T15:30:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-22T03:22:24Z"
+    },
+    {
+      "source": "jvn",
+      "id": "JVN57662308",
+      "title": "スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性",
+      "link": "https://jvn.jp/jp/JVN57662308/",
+      "date": "2026-12-24T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-24T14:54:38Z"
+    },
     {
       "source": "jvn",
       "id": "JVN29322985",
@@ -62,31 +97,6 @@
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-23T02:33:00Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVN87281170",
-      "title": "Movable Typeにおける複数の脆弱性",
-      "link": "https://jvn.jp/jp/JVN87281170/",
-      "date": "2026-12-22T18:00:00+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-22T03:22:24Z"
-    },
-    {
-      "source": "jpcert",
-      "id": "at260042",
-      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
-      "link": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "date": "2026-12-22T15:58+09:00",
-      "cves": [
-        "CVE-2026-139968",
-        "CVE-2026-144980",
-        "CVE-2026-150519",
-        "CVE-2026-154040"
-      ],
-      "verification_status": "text_extracted",
-      "first_seen_at": "2026-12-22T15:04:54Z"
     },
     {
       "source": "jvn",

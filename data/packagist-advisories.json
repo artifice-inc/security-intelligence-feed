@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-21T01:20:05Z",
-  "updated_since": 1798037548,
+  "updated_since": 1798079903,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -923,6 +923,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/magento1ee/CVE-2019-7945.yaml"
+        }
+      ]
+    },
+    "PKSA-59sp-nqqk-pdph": {
+      "packageName": "tecnickcom/tcpdf",
+      "affectedVersions": "<6.9.1",
+      "cve": "CVE-2026-153641",
+      "title": "CVE-2026-153641: Path traversal in HTML image paths via encoded parent directory segments",
+      "link": "https://github.com/advisories/GHSA-2w8p-7v2w-cx46",
+      "reportedAt": "2025-04-03 06:38:07",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "tecnickcom/tcpdf/CVE-2026-153641.yaml"
         }
       ]
     },
@@ -2942,20 +2956,6 @@
         }
       ]
     },
-    "PKSA-dhfp-j236-nf9h": {
-      "packageName": "in2code/powermail",
-      "affectedVersions": ">=13.0.0,<13.2.1|>=11.0.0,<12.6.1|<10.9.3",
-      "cve": "CVE-2026-77136",
-      "title": "TYPO3-EXT-SA-2026-022: Server-Side Template Injection in extension \"powermail\" (powermail)",
-      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2026-022",
-      "reportedAt": "2026-08-25 09:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "in2code/powermail/CVE-2026-77136.yaml"
-        }
-      ]
-    },
     "PKSA-dkwq-q3mv-8q37": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.1,<2.1.18|>=2.2,<2.2.9|>=2.3,<2.3.2",
@@ -3611,6 +3611,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "doctrine/doctrine-bundle/CVE-2015-5723.yaml"
+        }
+      ]
+    },
+    "PKSA-j16n-7z7g-3cqk": {
+      "packageName": "nitsan/ns-backup",
+      "affectedVersions": "<13.0.3",
+      "cve": "CVE-2025-9573",
+      "title": "TYPO3-EXT-SA-2025-011: Command Injection in extension \"TYPO3 Backup Plus\" (ns_backup)",
+      "link": "https://news.typo3.com/security/advisory/typo3-ext-sa-2025-011",
+      "reportedAt": "2025-09-01 12:32:36",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "nitsan/ns-backup/CVE-2025-9573.yaml"
         }
       ]
     },
@@ -4661,6 +4675,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "typo3/cms-core/CVE-2022-23499.yaml"
+        }
+      ]
+    },
+    "PKSA-qbzd-k54z-48hc": {
+      "packageName": "tecnickcom/tcpdf",
+      "affectedVersions": "<6.9.3",
+      "cve": "CVE-2026-153640",
+      "title": "CVE-2026-153640: Deserialization of untrusted data via the phar:// wrapper",
+      "link": "https://github.com/advisories/GHSA-66f6-8385-37q5",
+      "reportedAt": "2025-04-20 15:52:50",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "tecnickcom/tcpdf/CVE-2026-153640.yaml"
         }
       ]
     },

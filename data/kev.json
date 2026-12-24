@@ -1,8 +1,36 @@
 {
-  "fetched_at": "2026-12-23T14:57:28Z",
+  "fetched_at": "2026-12-24T02:43:23Z",
   "ok": true,
-  "catalog_version": "2026.12.22",
+  "catalog_version": "2026.12.23",
   "records": [
+    {
+      "cveID": "CVE-2026-156442",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-156441",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-144980",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-138442",
       "vendorProject": "ServiceNow",

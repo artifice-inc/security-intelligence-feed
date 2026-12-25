@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-25T02:38:31Z",
+  "updated_at": "2026-12-25T14:52:02Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN42431444",
+      "title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+      "link": "https://jvn.jp/jp/JVN42431444/",
+      "date": "2026-12-25T12:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-25T14:52:02Z"
+    },
     {
       "source": "jvn",
       "id": "JVNVU92356658",

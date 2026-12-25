@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-24T14:54:38Z",
+  "updated_at": "2026-12-25T02:38:31Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU92356658",
+      "title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU92356658/",
+      "date": "2026-12-25T10:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-25T02:38:31Z"
+    },
     {
       "source": "jpcert",
       "id": "at260042",

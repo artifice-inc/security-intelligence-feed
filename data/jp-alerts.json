@@ -1,12 +1,22 @@
 {
-  "updated_at": "2026-12-28T02:12:44Z",
+  "updated_at": "2026-12-28T17:55:12Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVNVU91629745",
+      "title": "GROWIにおける権限チェックの欠如の脆弱性",
+      "link": "https://jvn.jp/vu/JVNVU91629745/",
+      "date": "2026-12-28T12:15:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-28T17:55:12Z"
+    },
     {
       "source": "jvn",
       "id": "JVN95360045",
       "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
       "link": "https://jvn.jp/jp/JVN95360045/",
-      "date": "2026-12-28T10:00:00+09:00",
+      "date": "2026-12-28T11:45:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-08T07:45:01Z"

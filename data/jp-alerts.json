@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-25T14:52:02Z",
+  "updated_at": "2026-12-28T02:12:44Z",
   "items": [
+    {
+      "source": "jvn",
+      "id": "JVN95360045",
+      "title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+      "link": "https://jvn.jp/jp/JVN95360045/",
+      "date": "2026-12-28T10:00:00+09:00",
+      "cves": [],
+      "verification_status": "needs_review",
+      "first_seen_at": "2026-12-08T07:45:01Z"
+    },
     {
       "source": "jvn",
       "id": "JVN42431444",
@@ -616,16 +626,6 @@
       "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
       "link": "https://jvn.jp/jp/JVN41107759/",
       "date": "2026-12-08T12:00:15+09:00",
-      "cves": [],
-      "verification_status": "needs_review",
-      "first_seen_at": "2026-12-08T07:45:01Z"
-    },
-    {
-      "source": "jvn",
-      "id": "JVN95360045",
-      "title": "Tera Termにおける複数の脆弱性",
-      "link": "https://jvn.jp/jp/JVN95360045/",
-      "date": "2026-12-08T12:00:00+09:00",
       "cves": [],
       "verification_status": "needs_review",
       "first_seen_at": "2026-12-08T07:45:01Z"

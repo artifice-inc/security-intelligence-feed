@@ -1,8 +1,29 @@
 {
-  "fetched_at": "2026-12-28T17:55:12Z",
+  "fetched_at": "2026-12-29T04:14:52Z",
   "ok": true,
-  "catalog_version": "2026.12.23",
+  "catalog_version": "2026.12.28",
   "records": [
+    {
+      "cveID": "CVE-2026-152654",
+      "vendorProject": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-139968",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-155261",
+      "vendorProject": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "dateAdded": "2026-12-28",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-156442",
       "vendorProject": "Quantum",

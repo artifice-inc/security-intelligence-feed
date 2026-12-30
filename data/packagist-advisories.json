@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-28T02:12:44Z",
-  "updated_since": 1798598472,
+  "updated_since": 1798643512,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -4062,20 +4062,6 @@
         }
       ]
     },
-    "PKSA-mzqs-mp8p-vkcs": {
-      "packageName": "contao-components/colorbox",
-      "affectedVersions": ">=1.0.0,<1.6.4.6",
-      "cve": null,
-      "title": "Cross-site scripting via non-image href values",
-      "link": "https://github.com/contao-components/colorbox/security/advisories/GHSA-9v7q-hcmj-763m",
-      "reportedAt": "2026-12-08 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao-components/colorbox/2026-12-08.yaml"
-        }
-      ]
-    },
     "PKSA-n3c5-r4ht-z82m": {
       "packageName": "magento/product-community-edition",
       "affectedVersions": ">=2.2,<2.2.10|>=2.3,<2.3.2-p2",
@@ -5781,20 +5767,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "contao/contao/CVE-2026-107842.yaml"
-        }
-      ]
-    },
-    "PKSA-vz5f-wd4z-2kf4": {
-      "packageName": "contao-components/colorbox",
-      "affectedVersions": ">=1.0.0,<1.6.4.3",
-      "cve": null,
-      "title": "Cross-site scripting in the Colorbox caption (see GHSA-rr85-7j77-pppg)",
-      "link": "https://github.com/contao-components/colorbox/security/advisories/GHSA-rr85-7j77-pppg",
-      "reportedAt": "2026-08-25 00:00:00",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "contao-components/colorbox/2026-08-25.yaml"
         }
       ]
     },

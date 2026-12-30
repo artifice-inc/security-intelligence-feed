@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-28T02:12:44Z",
-  "updated_since": 1798559141,
+  "updated_since": 1798598472,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",

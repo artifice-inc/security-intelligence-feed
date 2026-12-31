@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-28T02:12:44Z",
-  "updated_since": 1798685077,
+  "updated_since": 1798730371,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -69,20 +69,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "codingms/fluid-form/CVE-2026-112240.yaml"
-        }
-      ]
-    },
-    "PKSA-14px-7wtv-8c8q": {
-      "packageName": "elgentos/module-prismicio",
-      "affectedVersions": "<4.2.1",
-      "cve": null,
-      "title": "Webhook secret check accepts any non-empty secret",
-      "link": "https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-x3gv-v6g8-chc4",
-      "reportedAt": "2026-11-25 12:29:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/module-prismicio/GHSA-x3gv-v6g8-chc4.yaml"
         }
       ]
     },
@@ -5557,20 +5543,6 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "magento/product-community-edition/CVE-2019-8122.yaml"
-        }
-      ]
-    },
-    "PKSA-v2vb-8vs2-zt46": {
-      "packageName": "elgentos/module-prismicio",
-      "affectedVersions": "<4.2.1",
-      "cve": null,
-      "title": "Server-side request forgery through the preview token",
-      "link": "https://github.com/elgentos/magento2-prismicio/security/advisories/GHSA-565q-h7w8-7hvh",
-      "reportedAt": "2026-11-25 12:29:44",
-      "sources": [
-        {
-          "name": "FriendsOfPHP/security-advisories",
-          "remoteId": "elgentos/module-prismicio/GHSA-565q-h7w8-7hvh.yaml"
         }
       ]
     },

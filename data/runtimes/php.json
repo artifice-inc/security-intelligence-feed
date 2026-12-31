@@ -1,6 +1,6 @@
 {
   "runtime": "php",
-  "updated_at": "2026-12-19T13:21:35Z",
+  "updated_at": "2026-12-31T02:49:37Z",
   "branches": [
     {
       "branch": "4.0",
@@ -137,9 +137,9 @@
     },
     {
       "branch": "8.2",
-      "state": "security",
+      "state": "eol",
       "security_support_end": "2026-12-31",
-      "is_eol": false,
+      "is_eol": true,
       "latest_version": "8.2.37"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "branch": "8.4",
-      "state": "stable",
+      "state": "security",
       "security_support_end": "2028-12-31",
       "is_eol": false,
       "latest_version": "8.4.29"

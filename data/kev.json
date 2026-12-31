@@ -1,8 +1,64 @@
 {
-  "fetched_at": "2026-12-30T15:16:52Z",
+  "fetched_at": "2026-12-31T02:49:37Z",
   "ok": true,
-  "catalog_version": "2026.12.29",
+  "catalog_version": "2026.12.30",
   "records": [
+    {
+      "cveID": "CVE-2026-107105",
+      "vendorProject": "Trellix",
+      "product": "Trellix HX Console",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-149566",
+      "vendorProject": "Broadcom",
+      "product": "VMware vCenter",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-13403",
+      "vendorProject": "Trellix",
+      "product": "Trellix HX Console",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-107101",
+      "vendorProject": "Trellix",
+      "product": "Trellix HX Console",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-94182",
+      "vendorProject": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-160616",
+      "vendorProject": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-160618",
+      "vendorProject": "PaperCut",
+      "product": "NG/MF",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
+    {
+      "cveID": "CVE-2026-160619",
+      "vendorProject": "PaperCut",
+      "product": "MF",
+      "dateAdded": "2026-12-30",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-161211",
       "vendorProject": "Validator",

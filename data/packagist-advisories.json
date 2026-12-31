@@ -1,6 +1,6 @@
 {
   "full_sync_at": "2026-12-28T02:12:44Z",
-  "updated_since": 1798643512,
+  "updated_since": 1798685077,
   "advisories": {
     "PKSA-12q8-r5h9-rmqm": {
       "packageName": "hyva-themes/magento2-hyva-checkout",
@@ -704,7 +704,7 @@
     },
     "PKSA-3skz-jnsp-6kt1": {
       "packageName": "zendframework/zend-mail",
-      "affectedVersions": ">=2.0.0,<2.0.99|>=2.1.0,<2.1.99|>=2.3.0,<2.3.8|>=2.4.0,<2.4.1",
+      "affectedVersions": ">=2.0.0,<2.0.99|>=2.1.0,<2.1.99|>=2.2.0,<2.2.99|>=2.3.0,<2.3.8|>=2.4.0,<2.4.1",
       "cve": "CVE-2015-3154",
       "title": "Potential CRLF injection attacks in mail and HTTP headers",
       "link": "https://framework.zend.com/security/advisory/ZF2015-04",
@@ -3278,6 +3278,20 @@
         }
       ]
     },
+    "PKSA-ghw3-v1yk-s4p7": {
+      "packageName": "rosell-dk/webp-convert",
+      "affectedVersions": "<2.10.3",
+      "cve": "CVE-2026-155831",
+      "title": "Improper certificate validation in the Wpc and Ewww converters",
+      "link": "https://github.com/advisories/GHSA-mg9q-pxjq-5qch",
+      "reportedAt": "2026-12-23 02:26:11",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "rosell-dk/webp-convert/CVE-2026-155831.yaml"
+        }
+      ]
+    },
     "PKSA-gk48-ycyg-4qfm": {
       "packageName": "passbolt/passbolt_api",
       "affectedVersions": "<2.7.0",
@@ -4815,6 +4829,20 @@
         {
           "name": "FriendsOfPHP/security-advisories",
           "remoteId": "symfony/ux-live-component/CVE-2026-133774.yaml"
+        }
+      ]
+    },
+    "PKSA-qxkr-cd6h-nhxv": {
+      "packageName": "laravel/telescope",
+      "affectedVersions": "<5.27.0",
+      "cve": "CVE-2026-159167",
+      "title": "Stored XSS in Telescope mail preview",
+      "link": "https://github.com/laravel/telescope/security/advisories/GHSA-cqc6-hp58-jgfx",
+      "reportedAt": "2026-10-31 06:24:09",
+      "sources": [
+        {
+          "name": "FriendsOfPHP/security-advisories",
+          "remoteId": "laravel/telescope/CVE-2026-159167.yaml"
         }
       ]
     },

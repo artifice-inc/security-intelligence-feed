@@ -1,8 +1,15 @@
 {
-  "fetched_at": "2026-12-31T15:24:31Z",
+  "fetched_at": "2027-01-01T02:49:54Z",
   "ok": true,
   "catalog_version": "2026.12.31",
   "records": [
+    {
+      "cveID": "CVE-2026-160777",
+      "vendorProject": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "dateAdded": "2026-12-31",
+      "knownRansomwareCampaignUse": "Unknown"
+    },
     {
       "cveID": "CVE-2026-107105",
       "vendorProject": "Trellix",
